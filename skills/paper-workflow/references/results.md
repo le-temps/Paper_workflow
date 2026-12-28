@@ -47,6 +47,12 @@ For paired data, reconstruct the within-unit difference before estimating uncert
 
 **Figure and table notes.** Define one dot, line, box or band, the number of independent units, center, spread or interval, and the specific groups compared by each marker. If stars are present, map each to its threshold, test, comparison and adjustment. Check each actual panel against the source data. Report differences in sample size by panel.
 
+### Check selection across repeated analyses
+
+Reconcile the planned conditions with the runs actually attempted, completed, excluded and summarized. Inspect selection criteria, stopping points and failure reasons before comparing the reported estimate with its alternatives. Separate an average over all eligible runs from the result of one chosen run. Check whether the headline, error bars and paired comparisons use the same set. Retain the distinction between variation across runs and uncertainty over independent observations.
+
+For a component comparison, verify the matched conditions, inputs, tuning budget and actual change. Compare like units using the same metric and direction. If two components changed at once, report the joint difference. A switch applied to a fitted model measures its behavior under that intervention. A claim about learning without the component requires evidence from the corresponding training comparison.
+
 ## Reconcile repeated values
 
 Use a table with one row per *occurrence*. Record the claim ID, file version, exact location, reported value, unit, denominator, comparator, aggregation, precision, independently obtained value and disposition. Separate matched entries, explainable presentation differences, real conflicts and unverifiable entries. Count each group and reconcile with the expected number of occurrences. A value near the right number can still refer to the wrong outcome.

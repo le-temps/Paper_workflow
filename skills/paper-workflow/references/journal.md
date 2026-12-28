@@ -16,6 +16,25 @@ Ask for missing information only when it affects the task. A local language edit
 | Proofs | `author proof corrections`, `proof query form`, `PDF annotation` |
 | As relevant to the study | Data policies, image processing, generative AI, ethics, reporting guidelines and supplementary material |
 
+## Learn the journal's style from comparable papers
+
+For a style match, choose a small set of recent papers from the target journal with the same article type and similar evidence. Record which papers you actually read, the dates and why they fit. Prefer the same section where relevant. Separate what you can see in an abstract from what requires the full text. A special issue, invited article or older template can follow different conventions.
+
+Compare how titles signal scope, how abstracts move from question to finding, where the main comparison first appears, how figures carry the evidence and how authors qualify conclusions. Check patterns across papers and exceptions. Translate recurring choices into a few editing decisions tied to this draft. Retain the author's voice in the requested language. Cite examples for stylistic advice, distinguish production styling from submission rules and keep binding instructions first. Avoid borrowing another author's wording.
+
+## Match reporting guidance to the design
+
+Identify what was done, the study population, article type and whether the authors are reporting a protocol, a completed study or a secondary analysis. Check the current official checklist, extensions, submission instructions and any required attachments. Use the [EQUATOR Network](https://equator-network.org/reporting-guidelines/) to locate health research guidance. Start with the relevant discipline's standards for other fields.
+
+| Design | Where to check |
+|---|---|
+| Systematic review or related evidence synthesis | [PRISMA](https://www.prisma-statement.org/) and the applicable extension, such as the one for scoping reviews |
+| Randomized trial report or trial protocol | [CONSORT for reports and SPIRIT for protocols](https://www.consort-spirit.org/) |
+| Observational epidemiology | [STROBE](https://equator-network.org/reporting-guidelines/strobe/) for cohort, case-control or cross-sectional studies |
+| Development or evaluation of clinical prediction models | [TRIPOD+AI](https://equator-network.org/reporting-guidelines/tripod/index.html) for regression or machine learning within its clinical scope |
+
+A keyword such as “prediction” or “review” is insufficient to choose a checklist. For each applicable item, map its number and version to the actual page, table, supplement or unresolved question. Explain exclusions. Separate a missing description from an unperformed procedure. A completed checklist documents reporting coverage and cannot establish study validity. If the journal requires a completed form, verify it against final pagination and include it in the correct upload field.
+
 ## Apply the rules to this manuscript
 
 Summarize only the rules that affect the current work. Label each as **required**, **official recommendation**, **author choice** or **unverified**. Give its scope and source. Recent articles can inform style but cannot establish a requirement on their own.

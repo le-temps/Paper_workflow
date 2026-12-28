@@ -73,6 +73,8 @@ Use the conversation or an authorized working table. Keep the original comment a
 3. Check every summary in the editor letter against the detailed replies and files. A parent comment is complete only when all its obligations are met or resolved with a justified explanation. Report original comment counts separately from subquestion counts and author decisions. Keep missing evidence visible.
 4. For later rounds compare with the [previous findings](peer-review.md#reconstruct-and-verify-the-revision-history). Keep accepted history intact and focus the new reply on what has changed. If the user asks for a single combined message while preserving earlier text, separate rounds visibly and leave earlier wording untouched.
 
+Before handing off a round, reconcile the current evidence with the [claim record](integrity.md#follow-a-claim-across-files). Retain the previous decision and the evidence that supported it. A changed result reopens only the checks that depend on it. Record the new status and reason separately from [severity](peer-review.md#classify-impact-separately-from-resolution). If an author's decision or an attachment is still missing, state exactly what is pending in the private working record. Keep private notes, internal labels and promises of unapproved work out of the formal letter.
+
 ### Handle difficult replies
 
 | Situation | How to respond |

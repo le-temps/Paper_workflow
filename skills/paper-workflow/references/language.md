@@ -8,6 +8,8 @@ Read the requested passage, its immediate context and any essential figures or t
 
 Use a few passages the author has approved to gauge preferred pronouns, terminology, level of explanation, sentence rhythm and expressions of uncertainty. Follow explicit journal rules for spelling and format. Preserve distinctive judgments, examples and cadence. Without a sample, use plain, precise language familiar to the field. Never invent personal experiences or attitudes.
 
+For a substantial edit, compare a revised paragraph with a nearby approved passage on the same subject. Which observations, interpretations and decisions still belong to the author? Keep a deliberate short sentence, a concrete verb or an unusual but accurate term when it carries the argument. Check the paragraph aloud for an unnecessary second summary, an abrupt change of register or a series of identical openings. Fix the local problem. Avoid random variation, artificial informality and blanket removal of technical terms.
+
 - **Proofreading.** Correct grammar, word choice, ambiguous pronouns, punctuation and spelling while keeping the order of information.
 - **Polishing.** Split or combine sentences, move material locally and make existing logical relationships explicit within the agreed scope.
 - **Rewriting or restructuring.** Follow the [writing guidance](write.md) to establish the evidence and purpose of each paragraph before recasting sentences. Report missing support separately. A change in wording cannot supply evidence.
@@ -113,6 +115,8 @@ Read the whole paragraph first. Reconstruct the claim and its evidence, then wri
 Identify the main claim, then recover conditions, concessions and exceptions. Move a long modifier into a preceding sentence or explain it after the head noun. Where “it”, “this” or “which” has several possible referents, use the specific noun once the meaning is clear. Remove empty subjects and unnecessary verbal nouns. Retain the actor, action, source of evidence and any passive relationship needed to identify who did what.
 
 ### Check bilingual terminology and meaning
+
+For a long translation, track only terms that risk changing meaning. Use the author's approved glossary first. Record the Chinese term, chosen English term, definition, symbol or abbreviation, unit, first use and any intentional exceptions. For example, when “检出率” denotes the proportion of all samples with a detectable signal, translating it as “sensitivity” can change the denominator. Check how the authors defined the measure. Resolve a conflict between the glossary and the methods with the author. Carry decisions through figure labels, supplementary files and later revisions. For a short passage, make these checks silently.
 
 Use the author's definitions and the field's terminology. Expand abbreviations where needed on first use and omit those rarely reused. Keep names aligned across keywords, axes, table headings, equations, text and supplements. Equal units alone do not make two quantities interchangeable. Check the format and length of each title and abstract independently. Compare the underlying claims, even where sentences appear in a different order.
 

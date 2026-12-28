@@ -48,6 +48,8 @@ Select panels for their evidence. Preserve scales, panel labels, experimental co
 
 ## Check the figure at publication size
 
+Before judging style, trace one key mark and one extreme or anomalous point to their actual source rows. Recompute the quantity, group, transformation, interval and direction. Match [symbols and units](write.md#check-equations-definitions-and-symbols) to axes and captions. Check scale breaks, clipping, smoothing and interpolation against the stated method. In diagrams, check that arrows distinguish observed inputs, calculated outputs and hypothetical mechanisms. If data change, look for obsolete labels or panels in the editable original, export and both clean and marked pages. Verify the rendered pages even when filenames are unchanged.
+
 Use consistent symbols, colors and line styles for each variable. Prefer shared scales and legends for the same quantity across panels. Flag differing ranges prominently. Use line weight, markers and position to distinguish visual priorities. Reduce the figure to publication size and check it in grayscale so that color alone never carries the conclusion. Check panel labels, superscripts, subscripts, minus signs, scale bars, error bars, arrows and legends for clipping or overlap.
 
 | Quantity | Calculation |

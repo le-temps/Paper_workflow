@@ -41,6 +41,15 @@ Preserve the project's naming scheme. Link a repeat to its parent and distinguis
 5. Reproduce from the earliest authorized input. Fix tolerances and repetition criteria before comparing stochastic outputs. Check input selection, preprocessing, intermediate values and aggregation in order. Distinguish a calculation from summary values, a rerun using the original pipeline, an independent implementation and new observations.
 6. Report completed conditions, independent units, estimates, uncertainty and exceptions following the [statistical checks](results.md). If the result weakens the proposed explanation, identify exactly what remains supported. Update the [manuscript](write.md), [reply](respond.md) and [attachments](deliver.md) only within scope.
 
+### Trace information through the study
+
+For a prediction or validation claim, reconstruct when each input became available and what each dataset influenced. Follow one representative unit and one borderline case from collection to the reported score.
+
+- Link repeats, windows, duplicate records and derived samples to the parent unit. Check whether the split protects the independence required by the claim. Test temporal order and overlapping outcome windows when predicting forward in time.
+- Trace imputation, feature selection, normalization, augmentation, calibration and threshold choice. Identify the records used to fit each step within each fold. Distinguish fixed transformations from quantities estimated using evaluation data.
+- Check which results were seen before choosing the model, checkpoint, run or reporting subset. Separate parameter fitting, development decisions and the final assessment. Identify any outcome or future information unavailable at the intended time of use.
+- Describe the affected comparison, the plausible influence and what remains testable. Distinguish demonstrated overlap, selection informed by evaluation and a missing record. If an independent assessment is needed, specify what to freeze and which genuinely unused units could answer it. Never recast the existing split as independent by changing its name.
+
 ### Separate sample size, composition and chance
 
 When a reviewer challenges representativeness, first reconstruct all candidate units, eligibility, exclusions, selection dates and partitioning. Report condition coverage by independent units as well as records. A large number of related observations can coexist with a narrow range of conditions.

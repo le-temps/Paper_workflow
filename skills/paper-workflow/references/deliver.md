@@ -1,5 +1,24 @@
 # Submission files and final checks
 
+## Decide whether the current files are ready
+
+When the user asks whether they can submit, identify the stage and the actual files. Check the following three questions independently. Give one short verdict in the conversation language, followed by only the evidence or action the user needs. Use an appropriate local-language equivalent of the labels below.
+
+| Judgment | Evidence to inspect |
+|---|---|
+| Scientific support | Primary claims, decisive methods, values, uncertainty, contradictory evidence and conclusions. At revision, check the original requirements against the manuscript and replies. |
+| Journal compliance | Current stage, article type, official instructions, mandatory disclosures, editor requests, author confirmations, templates and upload fields. |
+| File integrity | Exact deliverables, readable files, correct baseline and versions, standalone build where required, visible rendering, markup, references, package contents and attachment names. |
+
+For each, note what passed, any blocking issue, unverified essentials and the smallest action needed. Use these outcomes in order.
+
+1. **Critical issue / 存在关键问题.** There is a known material defect affecting the core finding, compliance or deliverability. State it even if more evidence is missing. A hypothetical defect alone does not meet this threshold.
+2. **Insufficient material / 材料不足，无法完整判断.** An essential check cannot be completed. Identify the exact missing file, rule, evidence or author decision. Do not infer a failure from material outside the agreed scope. Report any known corrections too.
+3. **Ready after specified corrections / 修正指定问题后提交.** The remaining required fixes are precise and bounded. Identify each file, location and recheck. When authorized to correct them, make the changes and repeat the affected checks before deciding.
+4. **Ready to submit / 可以提交.** The applicable checks are complete and no mandatory issue remains. Keep optional improvements separate. Identify the stage and exact package covered.
+
+A missing raw dataset alone need not block a manuscript-only language review. A PDF-only review cannot establish that an unseen source ZIP compiles. Respect narrower requests by reporting only the asked-for dimension and its limits. Never infer editorial acceptance or upload completion.
+
 ## Plan the submission and verify declarations
 
 For this journal, article type and stage, map each portal field or recipient to the requirement level, file or text to paste, source and verification result. Keep initial submission, revision and proofs separate. Check the format and number of files the portal expects. Interpret instructions to compress multiple files in the context of the specific upload field. Follow the screen field by field when it provides separate slots.
@@ -7,7 +26,6 @@ For this journal, article type and stage, map each portal field or recipient to 
 - Compare the title, author order, affiliation numbers, official English names of institutions, corresponding author, email addresses, contributor roles, funding and acknowledgments across the manuscript, supplements, portal and letters. The signatory may differ from the corresponding author. For anonymous review, check document properties, revision authors, comments, filenames and identifying language while preserving scientific content needed for review.
 - Explain the problem, finding and relevance to the journal's readers briefly in the cover letter. Make statements about originality, duplicate submission, prior versions, approval by all authors, competing interests, ethics and permissions only when supported. Ask the authors to confirm any unclear declaration. Align the portal and manuscript descriptions of tool use and data availability.
 - For each dataset, software release and third-party figure, verify the creator, repository, version, identifier, working access route, license scope and required credit. Use actual verification records for access dates. Public visibility alone does not establish permission to republish. Describe the real access procedure and conditions for restricted material.
-- For a presubmission review, use the [integrity checks](integrity.md) and [peer review guide](peer-review.md) to assess the argument. Give separate reasons for what the evidence supports, whether the manuscript meets journal requirements and whether the current files are ready to submit.
 
 ## Write the cover letter and prepare reviewer suggestions
 
@@ -63,3 +81,5 @@ Work from the promised changes in the response letter, original queries and actu
 For long reports, use available document search, extraction or table tools. Normalize spacing and line wrapping for candidate matches. Confirm the complete passage in context, including negation, signs, subscripts, decimal places and figure labels. An isolated number can occur on the right page in the wrong comparison. Inspect the rendered location where extraction is unreliable. Record matched, mismatched and unverified locations with reasons. Reconcile the total with the original location list and investigate unlinked changes.
 
 For proofs, reopen a copy of each final attachment and toggle visibility of annotations or tracked changes. Check that the recipient can find the marked corrections and separate confirmations using the instructions in the reply. When a tool can only display a flattened page, state that native annotations remain unverified. An annotation count does not measure [coverage of editorial queries](respond.md#publication-proofs). Check the clean version independently and match every filename in the message to the intended attachment.
+
+Where clean and marked copies should contain the same corrections, compare the underlying text, figures and corrected values with markup hidden. Inspect any remaining visible marks against the annotation list and page content. Minor rendering differences can occur even with identical text. A pixel difference alone cannot establish a textual change or a missing annotation.

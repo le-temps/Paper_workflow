@@ -38,19 +38,23 @@ Apply separate standards to different claims in a cross-disciplinary paper. A pr
 
 ## Organize a full review
 
-Choose areas of expertise that suit the paper. Record an assessment from each perspective before combining findings. Closely related tasks can share a review if the evidence for each remains identifiable. Short or narrowly scoped reviews rarely need separate reports.
+Use the following seven perspectives for a full assessment. One reviewer can examine all seven questions. Apply only relevant perspectives to a narrow task. Record each substantive judgment before combining them. A finding of no material problem is legitimate.
 
-- **Journal and readership.** Verify the journal’s actual scope, article types, reader needs, and the promises made in the abstract. Identify binding rules separately from judgments about reader value.
-- **Field and contribution.** Compare the nearest prior work. State what was known, what this study adds, and whether the conditions are comparable. Look for earlier evidence that might limit a priority claim and state the search boundaries.
-- **Design and inference.** Trace the central comparison to sampling, measurement, statistical methods, and materials for reproduction. Look closely at unfavorable outcomes and missing observations. Use the appropriate logic of evidence for qualitative or theoretical work.
-- **Adjacent fields and applications.** Restate the claim for a reader outside the specialty. Check assumptions about transfer, costs, and risks of use. Flag any misapplied concepts or standards borrowed from another field.
-- **Competing explanations.** Build the strongest plausible alternative to the central claim. Search for the best evidence against that alternative. Preserve objections that survive and identify exactly which conclusion they challenge.
+| Perspective | Test | What to retain |
+|---|---|---|
+| Academic editor | Do the question, audience, article type and contribution warrant review here? | Separate journal rules, reader value and claims the abstract promises. |
+| Field specialist | Compare the [closest studies](literature.md#test-what-is-new), including evidence under different names. What could already be done? | The specific new result or boundary, the closest counterexample and any unverified priority claim. |
+| Methods specialist | Do sampling, measurement, timing, assumptions and controls identify the claimed contrast? | The most consequential design choice and a matched check, where needed. |
+| Statistician | Check independent units, exclusions, estimand, effect size, uncertainty, selection and multiplicity. | The estimate and uncertainty the [analysis](results.md) supports, or the specific records missing. |
+| Skeptical reader | Formulate the strongest rival explanation. What would each account predict under the same conditions? | Evidence for and against the objection and a decisive comparison or defensible narrower conclusion. |
+| Reproducibility reviewer | Try to trace a central result through inputs, selection, equations, parameters, code or protocol and output. | First irreproducible step, missing artifact or assumption. Distinguish reporting review, recalculation and an actual rerun. |
+| Synthesis editor | Recheck every consequential objection against the paper, especially disagreements and minority concerns. | Supported strengths, decisions, priorities, unresolved questions and evidence for checking the revision. |
 
-Anchor every finding in a specific manuscript location. Give the strongest evidence against your own judgment, whether it still holds, and what change would resolve it. Locate shared strengths as carefully as weaknesses. A supported finding of no substantive problem is legitimate. There is no quota of concerns per perspective.
+Keep issues with a single cause together and identify all affected passages. When a claim involves another discipline or a practical use, ask what evidence a reader there would require. Do not infer demonstrated utility from a plausible technical explanation.
 
 ### Describe independence accurately
 
-Record which versions and author explanations each reader has seen. If independent reviews are requested, allowed, and technically possible, use isolated sessions. Start each reviewer with only the title, field, article type, assigned expertise, and shared standards. Once each has recorded the criteria, provide the same manuscript version and authorized materials separately. Exclude earlier conversation, others’ comments, expected outcomes, and author rebuttals.
+Record which versions and author explanations each reader has seen. If independent reviews are requested, authorized, and technically possible, use isolated sessions. For a single review, write the strongest contrary reading before deciding whether it survives the evidence. Start each reviewer with only the title, field, article type, assigned expertise, and shared standards. Once each has recorded the criteria, provide the same manuscript version and authorized materials separately. Exclude earlier conversation, others’ comments, expected outcomes, and author rebuttals.
 
 Collect each reviewer’s evidence, conclusions, and uncertainties before comparing judgments. Keep sensitive material within the permitted scope. Where isolation is impossible, describe the work as several readings by the same reviewer. Anonymity, isolated sessions, use of different models, and independent human review are distinct conditions. Label simulations accurately and never present one simulated review as a blind panel or an official editorial decision.
 
@@ -89,19 +93,21 @@ Where feasible, have someone who took no part in the specialist readings review 
 
 For each disputed issue, give the supporting evidence, strongest contrary evidence, decision, and rationale. Address a serious concern even if only one reviewer raised it. Retain, qualify, or dismiss it explicitly. To dismiss it, cite the passage or material that rules it out. If evidence is insufficient, leave it open and identify the inference it blocks. When recommendations conflict, check their sources, assumptions, and strength of evidence. Identify the scientific concern each protects and seek a minimum solution that addresses both. Refer genuinely incompatible choices to the author or editor. Preserve unresolved counterexamples and say what would settle them. Voting, average scores, or fluent prose cannot remove a substantive defect.
 
-Lead with the most important judgment, then describe the contribution and order concerns by impact. Give each substantive issue a stable ID and include five elements.
+Lead with the central judgment and the contribution that survives scrutiny. For each finding include a stable ID, precise location, problem, evidence and strongest counterevidence, consequence for the reader, smallest viable remedy and a test for resolution. Distinguish reader-visible facts, inferences and questions. Verify supporting page numbers, references and policies.
 
-1. Locate the passage and state what it claims.
-2. Identify the missing or conflicting evidence.
-3. Explain which judgment changes and why.
-4. Propose a feasible correction.
-5. Say how a later reviewer can verify resolution.
+### Classify impact separately from resolution
 
-Separate facts visible to the reader, reviewer inferences, and questions for the author. Verify any references, page numbers, thresholds, or journal rules used as evidence. Explain why effective practices deserve to be retained.
+| Severity | Decision rule |
+|---|---|
+| Critical | Evidence shows a defect that overturns the central answer, invalidates the primary comparison or makes the evidence unusable. Say what can still be defended. |
+| Major | A substantive gap requires new evidence, significant reanalysis or a material change in the argument or scope. |
+| Minor | A localized clarification, correction or missing detail would remove the ambiguity without changing the main inference. |
+| Editorial | A language, typography, numbering or format defect leaves scientific meaning intact. |
+| Optional | A preference or additional analysis would improve an already defensible account. |
 
-- **Core conclusions and compliance come first.** If an alternative explanation could overturn the claim, retain that risk until the evidence addresses it. If narrowing the claim preserves a finding, state exactly what survives.
-- **Reproducibility and interpretation come next.** Identify missing conditions, numerical values, explanations, or necessary analyses. Group problems arising from one gap and list all affected locations.
-- **Report presentation issues separately.** Distinguish misleading labels that change interpretation from stylistic preferences.
+Grade the demonstrated consequence. In a partial submission, distinguish a detail missing from the excerpt, an omission confirmed in the full paper and a faulty analysis confirmed in the records. For an ambiguous unit, trace the definition to the calculation and the displayed result. A local misprint may need only a correction. A conversion error that reverses the primary comparison is critical. If you cannot tell which happened, flag the unresolved risk and the check needed to settle it. Do not grade the worst possible outcome as an established defect.
+
+Rank by consequence. A missing upload may block submission even when the science is sound. Track that obligation separately. Keep the original severity, the author's action and the current [resolution status](respond.md#verify-each-answer-against-the-revision) in distinct fields. Never upgrade your preference to an editor's demand. Where the venue uses another scale, respect its labels in formal material.
 
 If asked for a simulated decision, distinguish issues requiring new research, issues the authors can resolve with current materials, and minor revisions. Use verified journal terminology where available and clearly label the recommendation as simulated. Avoid acceptance probabilities and whole-paper decisions based on excerpts.
 

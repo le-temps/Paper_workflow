@@ -32,6 +32,22 @@ An ordinary search can end once each key question has traceable evidence, the ma
 - **Retrieve lawfully.** Resolve identifiers to publication records and look for accessible full text through the user's library, official open access or a permitted repository. Follow authentication prompts through the user's authorized workflow. Treat access restrictions, login pages and missing supplements separately. Request the unavailable document when needed. Avoid transmitting a private draft or a list of confidential review references.
 - **Check what arrived.** Compare the title, first page, author list and identifier with the requested item. Open the last page and a figure or table to detect incomplete files. Distinguish main text, correction, appendix, data and supporting files. For a batch, report retrieved, already available, alternate version, access blocked, ambiguous and missing items. Preserve original filenames when the user relies on them and keep a mapping if renaming.
 
+## Test what is new
+
+Start from the most specific change a reader could challenge. Separate a new question, theoretical result, method, dataset, experiment, application or boundary condition. A useful replication or a result that overturns an earlier interpretation can stand on its own. Identify the likely contribution before choosing the verb in the title.
+
+1. Recover the nearest earlier work on the **same question** and on the **same approach**, including different names for the proposed idea. Look for a simpler existing alternative and the strongest prior counterexample. Check publication chronology and related versions. Use the original methods, conditions and results. If the task is manuscript-only, assess how the draft distinguishes its contribution and leave field-wide priority open.
+2. Make one row per plausible contribution. Compare on the same population, information available, resources, comparator, endpoint and uncertainty where possible. Flag differences that could explain the apparent advance. Never infer superiority from incompatible published numbers.
+
+| Candidate contribution | Closest earlier result and location | Specific difference | Evidence that distinguishes it | Defensible claim |
+|---|---|---|---|---|
+| What might be new? | What had already been demonstrated, and under which conditions? | What changed besides names or implementation? | Which proof, comparison, experiment or data release supports it? | State the contribution that survives and any missing test. |
+
+3. Remove one proposed component from the explanation. Would the central contribution still stand? If yes, distinguish the supporting implementation from the actual advance. If an effect is attributed to that component, look for an appropriate controlled comparison. An unperformed removal is a reasoning exercise, never an experimental result.
+4. Say which contributions are supported, already established, promising but untested, or impossible to judge from the available material. Propose an accurate contribution sentence and the smallest comparison that would change the verdict. Retain contradictory evidence. Use “first”, “only” or “unprecedented” only for a precisely defined and adequately searched claim. Where priority remains uncertain, name the actual capability and the conditions under which it was demonstrated.
+
+Carry the chosen difference into the [paper's argument](write.md#connect-the-question-to-the-conclusion). For a check of a single novelty claim, stop after the verdict, source and proposed wording.
+
 ## Read a paper with its figures
 
 Start with the article version and its section, page and panel order. For a two-column PDF, inspect the rendered pages before accepting extracted order. Join broken words cautiously, separate running headers from text and verify minus signs, equations, units, footnote symbols, row spans and table continuations visually. If part of the paper is unavailable, identify the missing pages or assets.

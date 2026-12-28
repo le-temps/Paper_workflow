@@ -42,19 +42,17 @@ For a thesis, first map the overarching question to each chapter's distinct answ
 
 When the author explicitly requests a technical disclosure from the paper, map the practical problem, nearest documented approach, distinguishing steps, reproducible examples, measured effects and evidenced variants to their source passages. Keep candidate ideas and missing inventor decisions separate. Check equations, component names and figure labels across the narrative and diagrams. Ask about prior public disclosures and intended recipients before external use. Do not assert inventorship, novelty or legal protection from the paper alone.
 
-## Build the argument from the evidence
+## Connect the question to the conclusion
 
-In one plain sentence, say who needs an answer, what prior work leaves unresolved and what this study's evidence establishes. Use that sentence to organize the paper. The abstract can take a different form. If the central result is missing, ask for the evidence or narrow the question.
+Reconstruct the argument in one short paragraph before drafting a full paper. What is known? Which observation or unresolved comparison matters to readers? What question, hypothesis or competing explanations follow? Which design can discriminate between them? What was observed? What interpretation survives the alternatives? Where does it apply? For descriptive, qualitative or theoretical work use the appropriate question and reasoning. Never supply a hypothesis after the fact.
 
-### Decide how far each claim can go
+Use the [nearest prior work](literature.md#test-what-is-new) to identify the actual contribution. Separate the proposed method, observed performance, interpretation and possible use. Give each independently contestable claim its own row in the [evidence record](integrity.md#follow-a-claim-across-files). Include the strongest contrary result. If a central observation is missing, ask for the evidence or narrow the question.
 
-Separate propositions that could be true or false independently. Detecting a difference, identifying a mechanism and recommending an application usually require distinct evidence. Keep one row per key claim and reuse existing identifiers. Apply [evidence checks](integrity.md) where support is uncertain.
+### Recover the narrative from an existing draft
 
-| Proposed claim | Evidence location | Comparison and inference | Limits and counterevidence | Drafting decision |
-|---|---|---|---|---|
-| Subject, conditions, direction and scope | Record version and cells, figure panel, definition, source page and passage, or derivation step | Baseline, units, denominator, time window and assumptions linking observation to claim | Strongest alternative explanation, contrary findings and untested populations or settings | Wording the evidence permits, essential qualifications, unresolved details and affected sections |
+Read the last Introduction paragraph, the primary comparison in Results and the first Discussion paragraph together. Write the question, the observation and the answer in plain words. Check for a change of population, endpoint, comparator or verb. If the three do not agree, locate the evidence and repair the earliest unsupported link before polishing.
 
-One source may support several claims. Several sources may disagree about a single claim. Distinguish direct measurements, calculations, published findings and the authors' interpretation. A figure alone may show a clear relationship. Look up exact values, tests and selection procedures in the underlying records. For a new explanation, ask whether the available material distinguishes it from competing explanations.
+For a paper that reads like a technical log, map each implementation step to the scientific difficulty it addresses and each figure to the question it resolves. Reorder the argument by those questions, preserving actual chronology in Methods where needed for reproducibility. Move routine operating details to the appropriate methods section or supplement when the journal permits. Keep unfavorable evidence that changes interpretation. Use the [claim checks](integrity.md#choose-the-strength-of-a-claim) for each transition from observation to mechanism or application.
 
 ### Trace the reasoning in both directions
 
@@ -134,6 +132,16 @@ Identify the figures, tables, observations, source passages or derivations reade
 **Highlights and keywords.** Each highlight should identify the subject and finding on its own. Follow the template when separating findings from implications. Avoid splitting one result across bullets or listing bare numbers. A graphical abstract should connect each relationship with its evidence. Check that arrows do not imply causation from association. Add accurate, common search terms beyond the title and check whether a controlled vocabulary is required.
 
 **Length limits.** Cut generic background, repeated claims of contribution, secondary parameters and redundant numerical expressions first. Combine sentences that share a subject where helpful. Recount using the journal's rules, including headings if required. If still over the limit, protect the main comparison, scope and any contrary result that changes the conclusion. Identify for the author which substantive details compete for the remaining space.
+
+## Check equations, definitions and symbols
+
+For a derivation, a formula-heavy paper or an explicit equation audit, check each material equation and its uses. For a local edit, inspect only the affected expressions and their definitions.
+
+1. **Identify the quantity.** Record the equation label, symbol with case and decorations, Chinese and English term when relevant, definition, role, domain, dimensions, units, index set and first use. Resolve reused letters by scope. Flag unexplained changes between symbols, prose, axes and code. Avoid global replacements that merge different quantities.
+2. **Check the expression.** Trace inputs to outputs. Check the units on both sides, dimensionless arguments where required, signs, normalization, scalar and array shapes, free and summed indices, endpoints, denominators and conditions of definition. Distinguish a definition, approximation, fitted relation and derived identity.
+3. **Test the reasoning.** Recover assumptions for each consequential step. Try an admissible boundary, a simple numeric case and a limiting or counterexample where appropriate. Check whether a claimed constraint survives subsequent transformations. A passing example or a successful typeset build cannot prove the general result.
+4. **Compare with what was done.** If authorized materials permit, match variables, ordering, units, scaling, tolerances and special cases to the actual procedure. Separate implementation differences, derivation gaps and typographical mistakes. If code or intermediate steps are inaccessible, state what could be checked from the text alone.
+5. **Verify the revision.** After a change, revisit dependent expressions, pseudocode, [terminology](language.md#check-bilingual-terminology-and-meaning), figure labels, supplementary derivations and citations of equation numbers. Inspect rendered fractions, signs, accents and indices. Ask before a correction that would change the scientific definition or require a new analysis.
 
 ## Check the draft with a reverse outline
 
