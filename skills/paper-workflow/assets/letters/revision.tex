@@ -1,0 +1,42 @@
+% Work on a copy. Replace every \DraftItem{...} call, including the command.
+% Omit optional material that does not apply. Check the target journal first.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.72\baselineskip}
+\newcommand{\DraftItem}[1]{\typeout{UNFILLED LETTER FIELD}\textit{[#1]}}
+
+\begin{document}
+\raggedright
+\pagestyle{empty}
+
+\hfill{}\DraftItem{Resubmission date}
+
+\textbf{Revised manuscript \DraftItem{manuscript ID}}\\
+\emph{\DraftItem{full title}}\\
+\DraftItem{Journal name}
+
+Dear \DraftItem{editor's name or editorial team},
+
+Thank you for the opportunity to revise our manuscript.
+\DraftItem{Identify the main question raised in the decision letter.}
+
+\DraftItem{Describe the most important change and the evidence it adds.
+Explain its effect on the interpretation and scope of the main finding.}
+
+\DraftItem{Address any remaining editorial request. Explain a decision to
+retain an original choice if relevant to the editor.}
+
+\DraftItem{List the files actually supplied and indicate where to find
+the detailed responses and how changes are marked.}
+
+\DraftItem{Include only applicable declarations confirmed by the authors.}
+
+Thank you for considering the revised manuscript.
+
+Sincerely,\\
+\DraftItem{Authorized signatory}\\
+\DraftItem{Affiliation}\\
+\DraftItem{Contact email}
+
+\end{document}

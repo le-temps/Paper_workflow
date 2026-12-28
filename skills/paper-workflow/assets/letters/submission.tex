@@ -1,0 +1,42 @@
+% Work on a copy. Replace every \DraftItem{...} call, including the command.
+% Omit optional material that does not apply. Check the target journal first.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.72\baselineskip}
+\newcommand{\DraftItem}[1]{\typeout{UNFILLED LETTER FIELD}\textit{[#1]}}
+
+\begin{document}
+\raggedright
+\pagestyle{empty}
+
+\hfill{}\DraftItem{Submission date}
+
+\textbf{\DraftItem{Journal name}}\\
+\DraftItem{Editorial office or named editor}
+
+Dear \DraftItem{editor's name or editorial team},
+
+Please consider our manuscript, \emph{\DraftItem{full title}}, for publication
+as \DraftItem{an Article, a Review or the appropriate manuscript type} in
+\emph{\DraftItem{journal name}}.
+
+\DraftItem{Explain the unresolved problem and why readers need an answer.}
+
+\DraftItem{State what you studied, the central finding and the evidence for it.
+Describe how it changes the current understanding of the problem.}
+
+\DraftItem{Identify the readers of this journal who can use the finding and
+explain how, within the limits of the study.}
+
+\DraftItem{Insert the journal's required, author-confirmed declarations.
+Disclose related work or prior dissemination if applicable.}
+
+Thank you for considering our manuscript.
+
+Sincerely,\\
+\DraftItem{Authorized signatory}\\
+\DraftItem{Affiliation}\\
+\DraftItem{Contact email}
+
+\end{document}

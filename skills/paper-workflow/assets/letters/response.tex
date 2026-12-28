@@ -1,0 +1,43 @@
+% Work on a copy. Replace every \DraftItem{...} call, including the command.
+% Omit optional material that does not apply. Check the target journal first.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.72\baselineskip}
+\newcommand{\DraftItem}[1]{\typeout{UNFILLED LETTER FIELD}\textit{[#1]}}
+% Keep the original labels. Repeat the entry below for each distinct comment.
+% Use the journal's prescribed styles, if any. Do not edit the reviewer's words.
+\newcommand{\CommentLabel}[1]{\par\medskip\noindent\textbf{#1}\par\nobreak}
+\newcommand{\ReplyLabel}{\par\noindent\textbf{Response}\par\nobreak}
+\newcommand{\EvidenceLabel}{\par\noindent\textbf{Supporting evidence and location}\par\nobreak}
+
+\begin{document}
+\raggedright
+
+\textbf{\large Response to \DraftItem{reviewer number or editor}}\\
+Manuscript ID \DraftItem{manuscript ID}\\
+\emph{\DraftItem{full title}}
+
+\DraftItem{Identify the revised version and the page or line numbering
+used below. Describe the marking convention if applicable.}
+
+% Begin entry. For long comments keep original paragraph and list breaks.
+\CommentLabel{\DraftItem{Original comment number or label}}
+
+\DraftItem{Copy the complete comment exactly, preserving its wording.}
+
+\ReplyLabel
+\DraftItem{Give a direct answer to each part of the comment. Describe
+what changed, or why the evidence supports retaining the original text.}
+
+\EvidenceLabel
+\DraftItem{Give the relevant evidence and final locations in the manuscript,
+supplement or response. If no text changed, identify the basis for the answer.}
+
+% Optional. Copy the final text exactly and remove this block if unnecessary.
+\begin{quote}
+\DraftItem{Exact revised passage, if helpful.}
+\end{quote}
+% End entry.
+
+\end{document}
