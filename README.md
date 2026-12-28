@@ -12,6 +12,14 @@ Copy the entire [paper-workflow directory](skills/paper-workflow) into `~/.agent
 
 To update an existing installation, replace the old skill folder with a fresh copy after preserving any local edits. Merging the folders can leave retired files behind.
 
+## Update checks
+
+At the start of each request, the skill asks the assistant to compare the installed version with the public version on [main](https://github.com/le-temps/Paper_workflow/blob/main/skills/paper-workflow/SKILL.md). The lookup uses only the public file path. If an update is available, the assistant shows both versions and continues with the installed copy. It never installs an update on its own.
+
+For offline work, ask to skip the update check or use only local materials. Without access, the version remains unverified and the task continues. Ask for the version status if you want to see the result. This check runs through the assistant's available tools. There is no background process.
+
+For maintainers, increment `metadata.version` in the skill header with every published change to its instructions, guides or templates, including changes confined to a guide. Use three numeric components. README-only edits do not require a bump.
+
 ## Try it
 
 Use `$paper-workflow` followed by your request. Specify the manuscript version and the scope of edits when they matter.
