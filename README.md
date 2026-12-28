@@ -10,6 +10,8 @@ Choose the language of the conversation and the language of the manuscript indep
 
 Copy the entire [paper-workflow directory](skills/paper-workflow) into `~/.agents/skills/` for personal use or `.agents/skills/` in a project. Keep the directory structure intact. The entry point should be `paper-workflow/SKILL.md` inside the chosen skills directory.
 
+To update an existing installation, replace the old skill folder with a fresh copy after preserving any local edits. Merging the folders can leave retired files behind.
+
 ## Try it
 
 Use `$paper-workflow` followed by your request. Specify the manuscript version and the scope of edits when they matter.
@@ -36,16 +38,20 @@ $paper-workflow Compare the revised manuscript and response letter against every
 |---|---|
 | [Research](skills/paper-workflow/references/literature.md) | Establish the question, inspect primary sources and identify conflicting evidence. |
 | [Writing](skills/paper-workflow/references/write.md) and [translation](skills/paper-workflow/references/language.md) | Organize the argument, revise paragraphs and preserve claims across languages. |
+| [Study design](skills/paper-workflow/references/study.md) and [integrity](skills/paper-workflow/references/integrity.md) | Examine study records, independent units, reproducibility, data access and disclosures. |
 | [Results](skills/paper-workflow/references/results.md) and [citations](skills/paper-workflow/references/citations.md) | Check denominators, comparisons, reference order and the evidence behind each claim. |
+| [Figures](skills/paper-workflow/references/figures-layout.md) and [journal requirements](skills/paper-workflow/references/journal.md) | Trace panels to source data, check publication size and verify venue templates. |
 | [Peer review](skills/paper-workflow/references/peer-review.md) and [revision](skills/paper-workflow/references/respond.md) | Assess a draft against explicit criteria and verify the changes promised in each reply. |
 | [Submission and proofs](skills/paper-workflow/references/deliver.md) | Check the target journal's requirements, file versions, layout, attachments and annotations. |
 
-## Optional tools and privacy
+## How the checks work
 
-The bundled checks use Python 3.10 or later. PDF text and annotation checks also need `pypdf` or `PyMuPDF`. The tools default to English. Set `PAPER_WORKFLOW_LANG=zh` for Chinese diagnostic messages in the calculation, citation-order, source-note, review-round and location tools. Existing Chinese records remain usable.
+The skill contains instructions, 12 focused guides and three optional LaTeX letter templates. No scripts, separate runtime or companion skills are required. You can use your existing project directly. For a large job, the assistant tracks which records support each claim and which passages, figures, supplements and responses depend on it.
 
-The [bibliography checker](skills/paper-workflow/scripts/check_sources.py) works offline by default. Only `--online` sends DOI identifiers to the selected services. Journal and literature searches use public information when online research is allowed. Keep private drafts, data, reviews and reports outside this repository.
+The assistant uses the search, spreadsheet, calculation, editing and rendering tools available in the current session. It distinguishes a metadata match from a verified citation, a reported number from a recalculation and visible highlighting from an editable annotation. If a check cannot be completed, it identifies the specific gap.
 
-A metadata match cannot establish that a citation supports a claim. The skill distinguishes author confirmation, source checks and recalculation. Authors retain responsibility for scientific conclusions, authorship and disclosures.
+Keep private drafts, data, review reports and correspondence outside this repository. A local-only request stays local. For journal and literature searches, use public information and respect the author's access limits. Authors confirm material research decisions and disclosures.
+
+[Author: letemps](https://github.com/le-temps) · [Project home](https://github.com/le-temps/Paper_workflow)
 
 [MIT License](LICENSE)

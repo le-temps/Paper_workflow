@@ -24,6 +24,24 @@ Review the materials the authors can provide, the phenomenon they want to explai
 
 An ordinary search can end once each key question has traceable evidence, the main counterevidence has been examined and further searches no longer change the interpretation. For a comprehensive or systematic search, follow the prespecified scope and report unfinished sources and likely omissions. Read and check new evidence before incorporating it into the manuscript.
 
+## Run a targeted search and obtain the right version
+
+- **Build separate searches for the problem, method and observation.** Start with a known relevant paper if available. Check that the query retrieves it. Expand a missed concept using alternate terminology, author keywords or the database's own controlled vocabulary. For a biomedical search, check the current subject headings, narrower terms, synonyms and title or abstract terms before applying date or study filters. Translate the concepts into each database's syntax. Test changes one at a time.
+- **Match the index to the evidence.** Use field indexes, conference archives, regional sources, registries and preprint servers as appropriate. Record the collection, query, dates covered, language, filters and number returned. For a requested journal family, verify the actual included titles, date basis and document types. Retain a separate list of important out-of-scope studies only when it helps the author decide whether to broaden the search.
+- **Choose what to read.** Prioritize a direct comparison, independent evidence, methods relevant to the present design and credible conflicting results. For a recurring reading list, record the last search, overlap adjacent windows to catch late indexing, deduplicate and separate genuinely new findings from corrected or published versions. A relevance score can help order reading. It cannot settle eligibility or evidence quality.
+- **Retrieve lawfully.** Resolve identifiers to publication records and look for accessible full text through the user's library, official open access or a permitted repository. Follow authentication prompts through the user's authorized workflow. Treat access restrictions, login pages and missing supplements separately. Request the unavailable document when needed. Avoid transmitting a private draft or a list of confidential review references.
+- **Check what arrived.** Compare the title, first page, author list and identifier with the requested item. Open the last page and a figure or table to detect incomplete files. Distinguish main text, correction, appendix, data and supporting files. For a batch, report retrieved, already available, alternate version, access blocked, ambiguous and missing items. Preserve original filenames when the user relies on them and keep a mapping if renaming.
+
+## Read a paper with its figures
+
+Start with the article version and its section, page and panel order. For a two-column PDF, inspect the rendered pages before accepting extracted order. Join broken words cautiously, separate running headers from text and verify minus signs, equations, units, footnote symbols, row spans and table continuations visually. If part of the paper is unavailable, identify the missing pages or assets.
+
+For a close reading, use one chain per principal result. What question was tested? What observation or panel answers it? How did the authors obtain the quantity? What else could explain it? Where does the evidence stop? Mark the boundary between the authors' words, a translation, your interpretation and an objection. A challenge to a paper should identify the passage that would support or refute it.
+
+For a requested bilingual reader of supplied material, align paragraphs by section and a stable page or passage anchor. Keep the source beside the translation when requested and keep commentary visibly separate. Place figures and tables near their first substantive discussion. Preserve the complete legend, scale, panel letters, uncertainty and notes. If the visual cannot be reproduced, point to the original panel and describe only visible evidence. Check any crops against the full page for missing labels or neighboring text. Count missing, repeated and out-of-order blocks before calling the reader complete. Follow the [translation checks](language.md).
+
+When synthesizing several papers, build a comparison by question, independent sample, design, comparator, estimate, uncertainty and limitation. Explain apparent disagreement by aligning those fields first. Distinguish a genuinely untested hypothesis from a missing search result, an inaccessible paper or a known effect in a different setting. Expand a timeline only when the order of evidence matters. Separate a preprint date, formal publication date and later correction when judging precedence.
+
 ## Conduct a systematic review or quantitative synthesis
 
 - **Review design.** Establish whether the task calls for a narrative review, scoping review, systematic review or quantitative synthesis. Check current reporting guidance and journal rules. Verify the preregistration or protocol, actual division of work, eligibility criteria, primary outcomes, time points, search coverage and recorded deviations. Identify post hoc decisions when no advance plan exists. Report registration and independent screening by two reviewers only if the records confirm them.
@@ -38,25 +56,15 @@ Use the current conversation, an author-designated library or existing project r
 
 Track each combination of source version and claim. When the user requests another check, a source changes or is corrected, the cited sentence changes or the evidence moves, mark the affected judgment as pending. Record a new verdict after verification. Carry forward unrelated checks.
 
-When the user wants progress saved, use the [source notes tool](../scripts/source_notes.py) with an internal project CSV. Leave the formal reference library unchanged. Run the commands from the skill root, substituting actual project paths, source keys, versions and claim IDs. These examples illustrate separate actions.
+When the user wants progress saved, use their existing notes, spreadsheet or library where permitted. Record the source key, exact version, claim, evidence location, judgment, date and reason. Leave the formal bibliography unchanged unless editing it is part of the task. To read an older log, replay events in their recorded order. A reading confirmation or withdrawal changes only the author's reading status for that version. A new check supersedes the previous judgment for that specific claim. A request to recheck a whole source reopens every claim attached to that version.
 
-```sh
-python scripts/source_notes.py notes.csv show
-python scripts/source_notes.py notes.csv read S01 v2 --note "Author confirmed reading this version"
-python scripts/source_notes.py notes.csv verify S01 v2 --claim C01 --result partial --where "Table 2, row 4"
-python scripts/source_notes.py notes.csv recheck S01 v2 --claim C01 --note "The cited sentence changed"
-python scripts/source_notes.py notes.csv withdraw S01 v2
-```
-
-- Use `show` to inspect the current state of each version in an existing notes file.
-- Use `read` or `withdraw` with a source key and version only when the author explicitly confirms or withdraws that reading record. Add `--note` if useful.
-- Use `verify` after inspecting the source. Supply the key, version, `--claim`, `--result` and `--where` with the original evidence location. Select the result below that fits the claim.
-- Use `recheck` with the key, version and a required `--note` explaining why the previous judgment is stale. Set `--claim` to reopen one claim or omit it to reopen all existing judgments for that version. The source and author reading history remain intact.
-
-| `--result` | Legacy Chinese alias | Meaning |
+| Support | 中文 | Consequence for the cited passage |
 |---|---|---|
-| `supported` | `支持` | The source supports the claim as written. |
-| `partial` | `部分支持` | The source supports only part of the claim or a narrower claim. |
-| `background` | `仅背景` | The source provides context only. |
-| `contradicted` | `相反` | The evidence runs counter to the claim. |
-| `unverified` | `无法核实` | Available material is insufficient to verify the claim. |
+| Supported | 支持 | Keep the source with the precise claim it establishes. |
+| Partial | 部分支持 | Separate supported and unsupported clauses or narrow the statement. |
+| Background | 仅背景 | Keep the citation for context and find direct evidence for the finding. |
+| Contradicted | 相反 | Examine design and version differences. Address the conflicting evidence explicitly. |
+| Unverified | 无法核实 | Name the inaccessible or missing evidence. Do not count it as support. |
+| Pending recheck | 待核 | Repeat the check after a change in the source, claim or context. |
+
+Retain competing assessments and explain how they were resolved. If only metadata or an abstract was available, name that limit at the affected claim. Follow the [cross-document check](integrity.md#follow-a-claim-across-files) when the decision changes the paper.

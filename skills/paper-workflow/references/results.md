@@ -1,4 +1,4 @@
-# Recalculate a reported value
+# Verify results and report statistical evidence
 
 Read the **original sentence and unit** before opening the data. Identify the population, comparator, inclusions, direction of change, denominator and independent units. Recalculate what the available records permit. Name any missing records. Use [Study design](study.md) to assess the inference separately.
 
@@ -10,53 +10,48 @@ Read the **original sentence and unit** before opening the data. Identify the po
 
 ## Reproduce an aggregate
 
-The [local calculator](../scripts/check_results.py) uses the Python 3.10+ standard library. It reads local UTF-8 CSV files with or without a byte order mark and prints results and input SHA-256 digests for version checks. It sends no data. Run the examples from the skill directory, substituting explicit project paths. Both tables below are synthetic.
+Use the authors' analysis environment, an available spreadsheet, a calculator or another suitable local tool. For a small table, show the arithmetic directly. Take observations from the permitted records and expected values from the manuscript independently. Do not ask the author to reformat data you can read.
 
-Save the inputs as `observations.csv`.
+1. **Define a row.** Record the observation key, group, baseline, comparison and applicable denominator for each condition. Check whether both conditions concern the same units. Look for duplicate keys, unmatched rows, repeated group totals, overlapping populations, missing values, censored outcomes, zero or invalid denominators and conflicting units. Trace each discrepancy before calculating.
+2. **Restore the scale.** Keep raw measurements in their units. Multiply a proportion by 100 once when expressing it as a percent. For event proportions with at most one event per observation, confirm integer counts between zero and the denominator. For events per unit of time, use exposure time. Never silently substitute one type of rate for another.
+3. **Choose the estimator.** For a pooled proportion, divide the sum of counts by the sum of eligible denominators. For means of disjoint sets, weight each unrounded mean by its number of observations when the aim is an observation-level mean. For equal group weighting, first calculate each group's estimate, then average the group estimates. If the groups or weights differ between conditions, state what changed. A sample count can differ from the number of independent units.
+4. **Define the change.** Compute comparison minus baseline, preserving its sign. State whether higher or lower is desirable. A difference of percentages is in percentage points. For a positive baseline on a ratio scale, relative change is 100 times the signed difference divided by the baseline. A zero baseline has no finite relative change. With a negative baseline or arbitrary zero, report an interpretable absolute-scale difference unless a defensible convention is specified.
+5. **Preserve precision.** Recalculate from the unrounded inputs. Round once under the documented convention and compare at the precision printed in each document. Check column headings, decimal separators, percentages, signs and rounding ties. If only rounded values survive, derive the range allowed by rounding before diagnosing an error. Retain the original discrepancy and explain what resolves it.
 
-~~~csv
-id,group,baseline,current,n
-1,A,1,2,2
-2,B,1,1,4
-3,B,1,1,4
-~~~
+### Worked check with invented values
 
-~~~sh
-python scripts/check_results.py observations.csv --scale events
-~~~
+| Group | Baseline events | Comparison events | Observations per condition |
+|---|---:|---:|---:|
+| A | 1 | 2 | 2 |
+| B | 2 | 2 | 8 |
 
-Each `id` must be unique. Use one group name for an unstratified sample. The two conditions in each row share the same observations and denominator. Aggregated rows should cover disjoint records. The weight `n` is a positive integer. Omit the entire column to count one observation per row, except for event counts, where it is required. Use a decimal point, with no separators for thousands, unit labels or percent signs.
+Pooling yields 3/10 and 4/10, or 30% and 40%. That is 10 percentage points and about 33.3% relative to baseline. Equal weighting of A and B gives (50% + 25%)/2 and (100% + 25%)/2, or 37.5% and 62.5%. That change is 25 percentage points. Both calculations can be correct. A sentence that gives the first denominator and the second change without naming the weighting misleads the reader. Neither comparison establishes significance.
 
-| Scale | Values in both columns | Outputs |
+## Audit and write statistical reporting
+
+Choose the checks appropriate to the actual design. For a manuscript-only task, describe what the reader can verify and identify the record needed to confirm the analysis. Preserve the difference between missing reporting and a method known to be wrong.
+
+| Question | Evidence to recover | Consequence for writing |
 |---|---|---|
-| `value` | An individual value or row mean | Original unit, labeled `value` |
-| `proportion` | Fraction between 0 and 1 | Percent (`%`) and percentage point difference (`pp`) |
-| `percent` | Percent between 0 and 100 | Percent and percentage point difference |
-| `events` | Integer count from 0 to `n`, at most one event per observation per condition | Counts divided by denominators, expressed in percent, with differences in percentage points |
+| What is independent? | Assignment and sampling units, subjects or clusters, repeated readings, technical replicates, batches and independent runs | State the number per condition at the correct level. Describe aggregation and dependence. Pairing requires matched unit identifiers. |
+| Who was included? | Eligible, excluded, randomized, lost and analyzed counts, missing outcomes, planned exclusions and deviations | Reconcile sample flow, analysis populations and denominators. Report randomization, blinding and sample-size rationale as documented. Ask when the records are silent. |
+| What comparison was tested? | Primary estimand, outcome scale, design, contrast, model, assumptions, reference categories, adjustment and planned subgroup tests | Name the test or model and why it fits. Check distribution, residuals, dependence and assumptions with the actual records. Distinguish a direct interaction test from two separate subgroup tests. |
+| How precise is the estimate? | Effect size, interval type and level, variance estimate, degrees of freedom, resampling unit and repetitions where applicable | Identify what each interval or error bar describes. A distribution across model runs and sampling uncertainty answer different questions. Do not turn non-significance into equivalence. |
+| What choices could affect inference? | Analysis plan, stopping, repeated looks, number and family of comparisons, selection of thresholds and exploratory analyses | Distinguish planned from exploratory comparisons and adjusted from unadjusted results. Name the applicable procedure. Do not retrofit a correction, direction or hypothesis. |
 
-- `group` weights rows by `n` within each group. `pooled` weights all observations equally. `equal` gives each group mean equal weight. The output `n` is the total observations in that scope. Count independent groups separately. Check against the sample inventory to detect entirely absent rows.
-- `change` equals current minus baseline. `distance` is its absolute value. `relative` divides the change by the aggregated baseline and multiplies by 100. The calculator reports `NA` for a zero or negative baseline. The former is undefined and the latter requires a stated convention. A decrease can be an improvement for a lower-is-better metric.
-- In the example, pooling gives 30% and 40%, a change of 10 percentage points or roughly 33.33% relative to baseline. Giving the two groups equal weight gives 37.5% and 62.5%, a change of 25 percentage points. State whose outcome the study aims to estimate before choosing the summary.
+For paired data, reconstruct the within-unit difference before estimating uncertainty. For clustered observations, preserve the design and pairing in resampling or model the dependence. For time-to-event analyses check the time origin, risk set, censoring and interpretation of the reported effect. For prediction, check the unit of splitting, selection history, discrimination, calibration and uncertainty where relevant. For Bayesian work, recover the model, priors, checks, interval meaning and sensitivity. Use only the branches the study requires.
 
-## Compare against reported values
+**Methods.** Explain which observations contributed to each analysis, the estimator or test, handling of dependence and missingness, uncertainty method, sidedness and multiplicity where relevant, software actually used and consequential settings. Keep unsupported details in an author query outside the paper.
 
-Each row in the optional `values.csv` checks one reported metric. With `scope=group`, specify the group name. Leave it blank for `pooled` and `equal`. Choose `n`, `baseline`, `current`, `change`, `distance` or `relative` for `metric`. Use `count` for sample size, `%` for relative change, or the units above. Enter the **published or draft value** in `value`, including `NA` if undefined. Set `digits` to 0 through 10, using 0 for counts.
+**Results.** Start with the comparison, estimate, unit and uncertainty. Supply the statistic, degrees of freedom and exact or bounded p-value where applicable and available. Preserve inequalities and thresholds. A display rounded to zero does not establish a zero probability. Explain the practical size of the effect separately from the statistical decision.
 
-~~~csv
-scope,group,metric,unit,value,digits
-group,B,n,count,8,0
-pooled,,change,pp,10.0,1
-pooled,,relative,%,33.33,2
-equal,,current,%,62.5,1
-~~~
+**Figure and table notes.** Define one dot, line, box or band, the number of independent units, center, spread or interval, and the specific groups compared by each marker. If stars are present, map each to its threshold, test, comparison and adjustment. Check each actual panel against the source data. Report differences in sample size by panel.
 
-~~~sh
-python scripts/check_results.py observations.csv --scale events --reported values.csv --digits 3
-~~~
+## Reconcile repeated values
 
-The script calculates exactly from the decimal inputs and rounds once. The `--digits` option controls display precision only and defaults to two places. Each reported row uses its own `digits` for comparison. Trailing zeros are a separate formatting check. The default `--rounding half-up` rounds exact ties away from zero. Use `--rounding half-even` for ties to the nearest even final digit. Follow the analysis convention. Retrieve unrounded inputs before attributing a discrepancy to calculation error.
+Use a table with one row per *occurrence*. Record the claim ID, file version, exact location, reported value, unit, denominator, comparator, aggregation, precision, independently obtained value and disposition. Separate matched entries, explainable presentation differences, real conflicts and unverifiable entries. Count each group and reconcile with the expected number of occurrences. A value near the right number can still refer to the wrong outcome.
 
-Exit code 0 means computation completed and any supplied expectations matched. Without expectations it confirms calculation alone. Code 1 indicates reported values differ. Code 2 indicates an input, format or unit problem. The script rejects missing required values, repeated IDs, non-finite values, invalid denominators, incompatible units and duplicate checks. Inspect the meaning of units, hidden overlaps and selection bias separately. Never silently impute, drop records or change weights.
+When a value changes, inspect all occurrences including the abstract, highlights, translations, figures, supplements, replies and upload fields. Recheck the [interpretation](integrity.md#follow-a-claim-across-files) even if the rounded value stays the same. Leave inaccessible data explicitly unverified.
 
 ## When to revisit the original analysis
 

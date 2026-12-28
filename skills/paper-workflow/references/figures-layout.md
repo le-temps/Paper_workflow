@@ -26,6 +26,26 @@ Choose a table when readers need exact values more than trends. Put units in hea
 - **Diagrams and schematics.** Work in the author's chosen PowerPoint, vector drawing, diagramming or code source. Photographs can remain individual images. Keep text, axes, markers, shapes, arrows and equations individually selectable wherever possible. Snap connectors to the correct endpoints, group related elements and lock photo aspect ratios. Reopen the file, select text and move a node to test its connectors. A flat image pasted into a slide does not qualify as an editable reconstruction.
 - **When only an export is available.** Improve the layout or organize labels within the granted permissions. Leave unsupported details unresolved. If values must be read from the image, document the axis calibration, approximation and digitization error. Distinguish estimated readings from raw data. Check third-party licenses, adaptation terms and attribution before reusing assets.
 
+### Reconstruct or design a figure
+
+For a reconstruction, inventory the canvas, alignment guides, text, math, marks, connectors, legends, source assets and overlapping layers for each panel. For a new figure, first sketch the scientific relationships. Treat a concept rendering as a design draft. Use actual observations for measured examples and recompute quantitative plots from their sources. A visual prototype cannot supply missing values or labels.
+
+Use the author's preferred medium when available. Preserve the data mapping and reproducible source of statistical plots. In an editable slide or vector diagram, use native text, shapes and connectors. Import each irreducible observation separately. A screenshot underneath a few text boxes leaves most of the figure uneditable. If a format cannot express a feature, identify that component and keep its editable source.
+
+Build the most informative panel first. Render it, compare it with the reference at the same scale and fix the bounds, text and arrow endpoints before repeating it. Check the assembled canvas for clipping, different baselines, off-slide objects and unintended overlays. For a faithful reproduction, compare relative positions, line routes and proportions. Flag scientific errors in the reference before reproducing them or changing the science.
+
+For a series, keep a shared record of variable names, symbols, colors, line styles, panel letters, physical sizes and typography. Recheck other panels when the author changes one. Label necessary scale changes. Export from the most recent author-selected editable file. Compare the export with the rendered proof and keep the original intact.
+
+### Write the legend from the finished panel
+
+Orient readers to the subject and conditions. Follow the actual panel order. Explain axes, units, encodings, missing observations, normalization, reference lines, crops, spatial scales and selection of examples. For a quantitative panel obtain the independent unit, sample count, summary, error definition and test from the [statistical record](results.md#audit-and-write-statistical-reporting). Distinguish a schematic, a measured example and an aggregate. Test whether the panel and legend support the intended reading without the main text.
+
+### Turn a paper into a talk when requested
+
+Identify the audience, time, delivery language and main question. Choose the decisive comparison and work back to the minimum background and methods needed to read it. Give each slide a purpose. Trace claims to pages, figures or records in the speaker notes or citations. Explain material assumptions before the result that depends on them. Leave space for the most important contrary result and the applicable limit.
+
+Select panels for their evidence. Preserve scales, panel labels, experimental conditions and attribution. Split crowded displays instead of shrinking text. If a crop removes a shared legend or axis, restore it from the source. Keep titles and annotations editable. Render every slide and inspect its reading order, line breaks, font substitution and overlays at presentation size. Match numerical headlines to their sources. Distinguish the speaker's interpretation from the authors' findings.
+
 ## Check the figure at publication size
 
 Use consistent symbols, colors and line styles for each variable. Prefer shared scales and legends for the same quantity across panels. Flag differing ranges prominently. Use line weight, markers and position to distinguish visual priorities. Reduce the figure to publication size and check it in grayscale so that color alone never carries the conclusion. Check panel labels, superscripts, subscripts, minus signs, scale bars, error bars, arrows and legends for clipping or overlap.

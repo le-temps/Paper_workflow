@@ -42,6 +42,38 @@ Check the target journal’s current instructions and the authors’ original re
 - **Tools and disclosures.** Check the journal’s policy. Verify tool names, versions, and actual uses against records and author confirmation. Distinguish language editing, translation, analysis, content generation, and figure processing. If use conflicts with a proposed disclosure, describe the conflict, ask the user to clarify, and report the verified facts under the journal’s rules.
 - **Consistency across documents.** Compare the scope of manuscript declarations, submission questions, correspondence, and acknowledgments. Explain legitimate differences and preserve all applicable disclosures. Put unconfirmed details on a separate list for the authors. Keep guesses, example values, and unfilled prompts out of formal attachments.
 
+## Follow a claim across files
+
+Use one row per consequential proposition. Start with the author's actual draft, source files and decisions. If private notes are allowed, reuse existing tables. For read-only work keep the record in the conversation. Never place it in the submission.
+
+| Claim | Supporting record | Meaning and boundary | Where it appears | What would reopen it |
+|---|---|---|---|---|
+| Stable ID and precise wording | Input version and rows, source version and passage, author decision or proof step | Unit, direction, comparator, weights, uncertainty, eligible population and strongest competing explanation | Section, exact sentence, panel, table cell, supplement, reply, translation or form | Changed source, selection, calculation, scope, wording, file or review request |
+
+1. **Start independently at both ends.** Read the manuscript and record what it reports before recalculating. Separately reconstruct the result from the original inputs or read the cited passage. Keep an evidence location distinct from a location that merely repeats the claim. Six copies of the same number are one assertion.
+2. **Connect the rows.** Link each interpretation to the observations it needs. Give a causal explanation or a proposed application its own row. With several supporting sources, identify whether they establish separate parts, offer independent corroboration or reuse one sample. Record the strongest conflicting result.
+3. **Check the chain in both directions.** From a sentence, walk back to the result, analysis population, source and method. From a changed record, walk forward to every claim that uses it and to all dependent conclusions. Check the actual archive alongside the working files. A caption can stay numerically correct after a change in the population and still mislead readers.
+4. **Separate an invalidated check from an error.** When a dependency changes, mark the affected decision for review. Recover the earlier version, locate the first substantive difference and repeat the relevant [calculation](results.md), [source check](citations.md) or [review](peer-review.md). Retain unrelated findings. Page reflow reopens locations. A different comparator reopens the comparison and interpretations even if the displayed number stays the same.
+5. **Close only the checked items.** Read each affected sentence in context, including translated versions, table footnotes, highlights and correspondence. Confirm direction, units and scope in addition to the number. State the old and new meaning and any open question. A matching string alone never establishes support.
+
+For example, if the proportion changed from 40% to 45%, a caption giving a five-percentage-point increase and a reply giving a 12.5% relative increase can agree. A title claiming a 5% relative increase conflicts with both. If 40% and 45% were calculated on different populations, check comparability before describing any change. Treat these numbers as an illustration only.
+
+## Prepare a data or code availability statement
+
+Work backward from each main figure and table. Identify the minimum observations, processing instructions, source data, software version and parameters needed to rebuild it. Separate data collected by the authors, derived tables, reusable third-party inputs, software, protocols and restricted records. Establish who controls each one.
+
+| Actual access | Information the reader needs | Verify before writing |
+|---|---|---|
+| Public deposit | Repository, creators, record title, version, persistent identifier and applicable terms | Open the record without owner privileges where permitted. Match files to the analyzed release. Distinguish a reserved identifier, private reviewer link or embargo from a released dataset. |
+| Files in the paper or supplement | Exact file, table or sheet, column definitions and coverage | Recover the values for a key panel. A figure image alone rarely supplies the data behind it. |
+| Reused or mixed material | Cite the original providers and versions, give access routes and distinguish newly shared derivatives | Check redistribution rights, required credits and the reproducible selection procedure. Do not promise to redistribute another party's data. |
+| Controlled access | Reason for restriction, eligible applicants, decision maker, application process and conditions | Confirm the access procedure and authority with the authors. Never invent a review period, approval, contact, or promise of access on request. |
+| No new data | Explain what material was analyzed or developed, as applicable | Check for generated simulations, annotations, extracted review tables or derived data before making this statement. |
+
+For a repository request, compare discipline-specific and general repositories with the journal's actual requirements. Check versioning, preservation, ownership, access controls and the ability to cite the release. Prepare an inventory with filenames, formats, units, missing-value meanings, provenance, variable definitions, links between files, software requirements and a minimal reproduction example. Test that a reader can find, access, interpret and reuse the permitted material. Deposit, publish or change permissions only when explicitly authorized.
+
+Check the final statement against the Methods, data citations, acknowledgments, supplements, availability fields and editor's forms. For “可以申请获取”, establish who can apply, who decides and what can be released before translating it. A working private reviewer link belongs only in the permitted channel.
+
 ## Recheck claims after revision
 
 For each claim, read the original wording, revised wording, and supporting evidence in that order. Look for the precise basis of “all,” “first,” “independent,” “significant,” “proves,” “generalizable,” and “no effect.” Check whether narrowing the wording also removed a valid finding. Recommend retaining the claim, obtaining evidence, narrowing it, withdrawing it, or leaving it open for verification. Identify the passages affected. Resolve material conflicts in values or sources before polishing the prose.

@@ -19,13 +19,35 @@ Start with the author's or reviewer's exact question. State the claim, current s
 3. When working with human participants or restricted material, use the minimum de-identified information needed. Verify the institution, applicable policy, approval scope, consent, retention and sharing conditions. Base approvals, exemptions and amendments on real documentation. Distinguish approved work from proposed changes in protocols, data dictionaries, document inventories, timelines and committee replies. Do not proceed with restricted work without authorization.
 4. For qualitative studies, cover sampling, interviews or texts, analytic framework, coding disagreements, counterexamples, researcher positionality and anonymity. For mixed methods, identify where the two evidence streams inform each other. For theory, check assumptions, derivations, counterexamples and necessary conditions.
 
+## Recover a study from notes and files
+
+Separate the original account from your interpretation. For handwritten notes, screenshots, recordings or a partly completed spreadsheet, retain the source, page or timestamp. Check ambiguous labels, decimal points, minus signs and units against another record before entering them. Ask about an ambiguity only when it affects the analysis. Mark an undocumented condition as unknown. Do not reconstruct a selection rule solely from the observed sample.
+
+| Record | What to preserve |
+|---|---|
+| Study and run | Existing identifiers, date and time zone, purpose, protocol version, operator if relevant, planned comparison and status |
+| Samples and measurements | Parent sample, batch, independent unit, repeat, instrument or source, calibration, settings, units, exclusions and counts |
+| Computation | Input versions, analysis population, code version, environment, parameters, randomization, data splits, selection criteria and resource limits |
+| Outcome | Actual outputs and their locations, deviations, failed attempts, quality checks, observations and unresolved discrepancies |
+
+Preserve the project's naming scheme. Link a repeat to its parent and distinguish a repeat measurement from a new independent sample. Keep proposed runs separate from completed ones. If an experiment log is requested, provide a readable chronology and an inventory of inputs and outputs. Store it in the user's existing format and location when authorized. Keep names and restricted identifiers out of public materials.
+
 ## Execute and reproduce
 
-- Establish whether the request is for a plan, a run, a summary of existing logs or an independent recalculation. Before execution, inspect the actual scripts, parameters, input paths, dependencies, compute requirements and risk of overwriting files. Use the existing environment and a recoverable output location. Keep prior results. Run only authorized, inspected steps.
-- Record run ID, date, inputs and splits, code and environment versions, material parameters, randomization, comparison conditions, outputs and deviations. When appropriate, try a small run to check readability, record counts and units. For the full run, verify exit status, valid counts, missing or duplicate records and completion indicators. A launch message, prior output or partial run cannot substantiate a new result.
-- Diagnose failures and correct recoverable environment issues without changing scientific conditions. Document any change to samples, models or parameters and assess its impact on comparability. Keep unsuccessful combinations. During long runs, distinguish completed and outstanding work.
-- For independent checks, start at the earliest authorized input. Compare intermediate quantities, key statistics and final outputs on fixed inputs. Set tolerances and repetitions for stochastic results in advance. Identify the first divergence. Summary tables allow an arithmetic check only.
-- Report completed conditions, independent units, effect sizes, uncertainty and exceptions. If a result contradicts the proposed claim, explain the implications. Keep the [manuscript](write.md), [reply](respond.md) and [attachments](deliver.md) consistent.
+1. Establish whether the user wants a plan, an authorized run, a log summary or an independent recalculation. Inspect the procedure, dependencies, input paths, costs and possible overwrites. Use the existing environment and a recoverable output location. For a large run, first confirm that a small representative input yields the expected shape, counts, units and output format.
+2. Keep a comparison table of intended conditions, actual inputs, settings held fixed, run status and output. Separate training, tuning, configuration selection and final evaluation. Compare each baseline under comparable access to information and resources. For a component test state whether it involved retraining, removing a component at inference or changing multiple settings together.
+3. For a long run, monitor real milestones, log timestamps, output growth and process state. A quiet interval alone cannot establish a stall. Check the expected duration and evidence of active work. On interruption, inspect completed units, the latest valid checkpoint and partial outputs. Resume only when the input, configuration and recovery procedure are compatible. Avoid duplicate runs, silent condition changes and automatic retries of actions with side effects.
+4. Verify completion from the actual outputs, expected conditions, valid counts, completion indicators and error records. Keep incomplete and failed conditions visible. Diagnose the first difference between expected and observed counts before treating a new result as final.
+5. Reproduce from the earliest authorized input. Fix tolerances and repetition criteria before comparing stochastic outputs. Check input selection, preprocessing, intermediate values and aggregation in order. Distinguish a calculation from summary values, a rerun using the original pipeline, an independent implementation and new observations.
+6. Report completed conditions, independent units, estimates, uncertainty and exceptions following the [statistical checks](results.md). If the result weakens the proposed explanation, identify exactly what remains supported. Update the [manuscript](write.md), [reply](respond.md) and [attachments](deliver.md) only within scope.
+
+### Separate sample size, composition and chance
+
+When a reviewer challenges representativeness, first reconstruct all candidate units, eligibility, exclusions, selection dates and partitioning. Report condition coverage by independent units as well as records. A large number of related observations can coexist with a narrow range of conditions.
+
+Match the analysis to the concern. Vary sample size while balancing composition where feasible. Vary composition at a fixed size to examine selection. Use repeat runs at fixed inputs for algorithmic variability. Evaluate on new eligible observations when the question requires additional coverage. Keep the evaluation set and method comparable or state what changed. If size and composition change together, report the joint comparison. Variation among training runs and uncertainty over evaluation units answer separate questions.
+
+Describe how each dataset influenced decisions. Data used to choose a configuration contribute to selection even without parameter fitting. State which results are descriptive of those settings and what independent test would be needed for a broader inference. A sensitivity analysis can assess stability under the tested choices without proving adequate coverage of every population.
 
 ## Interpret the evidence
 

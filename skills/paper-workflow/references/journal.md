@@ -30,6 +30,15 @@ Summarize only the rules that affect the current work. Label each as **required*
 
 For the current round, give priority to confirmed editorial instructions and the live submission fields. Then consult the journal's guidance and templates for this article type, followed by publisher-wide rules. If sources conflict directly, show what each says, cite both and explain the practical consequence. Ask for newer correspondence or a decision on how to proceed. Factual disclosures must reflect the evidence.
 
+## Turn a rule into a checked deliverable
+
+For a submission, revision or proof, identify the destination of each requirement. A manuscript template governs the editable paper. The reviewer form can govern the order, colors and fields of a reply. The proof query sheet can require confirmations even where the article needs no change. Check the current stage separately for each document.
+
+1. Read the form, including instructions above the first field, table headings, comments, selection marks and notes on the last page. Distinguish the recipient, manuscript ID, article title, byline, corresponding author and signatory. Never change the byline or designated corresponding author merely because a different author signs a letter.
+2. Map each requirement to a file, page, field or action. For a length limit, record which text counts, how numbers or characters are counted and whether the portal applies a separate limit. State any unavoidable estimate. Check the completed output with the same convention.
+3. If the author asks what to upload, use the actual names of the current files and show which field receives each. When a portal allows one attachment per field, check whether the multi-file instruction applies within that field. Avoid bundling unrelated categories or assuming an optional field is a required upload.
+4. Verify the final [reply](respond.md) and [attachments](deliver.md) against the rule. Distinguish ready, requires a specified correction, author decision pending and inaccessible for verification. Distinguish a prepared file from a completed upload. Never promise an editorial outcome.
+
 ## Compare journals or change the target
 
 Screen candidates by the research question, evidence actually available, article type and intended readers. Use the same criteria across journals, guided by the authors' priorities. Check the official scope, recent comparable articles, article-type limits, data and materials sharing requirements and publication model. For fees, timelines or indexing, verify the official source, definition of each measure, applicable year and date checked. Separate compulsory charges from optional services. Historical turnaround times carry no guarantee for this paper. Topic overlap alone cannot predict acceptance.

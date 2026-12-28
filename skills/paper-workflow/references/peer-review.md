@@ -115,44 +115,25 @@ For an authorized revision, keep the same IDs and follow the [revision and respo
 4. **Keep rounds comparable.** Retain original IDs. Track new risks, additional editorial requests, and reopened issues separately. Under each unchanged criterion, assess whether the evidence grew stronger, the scope became more accurate, or the inference still goes too far. Improved fluency alone adds no evidence. Narrowing a claim can resolve overgeneralization while leaving a separately requested experiment outstanding.
 5. **Report what changed.** Give the number of original issues comparable across rounds. Identify those resolved this round, still open, unverifiable, or reopened after prior resolution. Count new issues separately. Missing evidence alone does not establish deterioration. Look for new contradictions between text, supplements, and letter. Use the [response guide](respond.md) to distinguish ready-to-use revisions from choices the author still needs to make.
 
-### Optional file checks across rounds
+### Reconstruct and verify the revision history
 
-For a brief or read-only review, work in the conversation. If longer-term tracking is useful and internal files are permitted, prepare the records yourself with the [review round checker](../scripts/review_round.py). Use local files you have verified and keep distinct copies for each round. The tool reads the manuscript and evidence and creates only the named new records. It cannot establish author intent or validate scientific judgments.
+For a read-only assessment use the conversation. When a project record is useful and permitted, reuse an existing table or notes. Identify the previous submission and current manuscript, supplements, reports and responses by round and content. A matching file digest can establish that two copies are identical. For a publisher's reformatted replacement, compare the text, data, figures and requests and record the transition. Preserve historical versions.
 
-Prepare the following UTF-8 CSV files. Keep questions and reasons in the appropriate working language, including Chinese.
-
-- Before reading the revision, create `criteria.csv` with the header `id,criterion`. Give each subquestion a unique ID and record the request and minimum supporting evidence. Keep IDs and criteria unchanged in the next round. Add new rows for new requirements.
-- After review, create `findings.csv` with the header `id,decision,status,evidence,reason`. Enter exactly one row per criterion ID. Give the precise location, original evidence, and change this round in `reason`.
-- For `evidence`, use `before` for the previous manuscript and `after` for the current manuscript. Give other file paths relative to the findings CSV. Separate entries with `|`, as in `after|tables.csv`. Include original comments, supplementary tables, data, or review notes when they also need tracking. Only `unverifiable` allows empty evidence. Explain what is missing in `reason`.
-
-Use English values for new records. The checker also accepts these Chinese aliases.
-
-| Field | Value | Chinese alias | Meaning |
+| Original requirement | Author action | Evidence at this round | Independent assessment |
 |---|---|---|---|
-| `decision` | `revise` | `修改` | The author chose to revise. |
-| `decision` | `revise_partially` | `部分修改` | The author chose to make some of the requested changes. |
-| `decision` | `retain` | `保留原文` | The author chose to keep the original text. |
-| `decision` | `pending_author` | `待作者` | The author’s decision is pending. |
-| `status` | `resolved` | `已解决` | The original criterion is satisfied. |
-| `status` | `partial` | `部分解决` | Part of the requirement remains unmet. |
-| `status` | `unresolved` | `未解决` | The evidence shows the issue remains open. |
-| `status` | `worse` | `改后更差` | The revision made the original problem worse. |
-| `status` | `unverifiable` | `材料不足` | Available evidence is insufficient for a judgment. |
+| Original ID, verbatim request, subquestion and minimum criterion | Revised, partly revised, retained or awaiting a decision, with the actual reason | Before and after wording, new evidence and file locations | Resolved, partial, unresolved, worse or unverifiable, followed by the reason |
 
-A `pending_author` decision cannot be `resolved`. To mark a revision as resolved, include evidence from this round beyond `before`. If the manuscript files are identical, supply a separate file documenting the relevant change.
+Use the [bilingual status definitions](respond.md#verify-each-answer-against-the-revision). Preserve the meaning of older Chinese decisions such as 修改, 部分修改, 保留原文 and 待作者. A pending author decision stays open. A defensible decision to retain text can satisfy a request. If the document has not changed, verify the additional evidence or justified clarification before closing the item. Reading an existing record never proves the cited file is still current.
 
-Run the commands from the internal working directory, substituting actual script and file paths. Run `plan` when setting criteria, `record` after assessing the revision and recording author decisions, and `check` before delivery. The fourth command starts the next round.
+Match old and new requirements by meaning and round, especially after reviewers renumber or combine comments. Count every original subquestion once. Identify missing or duplicated IDs, changed criteria, newly requested work and old issues that have reappeared. For each comparable issue, count one of four transitions: stayed resolved, newly resolved, still open, or reopened. Keep unverifiable items distinguishable among open items. These counts must sum to the original comparison set. Show new requests separately. An absent issue in the latest letter alone tells you nothing about whether the change survived.
 
-```text
-python path/to/review_round.py plan plan1.json old.pdf criteria.csv
-python path/to/review_round.py record round1.json plan1.json new.pdf findings.csv
-python path/to/review_round.py check round1.json
-python path/to/review_round.py plan plan2.json new.pdf criteria2.csv --prior round1.json
-```
+### Decide what to repair next
 
-Repeat `record` and `check` with the new plan, findings, manuscript, and record names. The checker verifies file contents across rounds, continuity of criteria, and agreement between criterion and finding IDs. A differently named copy of the last manuscript can serve as the next baseline if its contents are identical. Preserve all files referenced by earlier records. If an official replacement such as a typeset version changes the file, inspect the differences, start a new record with the designated baseline, and explain the transition. Never alter old criteria or files to silence a warning.
+When the author asks for revisions, locate the earliest unsupported inference. Correct a mislabeled comparison at its source before adjusting wording elsewhere. For a weak argument, compare a precise reformulation with an extra analysis. Choose the smallest remedy that meets the original criterion and keeps the supported contribution. A required analysis remains a separate obligation.
 
-For `check`, exit code `0` means the records agree and every item is marked resolved. Code `1` indicates pending items. Code `2` means file or record verification failed. Stored digests can reveal file replacement. They cannot authenticate the source or detect a coordinated rewrite of all records. Verify text and annotation locations separately using the [delivery checks](deliver.md).
+Review the repaired manuscript against the fixed criterion without relying on the explanation in the reply. Look for a new contradiction, lost exception or changed denominator in the abstract, figures and supplement. Reopen dependent issues using the [claim record](integrity.md#follow-a-claim-across-files). If repeated edits merely exchange equivalent wording, stop. If the scientific judgment still depends on missing evidence, specify exactly what would change it.
+
+When a score is requested, use the supplied rubric or define observable anchors before scoring. Assess the question and contribution, design, evidential support, reasoning, reproducibility, presentation and venue fit separately. For each dimension identify evidence of adequacy, a repairable omission, a major threat or insufficient material. Use the original scale on re-review, identify the changed evidence and retain any critical objection in plain language. Never convert a mean score into a probability of acceptance.
 
 ## Evaluate the review criteria
 

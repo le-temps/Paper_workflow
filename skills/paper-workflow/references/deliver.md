@@ -50,23 +50,16 @@ Reopen the archive and verify members, names, directory structure, readability a
 
 ## Check page, line and annotation references in bulk
 
-Run the read-only [location checker](../scripts/check_locations.py) from the skill root. Replace the example paths with confirmed project files. Use `inspect` to examine the file structure and `check` to test locations in a CSV.
+Work from the promised changes in the response letter, original queries and actual attachments. Construct a list with one location per row, including request ID, file version, expected change, locator, observed content and judgment. Take the expectation from the original request or reply, independently of the target document. Check each unique item. Avoid saving any extra file for a read-only task.
 
-```sh
-python scripts/check_locations.py inspect manuscript.tex review.pdf
-python scripts/check_locations.py check locations.csv
-```
+| Material | How to locate the promised change | Check separately |
+|---|---|---|
+| Editable text or LaTeX | Open the designated source and included files. Locate a stable phrase or label and count the actual source lines. | Comments, disabled branches, generated bibliography and what reached the PDF. |
+| PDF | Compare the physical page index with the printed page label and use the printed margin numbers where provided. | The first and last line of the range, captions, columns, table cells, formulas and any reflow after rebuilding. |
+| Native PDF notes | Use the annotation list in a viewer or an available document tool. Check page, type, text, location and the mark on the rendered page. | A link or form field is not a proof comment. An empty highlight has a position but no response text. Printed highlighting may contain no annotation object. |
+| Word | Open the paragraph, section, table cell, footnote or comment in the correct revision view. Inspect both original and accepted text where relevant. | Deleted and moved content, headers, text boxes, comment replies, hidden revisions, numbering and true printed lines after rendering. |
+| Archive | Open the exact archive, resolve the member path including case, then inspect that member. | Duplicate entries, an outdated asset inside a current archive and accidental private attachments. |
 
-Prepare and verify the location sheet yourself. Keep it internal to the project and exclude it from attachments. Use the header `id,file,where,quote` with one location and a unique ID per row. Resolve relative file paths from the CSV's directory. Use `package.zip!main.tex` for a ZIP member. Take the expected quotation from the original comment, claim or promise in the response. Copying from the target location makes the check circular.
+For long reports, use available document search, extraction or table tools. Normalize spacing and line wrapping for candidate matches. Confirm the complete passage in context, including negation, signs, subscripts, decimal places and figure labels. An isolated number can occur on the right page in the wrong comparison. Inspect the rendered location where extraction is unreliable. Record matched, mismatched and unverified locations with reasons. Reconcile the total with the original location list and investigate unlinked changes.
 
-| `where` | Scope |
-|---|---|
-| `line:12-14` | Lines 12 through 14 in a text source |
-| `page:3` | Text on the third physical PDF page. Check printed page numbers separately. |
-| `note:3` | Text stored in native annotations on the third PDF page, regardless of the annotation count. A highlight with no comment contains no annotation text to match. |
-| `paragraph:8` | The eighth retained paragraph in the Word body XML. The count includes paragraphs in tables and empty paragraphs. It excludes deleted content and text boxes. It does not refer to a line on screen. |
-| `text` | Full extracted document text |
-
-Number pages, lines and paragraphs from 1. Plain text and the Word main document can be checked directly. Check revisions, headers, footnotes and comments separately. For PDFs, use an existing environment with PyMuPDF or pypdf. If neither is available, inspect the pages visually and report the method.
-
-The checker normalizes whitespace and Unicode compatibility characters. A match establishes only that the text occurs in the selected range. Manually verify case, formulas, superscripts, subscripts, meaning, context and the origin of each change. Assess the evidence, visual result and completeness separately. For a missing match, check the actual location and layout in the final file. If text extraction fails, read the rendered page. Compare ZIP contents with actual file references and journal requirements.
+For proofs, reopen a copy of each final attachment and toggle visibility of annotations or tracked changes. Check that the recipient can find the marked corrections and separate confirmations using the instructions in the reply. When a tool can only display a flattened page, state that native annotations remain unverified. An annotation count does not measure [coverage of editorial queries](respond.md#publication-proofs). Check the clean version independently and match every filename in the message to the intended attachment.

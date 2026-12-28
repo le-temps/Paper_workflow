@@ -38,9 +38,9 @@ When authorized to revise, implement the necessary changes in the main text and 
 5. **Report remaining issues.** Give precise locations, feasible corrections, and conditions for rechecking each unresolved point. Separate problems introduced by revision from new suggestions. Keep new preferences outside the previous round’s requirements. For a cumulative two-round review, also check whether previously resolved issues have returned.
 6. **Handle conflicting instructions.** Preserve each party’s wording and scientific rationale. Follow an explicit editorial ruling. Otherwise propose a revision that accommodates both concerns, or ask the author to choose if the positions are incompatible. If new evidence overturns an earlier reply, correct related statements in the current round and explain the change. Preserve earlier submissions intact.
 
-Use the English values in new CSV files. The tools also accept the corresponding Chinese values in older records.
+Use these judgments consistently in either language. Keep the internal assessment separate from the formal response.
 
-| Status | Chinese alias | When to use it |
+| Status | 中文 | When to use it |
 |---|---|---|
 | `resolved` | `已解决` | Evidence satisfies the original criterion, including a justified decision to retain the text. |
 | `partial` | `部分解决` | The revision addresses part of the requirement and a specific gap remains. |
@@ -66,19 +66,25 @@ Use the English values in new CSV files. The tools also accept the corresponding
 
 Read the original reports independently of the reply. **Count the questions in each comment before checking the letter.** Give each subquestion a unique ID tied to reviewer, round, and original number. Preserve the mapping and check the split manually for omissions. For short replies, check in the conversation. Keep read-only tasks free of new project files.
 
-When internal files are allowed, prepare the following UTF-8 CSV files yourself and use the [location and response checker](../scripts/check_locations.py). Keep each request in its original language, including Chinese. Set the environment variable `PAPER_WORKFLOW_LANG` to `zh` for Chinese checker messages. English is the default.
+Use the conversation or an authorized working table. Keep the original comment and its numbering intact in the formal reply. Split the obligations internally only. For each one record the original request, the authors' answer, evidence, action or reason for retaining the text, current status and every promised location.
 
-- `requests.csv` uses `id,request`. Enter one row for each subquestion, including confirmations that require no manuscript change.
-- `replies.csv` uses `id,answer,evidence,status,checks`. Enter the matching ID, substantive answer, supporting evidence or reason for retaining the text, your assessment using the five statuses above, and optional location IDs. Separate multiple IDs with `|`.
-- `locations.csv` uses `id,file,where,quote` as described in the [delivery checks](deliver.md). Where possible, verify claims of revision against the final attachments. For confirmations, deletions, and visual changes, inspect the files and compare versions directly. Record what you observed. Failure to find an old sentence alone cannot verify a correction.
+1. Compare the inventory from the original reports with the replies in both directions. Identify omitted questions, duplicate answers, replies with no original question, unsupported claims of completion and extra requests mistakenly attributed to a reviewer. When one answer serves several points, make its relevance to each explicit.
+2. Read each promised location in the [actual delivery file](deliver.md#check-page-line-and-annotation-references-in-bulk). A deletion requires comparing versions and inspecting what replaced the passage. A new figure requires inspecting the panel and caption. A confirmation requires the underlying fact or author decision. An answer confined to the letter may leave a requested manuscript correction outstanding.
+3. Check every summary in the editor letter against the detailed replies and files. A parent comment is complete only when all its obligations are met or resolved with a justified explanation. Report original comment counts separately from subquestion counts and author decisions. Keep missing evidence visible.
+4. For later rounds compare with the [previous findings](peer-review.md#reconstruct-and-verify-the-revision-history). Keep accepted history intact and focus the new reply on what has changed. If the user asks for a single combined message while preserving earlier text, separate rounds visibly and leave earlier wording untouched.
 
-Run this command from the skill directory, substituting the actual paths.
+### Handle difficult replies
 
-```text
-python scripts/check_locations.py coverage requests.csv replies.csv --locations locations.csv
-```
+| Situation | How to respond |
+|---|---|
+| The reviewer requests both another comparison and a narrower conclusion | Answer each part. Report the conditions, informative result and resulting scope. If one remains outstanding, explain why the other does not settle it. |
+| A requested experiment cannot be performed | Identify the inference at issue, the constraint that matters scientifically, evidence available now and the precise limit added to the paper. Discuss a proposed alternative with the author before promising it. |
+| A requested citation appears tangential | Read the work and compare the exact claim. Cite it at the supported clause or give a neutral, specific reason for retaining the existing references. |
+| The paper already contains the answer | Point to the passage. If it was easy to miss, state how the text or cross-reference now makes it findable. Avoid attributing fault to the reader. |
+| A suggested edit conflicts with the evidence | Acknowledge the reason for the concern and explain the evidence for a narrower correction. Check for an editorial ruling. Bring any unresolved decision to the author. |
+| A translated author note is ambiguous | Clarify whether “已补充” refers to added text, new data or a new analysis. Distinguish a proposed change from a completed action. Write in the requested language only after confirming the facts. |
 
-Omit `--locations locations.csv` if there is no location table. Any referenced location ID that cannot be matched still needs checking. Investigate missing or empty answers, absent evidence, extra IDs, open issues, unmatched locations, and unused location records. The counts describe record coverage only. Assess the scientific meaning of every reply and ask the author about missing facts or substantive disagreements.
+For a template with rating rows, copy the reviewer's actual selections even if the narrative suggests another rating. Verify headings, fonts, color instructions, response order and blank fields against the supplied or official form. Remove instructional text and examples. A missing public template does not establish that the decision letter has no private form.
 
 ## Publication proofs
 

@@ -29,6 +29,25 @@ Consider the vague passage “我们对两组的变化进行了全面分析。�
 | Both trajectories are documented | 甲组先升后降，乙组持续上升。 | Values rose and then fell in group A but continued to rise in group B. |
 | Only the comparison is documented | 我们比较了两组随时间的变化。 | We compared changes over time between the two groups. |
 
+## Diagnose formulaic writing without erasing the author
+
+When asked to make a passage sound natural, diagnose a problem the reader can point to. Sentence length, a single transition or a familiar technical expression cannot identify who wrote the text. Prefer a specific observation, decision or disagreement that is already present in the evidence. Preserve the author's degree of confidence, characteristic phrasing and reasons for scientific choices.
+
+| What to examine | Diagnostic question and repair |
+|---|---|
+| Grand claims, prestige, unnamed authorities | Which result would justify the importance claimed? Replace praise and phrases such as “研究普遍认为” with the actual finding and attributable sources. Keep documented significance and necessary credit. |
+| Empty interpretations and appended participle phrases | Does the phrase after “highlighting”, “underscoring” or “充分说明” supply an inference the data support? State the inference and the evidence connecting it, or end with the observation. |
+| Unnatural rhythm | Read consecutive openings and endings aloud. Vary the subject when the actor changes. Keep parallel clauses that help compare conditions. Remove forced triads, theatrical contrasts, rhetorical fragments and punchlines that add no distinction. |
+| Overwritten nouns, adjectives and verbs | Restore a simple verb or “is” where a decorative expression hides the relation. Resolve stacked modifiers. Keep a single term for one measured quantity, even when it recurs. Verify that a stated range has comparable endpoints. |
+| Hidden agency | Identify who selected samples, excluded observations or interpreted an outcome. Use active voice when that decision matters. Keep a passive construction when the procedure or sample is the point and the actor is immaterial. |
+| Rehearsed transitions and endings | Remove announcements of what the paragraph will say, restatements of headings, generic optimism and conventional lists of challenges. End with the specific consequence or open question only if the paragraph needs one. |
+| Commentary left over from editing | Remove conversational agreement, apologies, knowledge disclaimers, references to earlier drafts and instructions to the writer from manuscript prose. Keep genuine version explanations in the response, source limits in the audit and required disclosures in their designated place. |
+| Visual emphasis | Check excessive boldface, decorative headings, isolated bullet labels, dashes, hyphenated compounds, quotation marks and punctuation against the actual genre. Preserve mathematical signs, meaningful compounds, official names, quoted text and journal conventions. |
+
+For a final pass, read once for science and once for voice. Try the original sentence again after changing its neighbors. Restore it if the surrounding edit solved the problem. In a review-only response give the location, short original wording, concrete reading difficulty and the smallest useful revision. When only the final prose is requested, return that prose alone.
+
+For example, “该方法显著提升了性能，充分体现了其广泛应用潜力” contains three separate judgments. If the record only documents shorter median processing time on one dataset, write “该数据集上的中位处理时间缩短了。” In English, “Median processing time decreased on this dataset.” Include the actual comparator and estimate when available. Retain a statistical claim or practical recommendation only if the relevant analysis supports it.
+
 ## Cut defensive prose and retain meaningful limits
 
 Before deleting a disclaimer, ask what a reader might then assume. Retain the boundary if readers could infer that an outcome was measured, an alternative ruled out or a result generalizes to a new setting. Cut apologies for hypothetical criticism. Preserve actual sources of bias, failed tests, conflicts of interest and required disclosures.

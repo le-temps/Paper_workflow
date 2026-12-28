@@ -10,6 +10,8 @@
 
 将整个 [paper-workflow 目录](skills/paper-workflow) 复制到个人技能目录 `~/.agents/skills/` 或项目内的 `.agents/skills/`。保留目录结构，确认所选技能目录下存在 `paper-workflow/SKILL.md`。
 
+更新已有安装时，请先保留个人修改，再用新版完整替换旧技能目录，避免合并文件夹后残留旧文件。
+
 ## 使用示例
 
 在 `$paper-workflow` 后直接说明任务。涉及多个版本或只希望修改一部分时，写明要处理的版本和范围。
@@ -36,16 +38,20 @@ $paper-workflow 逐条对照审稿意见、修订稿和回复信，找出漏答�
 |---|---|
 | [研究与文献](skills/paper-workflow/references/literature.md) | 明确研究问题，查找原始出处和相反证据。 |
 | [论文写作](skills/paper-workflow/references/write.md)与[双语校改](skills/paper-workflow/references/language.md) | 组织论证，逐段修改，核对中英文中的事实与结论范围。 |
+| [研究设计](skills/paper-workflow/references/study.md)与[真实性核查](skills/paper-workflow/references/integrity.md) | 核查实验记录、独立样本、复现条件、数据可用性与声明。 |
 | [结果复算](skills/paper-workflow/references/results.md)与[引用核验](skills/paper-workflow/references/citations.md) | 检查分母、比较口径、文献顺序和每个论断的实际依据。 |
+| [图表与排版](skills/paper-workflow/references/figures-layout.md)和[期刊规范](skills/paper-workflow/references/journal.md) | 追溯图中数据，检查最终尺寸，核对期刊官方模板。 |
 | [同行评审](skills/paper-workflow/references/peer-review.md)与[修回](skills/paper-workflow/references/respond.md) | 按明确标准审阅稿件，逐条核对回信承诺的修改是否落实。 |
 | [投稿与校样](skills/paper-workflow/references/deliver.md) | 核实目标期刊要求、文件版本、排版、附件与批注。 |
 
-## 可选工具与隐私
+## 核查方式与隐私
 
-随附的批量核查工具需要 Python 3.10 或更高版本。提取 PDF 文字和批注还需 `pypdf` 或 `PyMuPDF`。工具默认输出英文。将环境变量设为 `PAPER_WORKFLOW_LANG=zh`，即可让结果复算、首引顺序、文献记录、复审轮次及位置核对工具显示中文诊断信息。已有的中文记录仍可使用。
+技能内含主指令、12 份专题指南和 3 份可选的 LaTeX 信件模板。无需安装脚本、专用运行环境或其他技能。可以直接使用现有项目。任务较长时，助手会跟踪重要论断的依据和使用位置，检查证据变化对正文、图表、补充材料和回信的影响。
 
-[书目比对工具](skills/paper-workflow/scripts/check_sources.py) 默认离线运行。只有指定 `--online` 才会向选定服务查询 DOI。允许联网时，期刊与文献检索会使用公开信息。请将私人稿件、数据、评审记录和核查报告保存在仓库之外。
+助手按需使用当前会话中可用的检索、表格、计算、编辑和排版工具。查到文献记录后，还要核读原文才能判断引用是否恰当。报告中的数值和独立复算结果、页面上可见的高亮和可编辑的批注也会分开核对。无法完成的检查会明确列出。
 
-书目信息相符仍需进一步核读原文，才能判断引文是否支持相应论断。技能会区分作者确认、原始来源核对和实际复算。科学结论、署名与声明由作者最终确认。
+私人稿件、实验数据、评审记录和往来信件请保存在仓库外。要求仅查本地材料时，不进行外部检索。联网核查期刊和文献时只使用公开信息，遵守作者指定的访问范围。涉及重要研究决定和声明的事项由作者确认。
+
+[作者:letemps](https://github.com/le-temps) · [GitHub 主页](https://github.com/le-temps/Paper_workflow)
 
 [MIT 许可](LICENSE)
