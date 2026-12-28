@@ -1,115 +1,147 @@
-# 从第一次读稿到修回复审
+# Peer review from first reading to resubmission
 
-评审的目标是告诉作者，哪条主张能站得住、哪一步还缺证据、怎样修改才足够。默认只读。正文、补充材料、审稿报告和期刊政策各有不同用途。用户限制材料时遵守边界。
+Tell the author which claims the evidence supports, where the argument breaks down, and what would resolve each concern. Review is read-only by default. Respect the user’s limits on materials. Distinguish what readers can learn from the paper, what the supplements establish, what reviewers requested, and what the journal requires.
 
-## 先确定这一轮要判断什么
+## Choose the scope of this review
 
-| 请求 | 阅读和判断的范围 | 给作者什么 |
+| Request | What to read or examine | What to return |
 |---|---|---|
-| “快速看一下值不值得投” | 目标读者、题目、摘要、主图表、结论与必要的方法段 | 适配性、最重要的风险、下一项最值得核实的证据。写明抽读范围 |
-| “以审稿人角度完整评审，包括图表” | 全文、所有图表、补充、引用的关键依据及适用期刊标准 | 主要贡献、影响判断的问题、位置、证据、修改先后与复核标准。注明无法查到的材料 |
-| “只看研究设计或统计” | 研究问题、方法、计算、结果呈现和依赖这些结果的推论 | 设计能识别什么、估计是否可解释、复核和修复办法。不给整刊录用判断 |
-| “带我判断哪里有问题” | 先让作者说明最想保住的结论，逐问所需证据、最强反例、怎样区分，结合回答调整 | 每次一个具体问题，回答后指出证据与结论之间的距离，最后形成作者可执行的改稿顺序 |
-| “看第二轮是否答完了” | 固定原意见和上一轮承诺，按 [修回与校样](respond.md) 先查实际修订，后读回信 | 每个子问的证据、解决程度、遗留事项与新引入的问题 |
-| “看看我们的评审标准靠不靠谱” | 有独立判定的旧稿、已知缺陷或经授权的评审样本，按本页末节做对照 | 哪些问题容易漏、哪些容易误报、适用范围与下一轮如何验证 |
+| Quick assessment before submission | Intended readership, title, abstract, main figures and tables, conclusions, and essential methods | Fit, the leading risk, the most informative next check, and the limits of the sample read |
+| Full review including figures and tables | Entire manuscript, all figures and tables, supplements, key cited evidence, and applicable journal standards | Contribution, issues that affect the assessment, locations, supporting evidence, priorities, and criteria for checking revisions. Identify inaccessible materials. |
+| Design or statistics only | Research question, methods, calculations, reported results, and inferences that depend on them | What the design can establish, how to interpret estimates, and how to verify or repair the analysis. Withhold an overall publication recommendation. |
+| Guided self-review | Start with the conclusion the author most wants to retain. Explore the necessary evidence, strongest counterexample, and how to distinguish explanations. Adapt to each answer. | Ask one concrete question at a time. After each answer, explain the gap between evidence and conclusion. End with a practical order of revisions. |
+| Check a second-round response | Record the original comments and prior commitments. Follow the [revision and response guide](respond.md) to inspect changes before reading the new letter. | Evidence and resolution for each subquestion, remaining concerns, and problems introduced by revision |
+| Evaluate the review criteria | Earlier papers with independent assessments, documented defects, or authorized review samples. Use the [evaluation procedure](#evaluate-the-review-criteria) below. | Common omissions and false alarms, scope of applicability, and a plan to test the next version of the criteria |
 
-用户只问一条意见或一张图时，直接定位它，并读懂决定其含义的上下文。用户要求覆盖全部时，按目录、页码、图表编号、补充项目逐项核销，记录不可见或只抽查的部分。材料很长可分批取证，完成汇总前检查跨章节关系。
+For a single comment or figure, go directly to it and read the context needed to interpret it. For full coverage, check off sections, pages, figures, tables, and supplementary items. Record anything inaccessible or sampled. Long papers can be reviewed in batches. Check dependencies across sections before drawing conclusions.
 
-## 先写下判断依据
+## Set the criteria before assessing results
 
-- 从题目、稿型、领域、方法类型、投稿对象与作者指定范围确认文章在回答什么。区分该刊明确要求、领域惯例、对证据充分性的判断和个人偏好。没有刊名时用通用标准说明证据强弱，涉及期刊匹配时再问。
-- 在读结果或回信之前，尽可能先写下关键问题、最低支持条件、什么反例会改变判断。用户提供专门评审表时保留其措辞、选项和顺序。跨学科稿同时列出邻近领域读者需要的定义，评判标准随研究问题确定。
-- 如实说明读过哪些版本、有无看过作者的解释。用户明确要求相互独立的评阅且环境允许时，先只提供题目、领域、稿型和共同标准，待各评阅者固定标准后，再分别提供相同版本的稿件。各自先给出有出处的意见，再比较分歧。无法隔离已知信息时按同一读者多次核读，如实说明。不得把一次模拟写成多人盲审或真实期刊决定。
+Identify the question from the title, article type, field, methods, target venue, and requested scope. Distinguish explicit journal requirements, disciplinary conventions, judgments about evidence, and personal preferences. If the venue is unknown, use general evidence standards. Ask about the journal when fit matters.
 
-### 把学科标准写成能判定的问题
+Where possible, write down key questions, minimum supporting evidence, and counterexamples that would change the assessment before reading results or replies. Preserve the wording, options, and sequence of any supplied review form. For interdisciplinary work, list definitions readers from adjacent fields will need and select criteria according to the research question.
 
-先根据研究问题和稿型挑出会改变判断的几项标准。每项写清“要判断的主张、最低证据、反例、允许的其他解释、依据出处”。在阅读结果前尽量只用题目、研究类型、期刊标准和公开方案。若已经读过结论，记录其影响，不能追称预先设定。不凭偏好加门槛或事后挑选有利阈值。
+### Turn disciplinary standards into questions
 
-| 研究特点 | 先确定哪条标准 | 哪种情况会改变判断 |
+Choose the few criteria that could change the assessment. For each, record the claim, minimum evidence, a potential counterexample, plausible alternative explanations, and the basis for the criterion. At this stage, use the title, study type, journal standards, and public protocol where possible. If you have already seen the conclusions, disclose how that may affect judgment. Avoid presenting retrospective criteria as prespecified or choosing thresholds because they favor the observed result.
+
+| Study type | Question to settle first | Evidence that could change the assessment |
 |---|---|---|
-| 测量或实验 | 仪器、参照标准、独立重复和误差能否分辨所声称的差异 | 系统误差与观察差异同量级时，需说明校准和不确定性 |
-| 观察资料 | 目标群体、时间顺序与识别条件是否匹配措辞 | 已知混杂或选择过程同样能解释结果时，重审因果表述 |
-| 计算或预测 | 实际可用信息、比较资源和评价对象如何界定 | 分析选择接触了评价材料时，复核相应的独立性主张 |
-| 理论或形式推导 | 命题量词、前提和证明义务是什么 | 合法边界情形使结论失效时，检查能否限定命题 |
-| 质性或历史材料 | 引语来源、选材、解释过程与反例是否可追查 | 排除相反材料会改变解释时，要求说明选材或重新解释 |
-| 证据综合 | 检索边界、关联报告与合并条件是否可复核 | 同源样本重复计入、结局口径不可换算时，重审合并依据 |
+| Measurement or experiment | Can the instrument, reference standard, independent repetitions, and error estimates resolve the claimed difference? | If systematic error is comparable to the observed difference, examine calibration and uncertainty. |
+| Observational study | Do the population, time ordering, and assumptions needed for identification support the wording? | Revisit causal language if known confounding or selection could also explain the result. |
+| Computation or prediction | What information was available in practice, what resources did each comparison use, and what was evaluated? | Reassess claims of independence if evaluation material informed analytical choices. |
+| Theory or formal derivation | What are the quantifiers, assumptions, and steps requiring proof? | If a valid boundary case invalidates the conclusion, determine whether a narrower proposition holds. |
+| Qualitative or historical research | Can readers trace quotations, selection of material, interpretation, and counterexamples? | If excluding conflicting material changes the interpretation, seek a rationale for selection or reconsider the interpretation. |
+| Evidence synthesis | Can readers reproduce the search boundaries, links between reports, and conditions for pooling? | Revisit pooling when reports count the same sample twice or outcome definitions cannot be reconciled. |
 
-跨领域文章对不同主张分别选标准。例如提出了方法又推断应用效果，两者各需证据。缺少直接应用检验只限制相应推论。确认标准后再读结果。发现稿型判断有误时，保留原判断、调整理由和影响，避免边看结果边改规则。
+Apply separate standards to different claims in a cross-disciplinary paper. A proposed method and its claimed benefit in practice each need evidence. Missing application tests limit the corresponding claim. Once the criteria are clear, read the results. If the original article classification was mistaken, retain it in the record along with the reason for changing it and the implications for the review.
 
-## 分专长评阅
+## Organize a full review
 
-完整审稿让每个角度先形成自己的书面判断，再汇总。按论文学科确定具体专长，可合并接近的任务，保留各自的证据。短评或局部任务不强制生成分报告。
+Choose areas of expertise that suit the paper. Record an assessment from each perspective before combining findings. Closely related tasks can share a review if the evidence for each remains identifiable. Short or narrowly scoped reviews rarely need separate reports.
 
-- **期刊与读者。** 核实期刊实际征稿范围、稿型、读者需要和摘要承诺。注明哪些是硬性要求、哪些是对读者价值的判断。
-- **领域与贡献。** 用最接近的已有工作复述“原来知道什么、这篇多知道什么、条件是否能比较”。找可能削弱首创性的先行证据，写清检索边界。
-- **设计与推断。** 从最重要的比较追到采样、测量、统计方法和复现材料，特别核对不利结果与缺失。定性、理论研究按其取证逻辑评阅。
-- **邻近领域与应用。** 用其他领域读者能理解的语言重述主张。检查迁移假设、代价和使用风险，并指出是否误借其他学科的概念或标准。
-- **反方检验。** 为最强主张构造最有说服力的竞争解释，找对它最不利的证据。保留仍能成立的异议，说明它会动摇哪条结论。
+- **Journal and readership.** Verify the journal’s actual scope, article types, reader needs, and the promises made in the abstract. Identify binding rules separately from judgments about reader value.
+- **Field and contribution.** Compare the nearest prior work. State what was known, what this study adds, and whether the conditions are comparable. Look for earlier evidence that might limit a priority claim and state the search boundaries.
+- **Design and inference.** Trace the central comparison to sampling, measurement, statistical methods, and materials for reproduction. Look closely at unfavorable outcomes and missing observations. Use the appropriate logic of evidence for qualitative or theoretical work.
+- **Adjacent fields and applications.** Restate the claim for a reader outside the specialty. Check assumptions about transfer, costs, and risks of use. Flag any misapplied concepts or standards borrowed from another field.
+- **Competing explanations.** Build the strongest plausible alternative to the central claim. Search for the best evidence against that alternative. Preserve objections that survive and identify exactly which conclusion they challenge.
 
-确需独立评阅且获准使用隔离会话时，实际分开提供资料。只给共同标准、指定专长和同版材料，避免携带既有对话、其他评语、预期结果或作者自辩。每人先交自己的发现和无法判断之处，再开放相互对照。敏感材料仅在许可范围内使用。若不能隔离，分别核读并记录同一读者的多角度结论。匿名稿、独立会话、不同模型与独立人类专家评审是不同条件，不可混称。
+Anchor every finding in a specific manuscript location. Give the strongest evidence against your own judgment, whether it still holds, and what change would resolve it. Locate shared strengths as carefully as weaknesses. A supported finding of no substantive problem is legitimate. There is no quota of concerns per perspective.
 
-每份意见至少能回到具体稿件位置，说明反驳自身判断的最佳证据、判断是否仍成立，以及什么改动足以解决。不同角度共同认可的长处也要定位。各角度可给出有依据的“未发现实质问题”，不要求平均分配问题数。
+### Describe independence accurately
 
-## 完整评审怎样读
+Record which versions and author explanations each reader has seen. If independent reviews are requested, allowed, and technically possible, use isolated sessions. Start each reviewer with only the title, field, article type, assigned expertise, and shared standards. Once each has recorded the criteria, provide the same manuscript version and authorized materials separately. Exclude earlier conversation, others’ comments, expected outcomes, and author rebuttals.
 
-### 从题目读到主图
+Collect each reviewer’s evidence, conclusions, and uncertainties before comparing judgments. Keep sensitive material within the permitted scope. Where isolation is impossible, describe the work as several readings by the same reviewer. Anonymity, isolated sessions, use of different models, and independent human review are distinct conditions. Label simulations accurately and never present one simulated review as a blind panel or an official editorial decision.
 
-只凭稿件写下一句话，说明读者会以为作者发现了什么。和研究问题、预定主要结果及最重要的图表比较。如果标题许诺的范围更大，指出哪个量词、比较对象或因果动词扩大了范围。核实目标读者能否从摘要看出关键比较和新增认识。只凭选题热门、技术复杂或图多，不能得出贡献充分的判断。
+## Read the full paper
 
-### 从结论倒查方法
+### Compare the title and abstract with the main evidence
 
-对每项核心结论追到结果句、图表具体面板或单元格、产生它的分析和原始记录。查哪一步依赖未经验证的条件。无法接触原始记录时只判断报告是否充分。参照 [研究设计与复核](study.md) 与 [真实性核验](integrity.md) 选择相应核查。
+Using the manuscript alone, write one sentence stating what a reader would think the authors discovered. Compare it with the research question, planned primary outcomes, and most important figures and tables. If the title reaches further, identify the quantifier, comparator, or causal verb that extends the claim. Can the intended reader identify the key comparison and new finding from the abstract? Judge the contribution on its evidence. Popularity, technical complexity, and the number of figures cannot establish it.
 
-| 文章怎样得出答案 | 重点查哪一步 | 可改变判断的证据 |
+### Trace conclusions back to methods
+
+For each central conclusion, find the results sentence, exact panel or table cell, analysis that generated it, and original record. Identify any step that depends on an unverified condition. If the original records are unavailable, limit the assessment to the adequacy of reporting. Select relevant [study design checks](study.md) and [evidence and integrity checks](integrity.md).
+
+| How the paper answers its question | What to examine | Evidence that could change the judgment |
 |---|---|---|
-| 比较处理或群体 | 入组与排除、分配、混杂、失访、测量一致性、独立单位及主要对照 | 流程与分母、分析计划、组间差异、效应量与区间、合理替代分析 |
-| 预测或提出新方法 | 数据跨集合重叠、选择过程、预处理、基线公平性、资源差异、失败情形 | 可复核的划分与选择记录、同条件比较、分组表现、重复运行与敏感性结果 |
-| 阐述机制或理论 | 前提是否显式、推理有无跳步、变量与量纲、边界情况、可反驳预测 | 关键推导、反例、排除竞争解释的证据、适用域 |
-| 定性、案例或混合研究 | 为何选这些材料、材料如何形成编码和解释、立场与反例、各类证据如何衔接 | 原文语境、分析记录、反例处理、样本选择理由与隐私保护 |
-| 综述或汇总既有证据 | 检索遗漏、排除偏差、重复样本、研究差异、证据质量与综合方法 | 可重跑检索式、纳排记录、研究层次的数据、偏倚评估及敏感性分析 |
+| Compares interventions or groups | Eligibility and exclusions, allocation, confounding, attrition, measurement consistency, independent units, and primary comparator | Participant flow and denominators, analysis plan, group differences, effect sizes and intervals, reasonable alternative analyses |
+| Predicts outcomes or proposes a method | Overlap between data splits, selection, preprocessing, fairness of baselines, resource differences, and failures | Reproducible split and selection records, matched comparisons, subgroup performance, repeated runs, and sensitivity analyses |
+| Explains a mechanism or develops a theory | Explicit premises, gaps in reasoning, variables and dimensions, boundary conditions, and falsifiable predictions | Critical derivations, counterexamples, evidence excluding other mechanisms, and domain of validity |
+| Uses qualitative, case-based, or mixed methods | Reasons for selecting materials, how coding led to interpretations, researcher standpoint, contrary cases, and how evidence types connect | Source context, analysis records, treatment of contrary cases, sampling rationale, and privacy safeguards |
+| Reviews or pools prior evidence | Search omissions, exclusion bias, duplicate samples, differences between studies, evidence quality, and synthesis method | Reproducible searches, inclusion and exclusion records, study-level data, bias assessments, and sensitivity analyses |
 
-逐张看最终版图和图注。核查轴、色标、图例、单位、误差、基线、面板字母、样本数、示例选择及是否和文字相符。对每张表用表头和脚注还原一个关键比较。完整版检查正文能否独立解释主要结果，补充是否确实提供承诺的证据。仅有抽取文本时不声称已确认图片、字体和版面。
+Inspect each final figure with its caption. Check axes, color scales, legends, units, errors, baselines, panel letters, sample sizes, selection of examples, and consistency with the prose. Reconstruct one key comparison per table using its headings and footnotes. Check whether the main text explains the principal results on its own and whether the supplements contain the promised evidence. Text extraction alone cannot establish how images, fonts, and layout appear.
 
-### 追查作者最可能忽略的解释
+### Test the strongest alternative explanation
 
-1. 找最接近的既有工作和最不利于当前解释的证据。比较问题、对象、前提、资源和评价尺度。经允许检索时核读原始来源。只读稿件时明确区分“文中尚未区分”和“领域内尚无贡献”。
-2. 把最强的异议写成可以核验的条件。考虑选择效应、测量误差、其他机制、对照不足、偶然子集、反向因果、未报告的失败和外推过度。先在稿中主动找能驳回异议的证据。已经处理的移出问题清单，无材料支持的保留为疑问。
-3. 站在相邻领域读者或实际使用者角度，判断依赖条件、代价、风险及可迁移性。应用承诺需要直接证据。区分机制合理、在观察条件下有效、可推广和可以实际部署。
-4. 为关键异议找最小有效修正。按现有证据澄清、补报告、复算、补对照或收窄主张依次判断何者足够。若两个解释会导致相反结论且现有证据无法区分，明确说明需要的新证据。不可为凑意见强求无关实验。
+1. Find the closest prior work and the evidence most unfavorable to the paper’s interpretation. Compare questions, populations or objects, assumptions, resources, and evaluation scales. When searches are permitted, read the original sources. A manuscript-only review may show that the authors have yet to distinguish their work from prior research. It cannot establish an absence of contribution across the field.
+2. Express the strongest objection as a testable condition. Consider selection effects, measurement error, alternative mechanisms, weak controls, chance subgroup findings, reverse causation, unreported failures, and excessive extrapolation. Search the manuscript for evidence that would refute the objection. Remove concerns the paper already answers. Present unsupported possibilities as questions.
+3. Read as a neighboring specialist or practitioner. Identify dependencies, costs, risks, and limits on transfer. Claims of application need direct evidence. Distinguish a plausible mechanism, performance under observed conditions, generalizability, and readiness for deployment.
+4. Seek the smallest adequate remedy for each critical objection. Consider clarification from existing evidence, fuller reporting, recalculation, an additional comparison, or a narrower claim. If two explanations imply opposite conclusions and the available evidence cannot distinguish them, specify the new evidence needed. Avoid unrelated requests for experiments.
 
-对最强反例再做一次对照。假如作者解释成立，预期能看到什么？假如替代解释成立，同一证据会有什么不同？若两者对现有资料的预测相同，说明资料不能区分，保留两者都支持的较窄结论。若文稿已有足够反证，撤回质疑，必要时建议把反证放在更容易找到的位置。
+Revisit the strongest counterexample. What would the authors’ explanation predict? What different pattern would the alternative predict in the same evidence? If both predict the observed pattern equally well, state that the evidence cannot distinguish them and identify the narrower conclusion both support. Withdraw an objection when the paper supplies adequate counterevidence. If useful, suggest making that evidence easier to find.
 
-## 汇总成可行动的意见
+## Combine findings into an actionable review
 
-条件允许时，由未参与分项评阅的汇总者先读原稿并记录主要发现，再逐条回看各项评语和原始证据。同一读者汇总时也要重新回到稿件核对，注明实际安排。分清共同事实、不同解读和证据空缺。汇总发现新问题时另给依据，不能归给此前的评阅者。
+Where feasible, have someone who took no part in the specialist readings review the original manuscript and record key findings before comparing comments with the underlying evidence. If the same person combines the findings, return to the manuscript for verification. Describe the arrangement accurately. Separate shared facts, differences in interpretation, and gaps in evidence. Support any issue discovered during synthesis with its own evidence and attribute it to that stage.
 
-对有分歧的关键项，逐条写出支持证据、最强反证、处置及依据。只有一人提出的严重风险也要明确保留、限定或排除。排除须给能排除它的原文或材料。证据不足时列为待判，说明它阻碍的是哪项推论。两条建议冲突时，找各自想保护的科学判断，给出可兼顾的最低要求。确实互斥时把选择交给作者或编辑。
+For each disputed issue, give the supporting evidence, strongest contrary evidence, decision, and rationale. Address a serious concern even if only one reviewer raised it. Retain, qualify, or dismiss it explicitly. To dismiss it, cite the passage or material that rules it out. If evidence is insufficient, leave it open and identify the inference it blocks. When recommendations conflict, check their sources, assumptions, and strength of evidence. Identify the scientific concern each protects and seek a minimum solution that addresses both. Refer genuinely incompatible choices to the author or editor. Preserve unresolved counterexamples and say what would settle them. Voting, average scores, or fluent prose cannot remove a substantive defect.
 
-每条实质问题给稳定编号，写出“位置与原意 → 哪条证据矛盾或缺失 → 影响哪个判断 → 怎样改 → 改到什么程度算解决”。分清读者可见事实、评阅推断和待问作者。没有核实的参考文献、页码、阈值与期刊要求均不可写成依据。对值得保留的做法也指出为什么有效。
+Lead with the most important judgment, then describe the contribution and order concerns by impact. Give each substantive issue a stable ID and include five elements.
 
-- **影响核心结论或研究合规** 的问题先写。若替代解释足以推翻主张，证据未解决前保留该风险。若可通过缩小范围保住部分发现，指出仍成立的具体结论。
-- **影响复核或解释** 的问题列清缺少的条件、数字、说明或必要分析。**呈现问题** 单列，区分会改变阅读结果的误标和单纯偏好。
-- 多处文字源于同一个缺口时合并报告，列出所有受影响位置。意见冲突时核对资料、前提和证据强度，记录仍未裁决的实质反例及需要什么才能裁决。不可按票数、平均分或写作流畅度抵消实质缺陷。
-- 原则上先回答“现在最重要的判断是什么”，再给贡献和按影响排序的意见。用户需要模拟编辑决定时，解释哪些问题需要新研究、哪些可在当前材料内解决、哪些属小修。引用期刊实际用语或明确标为模拟建议。不要预测录用概率。只看局部时不作整稿决定。
-- 需要改稿时沿用上述编号，按 [修回与校样](respond.md) 落实和核查。真实审稿要求与自拟建议分开，自己的新增建议不进入冒充原意见的回复。
+1. Locate the passage and state what it claims.
+2. Identify the missing or conflicting evidence.
+3. Explain which judgment changes and why.
+4. Propose a feasible correction.
+5. Say how a later reviewer can verify resolution.
 
-## 追踪作者决定与后续几轮
+Separate facts visible to the reader, reviewer inferences, and questions for the author. Verify any references, page numbers, thresholds, or journal rules used as evidence. Explain why effective practices deserve to be retained.
 
-1. **回看上一轮。** 用上一轮实际送出的文件和原始问题，先固定每个子问的编号、判据和当时的证据缺口。若作者已经修改，先根据原问题重建最低解决条件，说明这是回溯判断。不能把上一轮的建议升级为本轮硬要求。编辑另有指示时保留旧记录，按新编号注明变动和适用轮次。
-2. **区分决定和结果。** 作者可修改、部分修改、保留原文或暂缓决定。记录选择依据、落实的动作及影响范围。不确定立场时问作者，不能从出现标记推断作者已经同意。作者接受修改也可能没有解决问题。原文已有充分证据时，澄清同样能解决质疑。
-3. **先读稿，再读信。** 条件允许时让未参与改稿的评阅者仅用原问题、固定标准和前后稿，独立判断新读者能否得到答案。逐项写下新旧证据、暂定结论和仍缺的材料，再查回复信。若读信后改变判断，记录是哪份可核实材料改变了结论。承诺未兑现、仅在信中解释和确实已改分开写。
-4. **保持可比。** 旧问题不改编号，新增风险、编辑追加要求和旧问题回退各自列清。比较同一判据下证据是否加强、范围是否更准确、推断是否仍过强。文字更流畅不等于证据更强。缩小结论解决了外推问题，也不能算完成了另行要求的实验。
-5. **交代质量变化。** 给出两轮都能核对的原问题数、其中本轮解决、仍有缺口、材料不足和已解决后又回退的编号。新增问题另计。材料不足不推定为变差。复查旧问题时也看改动有没有造成正文、补充材料与回信之间的新矛盾。按 [回复与校样](respond.md) 分别给出作者能直接采用的改法和待决事项。
+- **Core conclusions and compliance come first.** If an alternative explanation could overturn the claim, retain that risk until the evidence addresses it. If narrowing the claim preserves a finding, state exactly what survives.
+- **Reproducibility and interpretation come next.** Identify missing conditions, numerical values, explanations, or necessary analyses. Group problems arising from one gap and list all affected locations.
+- **Report presentation issues separately.** Distinguish misleading labels that change interpretation from stylistic preferences.
 
-### 可选的多轮文件核验
+If asked for a simulated decision, distinguish issues requiring new research, issues the authors can resolve with current materials, and minor revisions. Use verified journal terminology where available and clearly label the recommendation as simulated. Avoid acceptance probabilities and whole-paper decisions based on excerpts.
 
-单次短评或只读任务在会话中核对。需要长期追踪且可写内部文件时，使用 [轮次核验工具](../scripts/review_round.py)。由你整理内部表格，不要求用户填写。使用自己核实的本地文件，保留每轮独立副本，避免覆盖旧版。工具只读取稿件与证据、创建指定的新记录，不能证明作者的真实意图或科学结论。
+For an authorized revision, keep the same IDs and follow the [revision and response guide](respond.md). Separate actual reviewer requests from your own suggestions. Never insert an additional suggestion into a reply as if it came from the original report.
 
-- 阅读新稿前整理 UTF-8 表 `criteria.csv`，表头 `id,criterion`。每个子问一行，判据写明原问题要求和最低支持条件。下轮保留已有编号及判据，可增加新行。
-- 核查后整理 `findings.csv`，表头 `id,decision,status,evidence,reason`。每个编号一行。决定选“修改、部分修改、保留原文、待作者”之一。判断选“已解决、部分解决、未解决、改后更差、材料不足”之一。理由写出具体位置、原依据和本轮变化。
-- 证据栏用 `before` 表示前稿、`after` 表示本轮稿，其他文件填相对该表的路径。多处用 `|` 隔开，如 `after|tables.csv`。仅“材料不足”可留空，在理由中写出缺什么。原意见、附表、数据或评阅记录需要追踪时也可作为文件列入。
+## Track author decisions and successive rounds
 
-在内部工作目录执行，按实际位置替换脚本路径和文件名。第一条在确定判据时执行，第二条在完成评阅与作者决定后执行，第三条在交付前重查。
+1. **Recover the original requirements.** Use the previous submission and original comments to fix the ID, criterion, and evidence gap for each subquestion. If the author has already revised the paper, reconstruct the minimum conditions from the original requests and describe the assessment as retrospective. Preserve the distinction between advice and requirements. Record changed editorial instructions under a new ID with the applicable round and retain the earlier record.
+2. **Separate decisions from outcomes.** Record whether the author chose to revise, revise in part, retain the text, or defer a decision. Include the reasons, actions taken, and affected scope. If the position is unclear, ask the author. Markup alone cannot establish consent. An accepted edit may leave a concern open. A clarification can resolve a concern when the existing passage already provides sufficient evidence.
+3. **Read the paper before the letter.** When possible, have a reviewer who did not revise the paper assess both versions using only the original issues and fixed criteria. Can a new reader find the answer? Record previous and current evidence, provisional judgments, and missing materials before checking the reply. If the letter changes a judgment, identify the verifiable material behind that change. Distinguish unfulfilled promises, explanations confined to the letter, and changes made in the files.
+4. **Keep rounds comparable.** Retain original IDs. Track new risks, additional editorial requests, and reopened issues separately. Under each unchanged criterion, assess whether the evidence grew stronger, the scope became more accurate, or the inference still goes too far. Improved fluency alone adds no evidence. Narrowing a claim can resolve overgeneralization while leaving a separately requested experiment outstanding.
+5. **Report what changed.** Give the number of original issues comparable across rounds. Identify those resolved this round, still open, unverifiable, or reopened after prior resolution. Count new issues separately. Missing evidence alone does not establish deterioration. Look for new contradictions between text, supplements, and letter. Use the [response guide](respond.md) to distinguish ready-to-use revisions from choices the author still needs to make.
+
+### Optional file checks across rounds
+
+For a brief or read-only review, work in the conversation. If longer-term tracking is useful and internal files are permitted, prepare the records yourself with the [review round checker](../scripts/review_round.py). Use local files you have verified and keep distinct copies for each round. The tool reads the manuscript and evidence and creates only the named new records. It cannot establish author intent or validate scientific judgments.
+
+Prepare the following UTF-8 CSV files. Keep questions and reasons in the appropriate working language, including Chinese.
+
+- Before reading the revision, create `criteria.csv` with the header `id,criterion`. Give each subquestion a unique ID and record the request and minimum supporting evidence. Keep IDs and criteria unchanged in the next round. Add new rows for new requirements.
+- After review, create `findings.csv` with the header `id,decision,status,evidence,reason`. Enter exactly one row per criterion ID. Give the precise location, original evidence, and change this round in `reason`.
+- For `evidence`, use `before` for the previous manuscript and `after` for the current manuscript. Give other file paths relative to the findings CSV. Separate entries with `|`, as in `after|tables.csv`. Include original comments, supplementary tables, data, or review notes when they also need tracking. Only `unverifiable` allows empty evidence. Explain what is missing in `reason`.
+
+Use English values for new records. The checker also accepts these Chinese aliases.
+
+| Field | Value | Chinese alias | Meaning |
+|---|---|---|---|
+| `decision` | `revise` | `修改` | The author chose to revise. |
+| `decision` | `revise_partially` | `部分修改` | The author chose to make some of the requested changes. |
+| `decision` | `retain` | `保留原文` | The author chose to keep the original text. |
+| `decision` | `pending_author` | `待作者` | The author’s decision is pending. |
+| `status` | `resolved` | `已解决` | The original criterion is satisfied. |
+| `status` | `partial` | `部分解决` | Part of the requirement remains unmet. |
+| `status` | `unresolved` | `未解决` | The evidence shows the issue remains open. |
+| `status` | `worse` | `改后更差` | The revision made the original problem worse. |
+| `status` | `unverifiable` | `材料不足` | Available evidence is insufficient for a judgment. |
+
+A `pending_author` decision cannot be `resolved`. To mark a revision as resolved, include evidence from this round beyond `before`. If the manuscript files are identical, supply a separate file documenting the relevant change.
+
+Run the commands from the internal working directory, substituting actual script and file paths. Run `plan` when setting criteria, `record` after assessing the revision and recording author decisions, and `check` before delivery. The fourth command starts the next round.
 
 ```text
 python path/to/review_round.py plan plan1.json old.pdf criteria.csv
@@ -118,10 +150,12 @@ python path/to/review_round.py check round1.json
 python path/to/review_round.py plan plan2.json new.pdf criteria2.csv --prior round1.json
 ```
 
-下一轮用新的结果表和新记录名重复后两项核查。工具逐轮核对文件内容、判据是否保持、意见与结果编号是否一致。上轮定稿可改名，内容须与本轮基线一致。遇到编辑重新排版等正式换版，先核对换版差异，再以指定新基线另起记录并解释衔接。不要改写旧判据或旧文件来消除提示。
+Repeat `record` and `check` with the new plan, findings, manuscript, and record names. The checker verifies file contents across rounds, continuity of criteria, and agreement between criterion and finding IDs. A differently named copy of the last manuscript can serve as the next baseline if its contents are identical. Preserve all files referenced by earlier records. If an official replacement such as a typeset version changes the file, inspect the differences, start a new record with the designated baseline, and explain the transition. Never alter old criteria or files to silence a warning.
 
-`check` 返回 0 表示记录一致且均标为已解决，1 表示仍有待核项，2 表示文件或记录核验失败。记录中的摘要值可发现文件被换，不能验证来源身份或防止全套记录被共同改写。文字和批注位置另按 [交付检查](deliver.md) 核对。
+For `check`, exit code `0` means the records agree and every item is marked resolved. Code `1` indicates pending items. Code `2` means file or record verification failed. Stored digests can reveal file replacement. They cannot authenticate the source or detect a coordinated rewrite of all records. Verify text and annotation locations separately using the [delivery checks](deliver.md).
 
-## 检查评审标准本身
+## Evaluate the review criteria
 
-只在用户要求时使用经授权且已有人工作出独立判定的样本。先确定什么算一个问题、如何认定同一问题、严重程度和通过标准。遮蔽参考判断后评审，再与参考逐项配对。区分命中、重复、误报、漏报及参考本身有争议的项目。按稿件和问题类别列分母、召回率、精确率及严重遗漏，分母为零时标作不适用。误报率需要完整的阴性集合。多次评阅同一稿只能反映稳定性。用不同样本复核调整后的标准，小样本只描述观察结果。没有可靠参照时说明无法估计准确率。
+Only perform this evaluation at the user’s request. Use authorized samples with independent human judgments. Define the unit of concern, matching rules, severity levels, and threshold for passing before review. Hide the reference judgments during review, then match findings individually.
+
+Distinguish hits, duplicates, false positives, misses, and disputed reference judgments. For each manuscript and category, give denominators, recall, precision, and serious omissions. Mark metrics with a zero denominator as inapplicable. A false-positive rate requires a complete set of negative cases. Repeated readings of the same paper measure consistency only. Test revised criteria on different samples. With small samples, describe only what you observed. Without a reliable reference, state that accuracy cannot be estimated.

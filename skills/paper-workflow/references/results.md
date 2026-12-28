@@ -1,65 +1,65 @@
-# 从数据复算报告值
+# Recalculate a reported value
 
-用于有明确数据来源的结果核查。先读报告中要验证的**原句和单位**，辨明报告对象、对照、纳入条件、方向、总量与独立单位，再选择相应数据。数据不全时先核能复算的部分，说明还缺哪份记录。研究设计是否足以支持推论另按 [研究设计与复核](study.md) 判断。
+Read the **original sentence and unit** before opening the data. Identify the population, comparator, inclusions, direction of change, denominator and independent units. Recalculate what the available records permit. Name any missing records. Use [Study design](study.md) to assess the inference separately.
 
-## 核查前固定证据
+## Establish the evidence
 
-1. 保存原始输入的来源、获取方式、权限和版本，关联生成结果的分析脚本、环境、参数和运行记录。只在授权位置用去标识化副本工作。若需要整理数据，保留字段映射、筛选、连接、单位换算和纳排前后的计数。用稳定键对齐两列，检查未配对、一对多和重复记录，不能只按行顺序拼接。
-2. 区分单个观测、汇总行、独立分析单位与重复测量。核对组内和组间是否重叠、是否存在未知分母、缺测、删失或权重变化。出现冲突先查预设方案和最终分析记录，必要时问作者。不要为了对上文稿而事后更换口径。
-3. 把原稿文字、表格、补充和回复中的待核报告值独立摘录到检查表，保留原始定位。不得从复算输出反向填入期待值。不同版本若对同一步骤报了不同结果，分别核查，记录差异始于哪一步。
+1. Record provenance, access and permissions, input version, analysis code, environment, parameters and run logs. Use de-identified copies in an authorized location. Preserve mappings, filters, joins, unit conversions and counts before and after each exclusion. Join on stable keys. Check for unmatched, duplicated and one-to-many records.
+2. Distinguish raw observations, summary rows, independent units and repeated measures. Look for overlapping groups, unknown denominators, missingness, censoring and changed weights. Resolve discrepancies against the plan and the final analysis records. Ask the author if necessary. Do not choose the calculation that happens to match the draft.
+3. Transcribe expected values independently from the manuscript, tables, supplement and replies. Keep their locations. Never populate the expected values from the calculation under test. If two versions differ, identify the earliest step at which their results diverge.
 
-## 快速复算
+## Reproduce an aggregate
 
-[本地复算工具](../scripts/check_results.py) 使用 Python 3.10 或更高版本的标准库。它只读本地 UTF-8 CSV，允许字节序标记，打印输入文件的 SHA-256 和计算结果，不向外发送数据。文件摘要仅用于核对版本。命令从本技能目录运行，路径可以替换为实际工作路径。以下两张表均为合成示例。
+The [local calculator](../scripts/check_results.py) uses the Python 3.10+ standard library. It reads local UTF-8 CSV files with or without a byte order mark and prints results and input SHA-256 digests for version checks. It sends no data. Run the examples from the skill directory, substituting explicit project paths. Both tables below are synthetic.
 
-`observations.csv`
+Save the inputs as `observations.csv`.
 
-```csv
+~~~csv
 id,group,baseline,current,n
 1,A,1,2,2
 2,B,1,1,4
 3,B,1,1,4
-```
+~~~
 
-```sh
+~~~sh
 python scripts/check_results.py observations.csv --scale events
-```
+~~~
 
-每个 `id` 在整表中必须唯一，`group` 是分组名。两列依次是基准和当前条件，行内共享同一批观测和分母。汇总输入的各行应代表互不重叠的记录。`n` 是正整数，除事件计数外可整列省略，省略时每行计一个观测。若只有一组可给所有行同一组名。数值使用小数点，不附千分位、单位或百分号。
+Each `id` must be unique. Use one group name for an unstratified sample. The two conditions in each row share the same observations and denominator. Aggregated rows should cover disjoint records. The weight `n` is a positive integer. Omit the entire column to count one observation per row, except for event counts, where it is required. Use a decimal point, with no separators for thousands, unit labels or percent signs.
 
-| `--scale` | 两列输入 | 输出及差值单位 |
+| Scale | Values in both columns | Outputs |
 |---|---|---|
-| `value` | 单个数值或行均值 | 保留原单位，检查表中用 `value` 表示 |
-| `proportion` | 0 至 1 的比例 | 百分数 `%`，差值为百分点 `pp` |
-| `percent` | 0 至 100 的百分数 | 百分数 `%`，差值为百分点 `pp` |
-| `events` | 0 至 `n` 的整数事件数，每个观测在每个条件最多计一次，必须给出 `n` | 两列各自按事件数除以分母换算为百分数，差值为百分点 `pp` |
+| `value` | An individual value or row mean | Original unit, labeled `value` |
+| `proportion` | Fraction between 0 and 1 | Percent (`%`) and percentage point difference (`pp`) |
+| `percent` | Percent between 0 and 100 | Percent and percentage point difference |
+| `events` | Integer count from 0 to `n`, at most one event per observation per condition | Counts divided by denominators, expressed in percent, with differences in percentage points |
 
-- `group` 先在每个组内按 `n` 加权。`pooled` 合并全部观测，等同按组样本量加权。`equal` 先计算组均值再对组等权。`n` 一律报告该范围的总观测数，不代表独立组数。输入没有缺失行标识时，工具不能发现整批未录入的观测，应与原始样本清单对账。
-- `change` 是当前值减基准值，`distance` 是该差值的绝对值。`relative` 是在相应口径下先汇总两列，再将差值除以基准值并乘 100。基准为零时没有可定义的相对变化。负基准的解释依赖约定，本工具也显示 `NA`。指标越低越好时，负差值可能意味着改善，解释须与指标方向一致。
-- 例中按样本汇总从 30% 到 40%，差 10 个百分点，相对增加约 33.33%。按组等权从 37.5% 到 62.5%，差 25 个百分点。两种结果回答不同问题。先说明研究要估计的对象，再决定正文使用哪一种。
+- `group` weights rows by `n` within each group. `pooled` weights all observations equally. `equal` gives each group mean equal weight. The output `n` is the total observations in that scope. Count independent groups separately. Check against the sample inventory to detect entirely absent rows.
+- `change` equals current minus baseline. `distance` is its absolute value. `relative` divides the change by the aggregated baseline and multiplies by 100. The calculator reports `NA` for a zero or negative baseline. The former is undefined and the latter requires a stated convention. A decrease can be an improvement for a lower-is-better metric.
+- In the example, pooling gives 30% and 40%, a change of 10 percentage points or roughly 33.33% relative to baseline. Giving the two groups equal weight gives 37.5% and 62.5%, a change of 25 percentage points. State whose outcome the study aims to estimate before choosing the summary.
 
-## 对照报告值
+## Compare against reported values
 
-可选 `values.csv` 每行核对一个指标。`scope` 选 `group` 时给实际组名，选 `pooled` 或 `equal` 时组名留空。`metric` 的取值为 `n`、`baseline`、`current`、`change`、`distance` 或 `relative`。样本数单位填 `count`，相对变化填 `%`，其他按上表填写。`value` 列是**稿件报告值**，无定义时可填 `NA`。`digits` 是该项小数位数，取 0 到 10，样本数只能为 0 位。
+Each row in the optional `values.csv` checks one reported metric. With `scope=group`, specify the group name. Leave it blank for `pooled` and `equal`. Choose `n`, `baseline`, `current`, `change`, `distance` or `relative` for `metric`. Use `count` for sample size, `%` for relative change, or the units above. Enter the **published or draft value** in `value`, including `NA` if undefined. Set `digits` to 0 through 10, using 0 for counts.
 
-```csv
+~~~csv
 scope,group,metric,unit,value,digits
 group,B,n,count,8,0
 pooled,,change,pp,10.0,1
 pooled,,relative,%,33.33,2
 equal,,current,%,62.5,1
-```
+~~~
 
-```sh
+~~~sh
 python scripts/check_results.py observations.csv --scale events --reported values.csv --digits 3
-```
+~~~
 
-脚本从输入的十进制值精确计算，最后一次舍入。`--digits` 只控制总表显示，默认 2 位。对照时按检查表各项的 `digits` 判定数值是否相符，不检查末尾零的排版。默认 `--rounding half-up`，正负值恰好居中时向远离零的方向舍入。`--rounding half-even` 在正好居中时取末位偶数。遵循实际分析的约定。若输入本身已经舍入，优先找更高精度记录再判断。
+The script calculates exactly from the decimal inputs and rounds once. The `--digits` option controls display precision only and defaults to two places. Each reported row uses its own `digits` for comparison. Trailing zeros are a separate formatting check. The default `--rounding half-up` rounds exact ties away from zero. Use `--rounding half-even` for ties to the nearest even final digit. Follow the analysis convention. Retrieve unrounded inputs before attributing a discrepancy to calculation error.
 
-退出码 0 表示计算已完成且提供的核对项相符。未提供检查表时只能说明计算完成。1 表示有报告值不符，2 表示输入、单位或格式不适用。脚本拒绝缺失的必填值、重复编号、非有限值、无效分母、与指标不符的报告单位及重复的核对项。它无法自动发现编码正确但语义错误的单位、隐匿重叠或抽样偏差。不要默默插补、删行或换用另一种汇总方式。
+Exit code 0 means computation completed and any supplied expectations matched. Without expectations it confirms calculation alone. Code 1 indicates reported values differ. Code 2 indicates an input, format or unit problem. The script rejects missing required values, repeated IDs, non-finite values, invalid denominators, incompatible units and duplicate checks. Inspect the meaning of units, hidden overlaps and selection bias separately. Never silently impute, drop records or change weights.
 
-## 什么时候要回到原始分析
+## When to revisit the original analysis
 
-- 两列分母不同、抽样权重不等、重复测量、嵌套数据、匹配或删失时，根据实际设计分别处理分母与相关结构。对于中位数、分位数、非线性指标、模型调整量或随时间变化的风险，应回到原始观测和估计程序。不能把分组指标平均后当作总体估计。
-- 复核不确定性时查估计对象、有效独立单位、标准差或标准误、区间方法和置信水平。成对差异需要保留对应关系，聚类重采样需要按真正独立的单位抽取，不能由两列汇总均值推断配对误差或显著性。记录重复次数、随机性与模型假设，核对多次比较和敏感性分析的范围。
-- 说明本次究竟核查了版本、分母、算术、原始分析重跑还是跨条件复现。数值吻合并不证实原始数据真实或研究结论成立。对不一致项，保留双方依据、复算口径和受影响位置，追查到最早差异后按 [真实性核验](integrity.md) 修正相关文字、图表及回信。
+- Different denominators, survey weights, repeated measures, nesting, matching and censoring require the appropriate design. Return to the original observations and estimator for quantiles, nonlinear metrics, adjusted estimates and time-varying risks. Averaging subgroup statistics can change the estimand.
+- Check the estimand, effective independent units, standard deviation or error, interval method and confidence level. Preserve pairing for differences. Resample truly independent clusters when appropriate. Two marginal means cannot establish a paired uncertainty estimate or significance. Check repetitions, randomness, assumptions, multiple comparisons and sensitivity analyses.
+- Say whether you verified file identity, denominators, arithmetic, a rerun or replication under new conditions. Agreement alone cannot establish data authenticity or scientific validity. For disagreements, retain both sources, calculation, scope and affected locations. Trace the first divergence before applying [integrity checks](integrity.md) to the text, figures and response.

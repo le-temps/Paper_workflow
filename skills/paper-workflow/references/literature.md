@@ -1,44 +1,62 @@
-# 研究问题与文献
+# Research questions and literature searches
 
-## 从作者手上已有的东西开始
+## Start with what the authors have
 
-先看作者能提供的材料、实际想解释的现象和已有答案。把“为什么值得问、哪些方法能判别、已经观察到什么”分开梳理，再用一个句子写出对象、待区分的解释、可用比较与证据。若决定不了方向，拿两个确有取舍的候选问题询问作者，并说明各自需要的材料。已有明确问题时直接进入检索。
+Review the materials the authors can provide, the phenomenon they want to explain and the answers already available. Separate why the question matters, which methods could distinguish competing explanations and what has already been observed. In one sentence, identify the subject, competing explanations, feasible comparison and available evidence. If the direction remains open, ask the authors to choose between two questions with a meaningful trade-off. Explain what each would require. If the question is clear, begin the search.
 
-| 用户要什么 | 最合适的工作 |
+| What the user wants | How to proceed |
 |---|---|
-| 快速了解一个领域 | 读权威概览、最近的一手研究和主要相反证据，给术语、共识、争点和未覆盖之处，说明检索边界 |
-| 深入研究一个问题 | 将问题分解为可核实的小问，覆盖起源、当前解释、最接近的研究及替代解释。把每一步结论链接到具体证据，按需要给时间线、比较表和研究空白 |
-| 精读一篇文章 | 识别版本，解释研究问题、设计、图表、核心推理、最脆弱假设及可复用条件。指出哪些是原文、哪些是解读 |
-| 判断某句话有无根据 | 把句子拆为对象、时间、条件、方向和强度。追查原始来源及反证，按 [真实性核验](integrity.md) 给出支持程度和准确改法 |
-| 整理一组论文 | 先做可比的证据表，再按共识、差异和原因综合。若要写入正文，按 [论证与写作](write.md) 选择能推进当前论点的工作 |
-| 只帮我想，不要代写 | 用具体追问帮助作者比较候选解释。每次先回应上一个答案，聚焦最能改变下一步的问题，直到能提出可检验问题或说明还需什么 |
-| 更新已有综述 | 找到上次截止日期、策略和已纳入文献。补检遗漏、勘误、撤稿或新版本，记录改变哪些结论。做一次更新不能宣称已建立持续监测 |
+| A quick introduction to a field | Read authoritative overviews, recent primary research and the main contrary evidence. Explain terminology, consensus, disputes, gaps and the boundaries of the search. |
+| An in-depth investigation | Break the question into verifiable parts. Cover its origins, current explanations, the closest studies and alternative accounts. Link each conclusion to specific evidence. Add a timeline, comparison table or analysis of research gaps where useful. |
+| A close reading of one paper | Identify the version. Explain the question, design, figures, tables, central reasoning, most vulnerable assumption and conditions for reuse. Distinguish what the paper says from your interpretation. |
+| A check on one statement | Identify the subject, time, conditions, direction and strength of the claim. Trace the original source and counterevidence. Use the [integrity checks](integrity.md) to assess support and suggest precise wording. |
+| A synthesis of several papers | Build a table of comparable evidence. Synthesize areas of agreement, differences and their causes. For manuscript prose, follow the [writing guide](write.md) to select studies that advance the argument. |
+| “Help me think this through without drafting” or “只帮我想，不要代写” | Ask focused questions that help the authors compare explanations. Respond to each answer before asking the question most likely to change the next step. Continue until the authors can state a testable question or identify what is still needed. |
+| An update to an existing review | Recover the previous cutoff date, search strategy and included studies. Check for omissions, corrections, retractions and newer versions. Record which conclusions change. Describe a one-time update as such. |
 
-## 检索到什么程度
+## Set the search scope and decide when to stop
 
-1. 先界定对象、材料、场景、比较和时间范围。把同义词、缩写、历史称呼、中英文术语和邻近领域的不同命名分组。不同问题可分开查，保留有效检索式、实际日期、数据库和范围。用户限定文献库或只用附件时不越界。
-2. 先读能指向核心文献的材料，再追溯原始研究、前向引用、相似方法、不同场景的检验、失败和反向结果。学术检索和开放索引用于发现，出版社、会议录、正式仓库及更正通知用于确认。学科需要时查区域性数据库和本地语言材料，注明受限检索和不可访问的全文。
-3. 辨别预印本、正式版、同一研究的多篇报告、复用同一数据的工作和真正独立的重复验证。按标识符、题名、作者、样本与时间去重，保留版本关联。引用链逐层回到承载结论的来源。多个转引同一证据的条目不增加独立支持。
-4. 读原文中实际回答问题的段落、图表和适用条件。记录研究对象、设计、独立单位、分析、关键发现、误差或反例、局限、准确定位和可以支持的最窄主张。仅见题名、摘要、摘录或元数据时如实标记。要证明无法看到的细节时，问作者要全文或改用可核实证据。
-5. 区分研究结论真正冲突与定义、时期、估计对象或条件不同。列出支持、反对和仍无法区分的证据，再解释为何某一解释目前更可信。不能只按文章数量、被引次数或期刊声誉判断。检索未果写清查过哪里，不宣称历史上从未有过相关工作。
+1. Define the population or subject, material, setting, comparison and time window. Group synonyms, abbreviations, historical names, Chinese and English terms, and names used in neighboring fields. For example, a search on urban heat islands might include `城市热岛`, `热岛效应`, `urban heat island` and `UHI`. Search subquestions separately where helpful. Keep the effective queries, actual search dates, databases and scope. Respect restrictions to a specific library or supplied attachments.
+2. Start with sources that identify key studies. Follow references back to original work and citations forward to subsequent tests. Look for related methods, tests in other settings, failures and results in the opposite direction. Use scholarly search engines and open indexes for discovery. Confirm details with publishers, proceedings, official repositories and correction notices. Include regional databases and local-language literature where the field warrants it. Report restricted coverage and inaccessible full texts.
+3. Distinguish preprints, versions of record, multiple reports of one study, reuse of a dataset and independent replication. Deduplicate using identifiers, title, authors, samples and dates while retaining links between versions. Trace each citation chain to the source that carries the finding. Repeated accounts of the same evidence do not add independent support.
+4. Read the passages, figures and tables that answer the question, including their conditions of applicability. Record the study population, design, independent units, analysis, central finding, uncertainty or counterexamples, limitations, precise location and narrowest defensible claim. Say when access was limited to a title, abstract, excerpt or metadata. For a detail that requires inaccessible text, ask the authors for the full paper or rely on verifiable evidence.
+5. Check whether apparent contradictions reflect differences in definitions, periods, quantities being estimated or study conditions. Lay out supporting evidence, opposing evidence and results that cannot distinguish the explanations. Explain which account currently fits best and why. Paper counts, citation counts and journal prestige cannot decide the question. If a search finds nothing, state where you looked. Avoid claims that no such work has ever existed.
 
-普通检索在关键问题均有可定位依据、主要反方证据已查、继续检索未改变解释时可结束。用户要求全面或系统检索时遵守预先界定的范围，报告未完成的来源和可能的遗漏。新证据只在核读后写入稿件。
+An ordinary search can end once each key question has traceable evidence, the main counterevidence has been examined and further searches no longer change the interpretation. For a comprehensive or systematic search, follow the prespecified scope and report unfinished sources and likely omissions. Read and check new evidence before incorporating it into the manuscript.
 
-## 系统综述和定量综合
+## Conduct a systematic review or quantitative synthesis
 
-- 先确认是叙述综述、范围综述、系统综述还是定量综合。查适用的最新报告规范和期刊要求。核对预注册或方案、实际分工、纳排准则、主要结局、时间点、检索范围和偏离记录。没有事先方案就区分后设决定，不补造注册或双人筛选。
-- 对每个数据库保留实际检索式、日期、限制和导出数。依次对账去重、题录筛选、全文获取、排除理由、最终报告数与独立研究数。多篇报告同一研究要关联。独立筛选、分歧处理、排除理由和全文不可得分别统计，按真实记录画流程图。
-- 提取设计、对象、不同组、样本重叠、干预或暴露、结局、时间点、效应定义、单位、方差和调整变量。按研究设计选偏倚评估工具，写明每个判断的证据和影响。分开评价单项研究偏倚和整体证据可信度。
-- 合并前先判断问题、效应和单位是否可比。复查方向、尺度、零事件、共享对照、依赖效应和多时间点。说明合并模型及选择理由，给各研究贡献、合并效应和区间。适用时报告异质性、预测区间、单项影响、偏倚风险敏感性与小样本效应。避免用不显著的检验排除偏倚。不能合理合并时按可比条件分组综合。
-- 结论应能从纳入材料回查，保留不一致结果。只提供方案时用将来时。只有核实真实执行记录后才报告完成的方法和数字。
+- **Review design.** Establish whether the task calls for a narrative review, scoping review, systematic review or quantitative synthesis. Check current reporting guidance and journal rules. Verify the preregistration or protocol, actual division of work, eligibility criteria, primary outcomes, time points, search coverage and recorded deviations. Identify post hoc decisions when no advance plan exists. Report registration and independent screening by two reviewers only if the records confirm them.
+- **Selection and counts.** For each database, retain the actual query, date, limits and number exported. Reconcile counts through deduplication, title and abstract screening, full-text retrieval, exclusions by reason, final reports and distinct studies. Link multiple reports of the same study. Account separately for independent screening, resolution of disagreements, reasons for exclusion and unavailable texts. Draw the flow diagram from those records.
+- **Extraction and appraisal.** Extract the design, population, groups, overlapping samples, intervention or exposure, outcomes, time points, effect definitions, units, variances and adjustment variables. Choose a risk-of-bias tool suited to the design. Explain the evidence and implications for each judgment. Assess bias in individual studies separately from the certainty of the overall evidence.
+- **Pooling.** Check that the questions, effects and units are comparable before combining estimates. Review effect directions, scales, zero events, shared controls, dependent effects and multiple time points. Explain the model choice and report each study's contribution, the pooled estimate and its interval. Where applicable, report heterogeneity, prediction intervals, individual study influence, sensitivity to risk of bias and small-study effects. A nonsignificant test cannot rule out bias. If pooling is unjustified, synthesize findings in comparable groups.
+- **Reporting.** Trace conclusions to included sources and preserve inconsistent results. Use future tense for a protocol alone. Describe methods as completed and report counts only after verifying the execution records.
 
-## 作者阅读记录与重新核验
+## Record author reading and recheck claims
 
-可以使用当前会话、作者指定书目库或已有项目记录。区分作者亲自读过、工具读到的内容、证据是否支持某句。用户确认了所读版本时只更新对应版本的阅读状态，撤销时保留更正过程。全文可用、已被引用或已检索均不能自动替作者勾选“读过”。
+Use the current conversation, an author-designated library or existing project records. Keep three judgments separate. What did the author personally read? What material did the tool inspect? How well does that source support the claim? Only an explicit author confirmation establishes that the author read a particular version. Access, retrieval or citation cannot establish this. Preserve the history if the author withdraws a confirmation.
 
-记录的单位是具体来源版本和待核主张。用户要求重新检查、来源更新、发生更正、换了被引句或证据定位变化时，将对应的旧判断注明失效，核实后重新记录。其他条目的记录照常沿用。用户要求保存进度时可用 [来源记录工具](../scripts/source_notes.py)，指定内部 CSV，避免改动正式文献库。
+Track each combination of source version and claim. When the user requests another check, a source changes or is corrected, the cited sentence changes or the evidence moves, mark the affected judgment as pending. Record a new verdict after verification. Carry forward unrelated checks.
 
-- `python scripts/source_notes.py notes.csv show` 查看各版本的当前状态。路径按实际工作位置传入，脚本在本技能目录。
-- `read` 或 `withdraw` 后给出来源键和版本，仅在用户明确确认或撤销时使用。可加 `--note` 说明。
-- `verify` 后给出来源键、版本和 `--claim`、`--result`、`--where`。实际查过材料后记录核对结论及原文位置。`--result` 可为 `支持`、`部分支持`、`仅背景`、`相反`、`无法核实`。
-- `recheck` 后给出来源键、版本和 `--note` 写明失效原因。指定 `--claim` 仅重查这一条，否则将该版本全部旧判断转为待核。不会删除原文或作者的阅读记录。
+When the user wants progress saved, use the [source notes tool](../scripts/source_notes.py) with an internal project CSV. Leave the formal reference library unchanged. Run the commands from the skill root, substituting actual project paths, source keys, versions and claim IDs. These examples illustrate separate actions.
+
+```sh
+python scripts/source_notes.py notes.csv show
+python scripts/source_notes.py notes.csv read S01 v2 --note "Author confirmed reading this version"
+python scripts/source_notes.py notes.csv verify S01 v2 --claim C01 --result partial --where "Table 2, row 4"
+python scripts/source_notes.py notes.csv recheck S01 v2 --claim C01 --note "The cited sentence changed"
+python scripts/source_notes.py notes.csv withdraw S01 v2
+```
+
+- Use `show` to inspect the current state of each version in an existing notes file.
+- Use `read` or `withdraw` with a source key and version only when the author explicitly confirms or withdraws that reading record. Add `--note` if useful.
+- Use `verify` after inspecting the source. Supply the key, version, `--claim`, `--result` and `--where` with the original evidence location. Select the result below that fits the claim.
+- Use `recheck` with the key, version and a required `--note` explaining why the previous judgment is stale. Set `--claim` to reopen one claim or omit it to reopen all existing judgments for that version. The source and author reading history remain intact.
+
+| `--result` | Legacy Chinese alias | Meaning |
+|---|---|---|
+| `supported` | `支持` | The source supports the claim as written. |
+| `partial` | `部分支持` | The source supports only part of the claim or a narrower claim. |
+| `background` | `仅背景` | The source provides context only. |
+| `contradicted` | `相反` | The evidence runs counter to the claim. |
+| `unverified` | `无法核实` | Available material is insufficient to verify the claim. |

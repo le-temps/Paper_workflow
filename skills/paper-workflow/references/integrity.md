@@ -1,50 +1,53 @@
-# 真实性核验与论证复核
+# Verify claims, sources, and disclosures
 
-## 先划定能够验证的范围
+## Define what the evidence can establish
 
-按本轮要求选用稿件、数据、运行记录、原始材料与公开来源。只给稿件时可查内部一致性。拿到原始结果或记录才谈溯源与复算。用户指定只看论文时，站在读者角度评估可见证据。稿件自洽、引用存在、实验确曾实施是不同问题。不得替作者证明未见过的研究过程。
+Use only the materials in scope for this task. A manuscript alone lets you check internal consistency and assess what a reader can infer. Tracing a result to its origin or recomputing it requires the relevant outputs, data, or records. When the user limits review to the paper, stay within that boundary. Keep three questions separate. Is the account consistent? Does the cited source exist? What evidence shows that the reported work took place? Never certify a process you could not inspect.
 
-优先核题目、摘要、亮点、主结果、关键图表、结论、受质疑和新增的内容。明确要求逐条或终审时遍历本轮范围内全部条目，报告覆盖数与总数。重要的证据记录可用下表，单项核查可简写。记录放在工作区或会话中。
+Start with the title, abstract, highlights, main results, key figures and tables, and conclusions. Prioritize disputed claims and new material. For an item-by-item check or a final audit, cover every item in scope and report how many you checked out of the total. Keep notes in the conversation or an authorized workspace. For one claim, a brief note can replace the table.
 
-| 编号与原句位置 | 要核实的最小命题 | 证据、版本及精确位置 | 实际核查动作与结果 | 可用表述或待问 |
+| ID and original location | Smallest claim to test | Evidence and version | Check performed and outcome | Wording or open question |
 |---|---|---|---|---|
-| 章节、图表或意见号 | 对象、条件、比较、方向与范围 | 本地表格单元、运行记录、原文段落或正式链接 | 复算、核读、仅元数据、作者确认、冲突或无法核实 | 与证据相称的句子或明确缺项 |
+| Section, figure, table, or comment number | Population or object, conditions, comparison, direction, scope | Exact cell, run record, passage, or official link | Recalculated, read in context, checked metadata only, confirmed by author, conflicting, or unverifiable | A sentence the evidence supports or a specific missing fact |
 
-## 结果与方法
+## Trace results back to methods
 
-1. 从结论反查结果，再回到数据和产生结果的程序、方案、记录或证明。区分计划、实际执行、事后解释与作者回忆。仅当有证据时写“预先确定”“随机”“盲法”“独立”“已复现”。版本冲突时列出具体差异，询问哪一份是最终分析依据，避免按结果好坏选版本。
-2. 对齐对象、独立单位、观测总数、重复测量和排除标准。重建分母与样本流转，查重叠、时间依赖、缺失和事后筛选。必要时逐层核对数据用于拟合、选择、预处理、阈值设定和最终评价的情况。未更新参数本身不能保证独立评价。
-3. 有材料时用未舍入数值复算关键汇总与差值。区分百分比与百分点、相对与绝对变化、按样本汇总与分组等权、单次结果与跨次均值。相对变化写清基准，基准为零时不报相对百分比。复查正负、指标方向、单位换算与舍入能否解释差异。
-4. 对照研究设计检查估计量、配对或嵌套、推断单位、区间构造、误差线、检验及多重比较。解释“±”的来源。关注效应大小与精度，显著性须有对应检验。重采样反映特定抽样过程的不确定性，不能补足缺失人群或条件。未发现差异不能直接写等效。
-5. 交叉检查摘要、图表、补充、回信和投稿字段。若结论依赖某个选择，检查有无替代解释、反向结果、选择偏差或相同条件的对照。观察关联、理论动机、机制证据、受控因果和外部推广分别措辞。结果只支持较窄命题时直接写窄命题。
-6. 对请求补实验的意见，明确现有证据覆盖了哪部分、还缺哪部分。用户授权执行时按可比条件设计、保留原始输出与偏离记录，再报告实际结果和失败情形。待执行的方案、局部试跑、沿用旧结果均须标清。作者提出某种解释时也要核对证据。
+1. **Follow each conclusion to its source.** Find the reported result, then the data and the code, protocol, records, or proof that produced it. Distinguish plans, actual execution, later interpretation, and author recollection. Use terms such as “prespecified,” “randomized,” “blinded,” “independent,” and “replicated” only with supporting evidence. If versions conflict, list the differences and ask which version underlies the final analysis. The most favorable result is no basis for choosing a version.
+2. **Reconstruct the sample.** Identify the study population, independent units, total observations, repeated measurements, and exclusions. Rebuild the denominators and track how observations entered and left the analysis. Check overlap, dependence over time, missingness, and post hoc filtering. Where relevant, trace data use through fitting, selection, preprocessing, threshold setting, and final evaluation. Even with fixed model parameters, choices informed by evaluation data can compromise independence.
+3. **Recalculate key comparisons.** Use unrounded values when available. Distinguish percentages from percentage points, relative from absolute changes, pooled results from equally weighted group summaries, and single runs from averages across runs. State the reference value for relative change. Omit relative percentages when that value is zero. Check signs, which direction indicates improvement, unit conversions, and whether rounding accounts for discrepancies.
+4. **Check inference against the design.** Examine the estimator, pairing or nesting, unit of inference, interval construction, error bars, tests, and handling of multiple comparisons. Establish what “±” represents. Report effect magnitude and precision. Verify the test behind any claim of statistical significance. Resampling quantifies uncertainty under a particular sampling process. It cannot supply evidence for missing populations or conditions. Failure to detect a difference does not establish equivalence.
+5. **Test the interpretation.** Compare the abstract, figures, tables, supplements, response letter, and submission fields. If a conclusion hinges on one choice, look for alternative explanations, results in the opposite direction, selection bias, and comparisons under matched conditions. Distinguish observed associations, theoretical rationale, mechanistic evidence, causal effects under controlled conditions, and generalization to other settings. If the evidence supports only a narrower claim, state that claim directly.
+6. **Handle requests for new experiments.** Identify what existing evidence answers and what remains open. When authorized to run the work, use comparable conditions, retain raw outputs and records of deviations, and report the actual results, including failures. Label proposals, partial trial runs, and reused results explicitly. Check the evidence for explanations supplied by the authors as well.
 
-## 逐条核引文
+## Check each citation in context
 
-- **存在与身份。** 从成稿及补充材料提取文中引文和文后条目，按标识符、标准化题名、作者和年份合并候选。打开 DOI、出版社原文页、正式会议录、数据仓库或权威索引。无 DOI 时按题名、作者与来源检索。核对作者顺序、题名、来源、在线与卷期年份、卷期、页码或文章号、版本、举办形式与日期等适用字段。检索未果只能标为暂未核实。
-- **版本与状态。** 核实预印本、正式版本、勘误、更正或撤稿，先读通知再判断被引结论是否受影响。软件与数据要对应实际使用的版本，原始来源、二次分析、工具文档各自承担合适的论据。
-- **支持关系。** 将复合句拆为可检验的主张，读原文方法、结果、表图与上下文，在每个引用位置记录“直接支持、部分支持、仅背景、相反、无法核实”。题名、摘要或数据库记录不足以证明正文细节。记录实际可见层级，需要全文时问作者索取。禁止拿主题相近的文献填空。
-- **修复与顺序。** 优先改窄原句、移动引文或换成已核读的一手来源。处理重复条目、同文异版、错号、错键、未引条目与悬空引用。按期刊的编号或著者年份规则复核首引、图注、表注、附录和补充材料。编辑源数据后重新生成文献表，核查最终渲染。没有刊群限制时按相关性和证据质量检索。
-- **可追溯性。** 留下问题条目、证据链接、原句位置、支持程度和具体修法。分别统计书目与正文引用位置。若一篇文献被多次引用，逐处核语义。不能把核实元数据算成读过全文。
+1. **Identify the work.** Collect in-text citations and bibliography entries from the finished manuscript and supplements. Group candidate matches by identifier, normalized title, authors, and year. Consult the DOI landing page, publisher, official proceedings, repository, or authoritative index. For works without a DOI, search by title, author, and venue. Check author order, title, venue, online and issue publication years, volume, issue, pages or article number, version, and conference format and dates where applicable. An unsuccessful search leaves the work unverified.
+2. **Establish which version applies.** Check preprints, the version of record, errata, corrections, and retractions. Read any notice before judging its effect on the cited finding. Match software and data citations to the versions actually used. Identify whether a claim needs an original study, secondary analysis, or tool documentation.
+3. **Assess each use.** Split compound sentences into testable claims. Read the source methods, results, figures, tables, and surrounding text. At each citation location, classify the evidence as direct support, partial support, background only, contradictory, or unverifiable. Titles, abstracts, and database records alone cannot establish details in the full text. Record what you could inspect and ask the author for the full text when needed. Topical similarity alone is insufficient grounds for a citation.
+4. **Repair the text and references.** Narrow the claim, move the citation, or substitute a primary source you have read and verified. Unless the user restricts the set of journals, select sources by relevance and evidence quality. Resolve duplicate entries, multiple versions, incorrect numbers or keys, uncited entries, and citations without matching records. Check first appearances, captions, table notes, appendices, and supplements under the journal’s numbered or author–date rules. After editing source records, regenerate the bibliography and inspect the rendered document.
+5. **Keep a traceable record.** For each problem, retain the reference, evidence link, sentence location, level of support, and proposed correction. Count unique bibliography entries and in-text citation locations separately. Check the meaning at every use of a repeated reference. Count metadata checks separately from full-text review.
 
-## 来源、图像与声明
+## Check provenance and image integrity
 
-检查原图、数据、改绘、引用、致谢和授权是否对应。辨别示意、模拟与原始观测。图像改动应有来源，检查面板误用、重复、裁切、对比度和色标是否改变解释。文本重合或图像相似只能提示复核，未运行可信检测时不声称通过查重或排除造假。
+Match original images and data to the published or proposed panels, redrawn material, citations, acknowledgments, and permissions. Distinguish schematics, simulations, and original observations. Trace image edits to their sources. Check for misplaced or repeated panels and assess how cropping, contrast adjustments, or color scales affect interpretation.
 
-姓名、单位、贡献、基金、伦理、知情同意、利益冲突、数据权限、其他投稿、全体批准、工具及其版本和实际用途按作者记录核实。没有材料不能默认“无”。如实际使用与拟披露内容相冲突，说明冲突并请用户澄清，按期刊要求如实表述。
+Textual overlap or visual similarity warrants further review. Describe any reliable checks actually performed and their limits. Never claim a manuscript passed a similarity check you did not run or that the absence of a match rules out fabrication.
 
-## 单独准备投稿声明
+## Verify author information and prepare declarations
 
-读目标刊的当前要求和作者提供的原始信息。按与本稿有关的条目补齐，优先把真正缺的事实集中问清。用作者真实贡献对应期刊采用的角色，区别承担工作、提供资源、共同撰写和批准定稿。保留姓名顺序与单位映射。基金名称、编号、受资助者、资助方作用及利益冲突分开核实。
+Check the target journal’s current instructions and the authors’ original records. Identify which declarations apply and ask about genuinely missing facts together where practical. An absent record is no basis for declaring “none.”
 
-核查研究伦理、同意范围、数据与代码的访问条件、期限、第三方许可和工具使用政策。工具名称、版本与实际用途以可验证的记录和作者确认为依据，区别润色、翻译、分析、生成内容与图件处理。核实稿内声明、投稿系统问题、回信和致谢的适用范围。若情况有别，解释缘由，避免为了统一而漏报。未确认的信息列在给作者的待核清单中，正式附件不得出现猜测、示例值或未填提示。
+- **Authorship and support.** Preserve name order and affiliation mapping. Match actual contributions to the journal’s roles. Distinguish performing the work, supplying resources, co-writing, and approving the final version. Confirm approval by all authors and any other submissions. Verify funder names, grant numbers, recipients, funder involvement, and competing interests separately.
+- **Ethics, consent, and access.** Check ethics review, the scope of informed consent, rights to use the data, terms and time limits for accessing data and code, and third-party permissions.
+- **Tools and disclosures.** Check the journal’s policy. Verify tool names, versions, and actual uses against records and author confirmation. Distinguish language editing, translation, analysis, content generation, and figure processing. If use conflicts with a proposed disclosure, describe the conflict, ask the user to clarify, and report the verified facts under the journal’s rules.
+- **Consistency across documents.** Compare the scope of manuscript declarations, submission questions, correspondence, and acknowledgments. Explain legitimate differences and preserve all applicable disclosures. Put unconfirmed details on a separate list for the authors. Keep guesses, example values, and unfilled prompts out of formal attachments.
 
-## 核对改动后的主张
+## Recheck claims after revision
 
-按相同次序核读改前、改后和证据。对“所有、首次、独立、显著、证明、可推广、无影响”等强断言追问对应依据。范围缩小也可能误删原本成立的发现。将各项处理为保留、补证、收窄、撤回或待核，说明每一步影响哪处文字。发现关键数值或来源冲突，先解决证据问题再润色。
+For each claim, read the original wording, revised wording, and supporting evidence in that order. Look for the precise basis of “all,” “first,” “independent,” “significant,” “proves,” “generalizable,” and “no effect.” Check whether narrowing the wording also removed a valid finding. Recommend retaining the claim, obtaining evidence, narrowing it, withdrawing it, or leaving it open for verification. Identify the passages affected. Resolve material conflicts in values or sources before polishing the prose.
 
-对需要终审的稿件，分别报告核对过的核心主张、文献条目、引文位置、复算的结果、图表与声明的范围。逐项列出无法核实或有争议的部分。若抽样，将选取依据和分母写清。不要把一个总体分数当作真实性结论。
+## Report findings the author can act on
 
-## 给出可执行判断
+Lead with issues that could change the main conclusion or block submission. Follow with wording and formatting fixes. Give the location, conflicting statements or evidence, consequence, and smallest adequate correction. Distinguish conflicting evidence, missing materials, restricted access, and facts only the author can confirm.
 
-先列会改变主要结论或阻碍提交的问题，再列可直接修正的表达与格式。每项给位置、冲突双方、影响和最小修正。对证据冲突、材料不足、权限受限和作者专属事实分别处理。报告已经读到哪里、算过什么、哪些只是作者确认。改后重核受影响的主张、交叉引用及交付文件。
+For a final audit, give separate coverage counts for core claims, bibliography entries, citation locations, results recalculated, figures, tables, and declarations. State what you read, what you recomputed, and what rests solely on author confirmation. List each disputed or unverifiable item. If you sampled, give the selection rationale and denominator. An overall score cannot establish research integrity. After corrections, recheck affected claims, cross-references, and deliverables.

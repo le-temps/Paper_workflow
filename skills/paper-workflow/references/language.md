@@ -1,110 +1,127 @@
-# 中英文学术表达与校改
+# Writing and editing in English and Chinese
 
-先读作者指定的范围、相邻文字和必要的图表。写出读者能复述、能核对、能辨认出作者判断的文章。以下例句均为虚构的语言示范，不能作为研究事实写入稿件。
+Use the requested language for the manuscript. Draft original prose in either language and edit it on its own terms. For translation, carry over the reasoning, evidence and author's stance while choosing a natural structure for the target language. All examples below are fictional illustrations of wording. Never use them as study findings.
 
-## 先认出作者想说什么
+## Recover the author's meaning and voice
 
-只做语言校改时，先用一句平实的话复述原意。弄清谁在什么条件下做了什么、和谁比、得到了什么、证据支持怎样的判断。若一句话有两种会改变科学结论的读法，先看定义、相邻段落和图注。仍无法辨明时，简述两种读法及各自影响，请作者确认原意，继续改其他确定的部分。
+Read the requested passage, its immediate context and any essential figures or tables. Restate the meaning in plain language. Who did what and under which conditions? What was compared and what judgment does the result support? If two readings would change the scientific conclusion, check definitions, neighboring paragraphs and captions. If ambiguity remains, explain both readings and their consequences, ask the author which was intended and continue with unambiguous passages.
 
-从同一作者已确认的文字中选几段作为参照，观察惯用人称、术语、解释密度、句长变化和怎样表达保留意见。期刊有明确规定时遵守其拼写和格式。改掉有碍理解的句式，保留作者有辨识度的判断、例子和节奏。没有样文时采用朴素、准确的学科常用语，不虚构个人经历、语气或态度。
+Use a few passages the author has approved to gauge preferred pronouns, terminology, level of explanation, sentence rhythm and expressions of uncertainty. Follow explicit journal rules for spelling and format. Preserve distinctive judgments, examples and cadence. Without a sample, use plain, precise language familiar to the field. Never invent personal experiences or attitudes.
 
-- 仅纠错时处理语法、搭配、指代、标点与拼写，保留信息次序。
-- 要求润色时允许重分句、前后移位、补出已有的逻辑关系。改动限制在指定范围。
-- 要求重写或重构时，按 [论证与写作](write.md) 先处理证据和段落任务，再决定句子。若原稿缺少必要论据，单独告知作者。语言调整不能弥补证据缺口。
-- 只要定稿时直接交付定稿。要求看修改详情时列出改动位置、旧句与新句、对理解或判断的影响。审阅模式保留文件原状。
+- **Proofreading.** Correct grammar, word choice, ambiguous pronouns, punctuation and spelling while keeping the order of information.
+- **Polishing.** Split or combine sentences, move material locally and make existing logical relationships explicit within the agreed scope.
+- **Rewriting or restructuring.** Follow the [writing guidance](write.md) to establish the evidence and purpose of each paragraph before recasting sentences. Report missing support separately. A change in wording cannot supply evidence.
+- **Delivery.** Provide the clean text directly when requested. For an account of changes, give locations, old and new wording and the effect on comprehension or interpretation. In review mode, leave the files untouched.
 
-## 逐段编辑时怎样下笔
+## Edit paragraph by paragraph
 
-用户要求逐段处理时，按原有标题、段序和图表编号记录进度，覆盖指定范围内的每一段。保留无需改动的段落，遇到缺证据或歧义时记下待核之处。长稿分批处理时让前后批次共享边界段的上下文，确保这段只改一次。工作记录留在文稿外。
+Track coverage by existing heading, paragraph order and figure or table number. Read every paragraph in scope, including those that need no change. Record ambiguities and missing evidence outside the manuscript. For a long draft, share context across batches and edit each boundary paragraph only once.
 
-1. **从读者的问题入手。** 连读上一段末尾、当前段和下一段开头。先写下本段独有的意思。方法段可能要解释一项选择，结果段可能只需交代一个例外。找不到独有作用时，试着把必要的限定并入相邻论断，再判断是否可删。
-2. **保留不可替换的细节。** 标出改变分母、方向、适用范围、作者立场或引用归属的词。测试每个泛泛的评价句。若换掉研究对象后仍能放进多数论文，就去找它指向的具体观察、比较或难题。有依据就直接写清，没有依据也无独立作用时删去。
-3. **先改最费解的一句。** 让动词带出研究动作，让读者先认出正在比较的两件事。短句之间有明确从属关系时合并，主张不同或依据不同则拆开。修改一个句子能解决问题时不重写整段。
-4. **把改句放回原处。** 遮住原段，只读新段。看读者会把变化归给谁、会把限制理解成针对什么。再对照原段找回遗漏的条件。若新段把观察变成解释或让引文承担了新主张，纠正后再往下读。
+1. **Identify the reader's question.** Read the paragraph together with the last sentence before it and the first sentence after it. Name the paragraph's distinct contribution. It might explain a methodological choice or report one exception. If it has no independent purpose, try moving essential qualifications to the claims they limit before considering deletion.
+2. **Protect consequential details.** Mark words that affect the denominator, direction, scope, author's position or attribution. If an evaluative sentence could fit almost any paper after changing the subject, find the observation, comparison or difficulty behind it. State that detail when supported. Remove the sentence if it lacks both support and a separate purpose.
+3. **Fix the hardest sentence first.** Give the action a clear verb and let readers identify both sides of a comparison early. Combine short sentences when one qualifies the other. Separate claims with different evidence. If revising one sentence solves the problem, leave the rest intact.
+4. **Read the revision in place.** Hide the original. What would a reader attribute the change to? Which finding would they think the limitation affects? Compare with the original for lost conditions. Correct any shift from observation to explanation or expansion of a citation's scope.
 
-例如，若原段写“我们对两组的变化进行了全面分析。这些分析结果为深入理解分组差异提供了依据”，先查这段是否已有实质发现。若记载了甲组先升后降、乙组持续上升，可直接写“甲组先升后降，乙组持续上升。” 若材料只说明做了哪项比较，就写“我们比较了两组随时间的变化。” 英文分别可写 “Values rose and then fell in group A but continued to rise in group B.” 和 “We compared changes over time between the two groups.” 两种改法的分界在证据里。
+Consider the vague passage “我们对两组的变化进行了全面分析。这些分析结果为深入理解分组差异提供了依据。” Its English equivalent is “We conducted a comprehensive analysis of changes in the two groups. These analyses provide a basis for understanding group differences.” Check what the record actually establishes before revising.
 
-## 压缩防御性文字，保留会改变判断的条件
+| Evidence available | Chinese revision | English revision |
+|---|---|---|
+| Both trajectories are documented | 甲组先升后降，乙组持续上升。 | Values rose and then fell in group A but continued to rise in group B. |
+| Only the comparison is documented | 我们比较了两组随时间的变化。 | We compared changes over time between the two groups. |
 
-遇到连续的否定和自我辩护，先问删掉这句以后，读者会多相信什么。如果会误以为研究测过某个结局、排除了另一种解释或能推广到新情形，保留相应边界。若余下的只有对假想批评的预先道歉，删去这层铺垫。真实的偏倚、失败结果、利益关系和期刊要求的披露不得借润色省略。
+## Cut defensive prose and retain meaningful limits
 
-- **条件能放进主句时**，把范围写在受限制的量旁边。例如“本研究不能对所有时段提供结论。需要指出的是，我们仅记录了工作日的时长”可压为“时长统计只覆盖工作日。” 英文可写 “Duration estimates cover weekdays only.” 若工作日的定义排除了节假日，须在相应定义处保留。
-- **限制会改变解释时**，说明后果而非泛称“有待改进”。例如“仅在结束时测量了一次，因此无法判断变化何时开始。” 英文可写 “We measured the outcome only at the end, so the timing of the change remains unknown.” 只有另有证据表明确实发生了变化，才讨论其开始时间。
-- **同一条件出现多次时**，方法写清实际设计，讨论解释对推论的影响。摘要、标题或图注会被单独阅读，必要的范围词可重复出现。保留能让一段独立成立的限定，压缩同一段内没有新增含义的重复提醒。
-- **正文和回信分开处理。** 正文写研究事实及适用条件。对方明确提出的质疑在信中正面作答，说明改了哪里或保留原判断的理由。不要把致谢、答辩口吻和对审稿过程的叙述写进结果段。
+Before deleting a disclaimer, ask what a reader might then assume. Retain the boundary if readers could infer that an outcome was measured, an alternative ruled out or a result generalizes to a new setting. Cut apologies for hypothetical criticism. Preserve actual sources of bias, failed tests, conflicts of interest and required disclosures.
 
-## 先理顺段落，再选句式
+- **Place scope beside the quantity.** “本研究不能对所有时段提供结论。需要指出的是，我们仅记录了工作日的时长” can become “时长统计只覆盖工作日。” In English, “Duration estimates cover weekdays only.” If the definition of a workday excludes holidays, keep that distinction explicit in both languages.
+- **Explain the consequence of a limitation.** Replace “有待改进” (“needs improvement”) with the specific inference at stake. For example, “仅在结束时测量了一次，因此无法判断变化何时开始。” In English, “We measured the outcome only at the end, so the timing of the change remains unknown.” Discuss timing only if other evidence establishes that a change occurred.
+- **Repeat conditions where readers need them.** Give the actual design in Methods and its implications in Discussion. Repeat essential limits in a title, abstract or caption that may be read alone. Remove reminders within a paragraph when they add no information.
+- **Separate the paper from the response letter.** State facts and conditions in the paper. Answer a reviewer's concern directly in the letter, identifying the revision or explaining why the judgment stands. Keep thanks, rebuttals and review history out of Results.
 
-读完一段，问读者现在多知道了什么。把支持同一判断的条件、依据和解释放在读者用得上的位置。每段可从一个困难、一项观察、一个反例或一处未解的分歧开始。短段不必为凑齐形式加总结句。结果复杂时先给读者比较的方向，再带读者看关键的数字或图。
+## Connect paragraphs through the argument
 
-检查相邻两段时，把前一段的最后一句和下一段的第一句连读。若只靠“此外”“因此”才能看出联系，先确认真实关系，再让具体对象承担衔接。缺少推理依据时删去强连接词，或补入已有的那一步证据。
+Ask what readers now know. Place conditions, evidence and interpretation where they help readers evaluate the same claim. A difficulty, observation, counterexample or unresolved disagreement can open a paragraph. A short paragraph may need no concluding sentence. For complex results, orient readers to the comparison before giving key values or pointing to a figure.
 
-| 实际关系 | 接续的写法 |
+Read the last sentence of one paragraph and the first of the next together. If only “此外” (“in addition”) or “因此” (“therefore”) signals a connection, identify the actual relationship and name the shared subject. When a logical step is missing, supply existing evidence or remove the unsupported connective.
+
+| Relationship | How to continue |
 |---|---|
-| 从总体转向分组 | 上段交代总体估计，下段直接指出哪个组偏离了总体趋势。若分组属于探索，首次引入时说明 |
-| 从观察转向机制 | 上段结束于待解释的现象，下段提出能产生同一现象的解释和判别它们所需的比较。没有检验时保留解释的暂定性质 |
-| 从旧方法转向新设计 | 说明旧方法在哪个步骤丢失了什么信息。下一段从新设计如何保留这项信息写起 |
-| 从前人工作转向本文 | 先限定前人已经回答的问题，再点出本文改变的对象、条件或证据来源。避免凭一个转折把两项并不冲突的发现写成相反结论 |
+| Overall estimate to subgroups | Identify the group that departs from the overall pattern. Label exploratory subgroup analyses when first introduced. |
+| Observation to mechanism | End with the phenomenon. Open with competing explanations and the comparison needed to distinguish them. Keep untested explanations tentative. |
+| Previous method to new design | Identify the step where the earlier method loses information. Open the next paragraph with how the new design retains it. |
+| Prior work to this study | Specify the question previous studies answered, then name the change in population, conditions or evidence. Avoid implying that compatible findings conflict. |
 
-例如，上段末句可以是“平均值掩盖了两组相反的变化。”下段开头可直接写“分组后，甲组随时间升高，乙组则降低。”英文可以写成 “The mean obscured opposing trends in the two groups.” 下一段接 “Values rose over time in group A and fell in group B.” 只有分组趋势确实可见时才这样衔接。若前段已报出两组方向，下段应继续解释差异或提出新的比较，避免换语言重复一遍。
+For example, end with “平均值掩盖了两组相反的变化。” (“The mean obscured opposing trends in the two groups.”) Open the next paragraph with “分组后，甲组随时间升高，乙组则降低。” (“Values rose over time in group A and fell in group B.”) Use this transition only when both trends are evident. If the earlier paragraph already gives their directions, move on to an explanation or a new comparison.
 
-## 根据句子承担的任务调整节奏
+## Match sentence structure to the task
 
-连续几句读起来像填表时，找出重复的信息和真正变化的部分。能共享一个基准的比较可用平行结构，换了人群、单位或证据来源时重新起句。作者刻意平行报告多个估计，读者因而容易比对时保留原结构。不要为显得多样而给同一变量换名字。
+When several sentences sound like entries on a form, identify what repeats and what changes. Use parallel phrasing for comparisons with a common baseline. Start a new sentence when the population, unit or source changes. Keep deliberate parallelism that helps readers compare estimates. Use the same name for the same variable throughout.
 
-| 读者需要跟随什么 | 中文写法 | 英文写法 |
+| Purpose | Chinese | English |
 |---|---|---|
-| 一项操作和理由 | 为保留短暂的波动，我们缩短了采样间隔。 | We shortened the sampling interval to capture brief fluctuations. |
-| 一般趋势中的例外 | 除最后一批外，其余各批的读数均随时间降低。 | Readings fell over time in every batch except the last. |
-| 两个方向不同的变化 | 随着负荷增加，处理时间延长，内存占用却下降。 | As the load increased, processing took longer but used less memory. |
-| 先把条件说清再给判断 | 在固定流量下，两次测量的差值接近零。 | At a fixed flow rate, the difference between the two measurements was close to zero. |
-| 先给发现再补充核对结果 | 两条记录都缺了同一段。备份中也有这处缺口。 | Both records had the same gap. It also appeared in the backup. |
+| Action and rationale | 为保留短暂的波动，我们缩短了采样间隔。 | We shortened the sampling interval to capture brief fluctuations. |
+| Exception to a trend | 除最后一批外，其余各批的读数均随时间降低。 | Readings fell over time in every batch except the last. |
+| Changes in opposite directions | 随着负荷增加，处理时间延长，内存占用却下降。 | As the load increased, processing took longer but used less memory. |
+| Condition before judgment | 在固定流量下，两次测量的差值接近零。 | At a fixed flow rate, the difference between the two measurements was close to zero. |
+| Finding followed by a check | 两条记录都缺了同一段。备份中也有这处缺口。 | Both records had the same gap. It also appeared in the backup. |
 
-前文已把某项操作作为话题时，下一句可从受影响的对象起笔。读者最需要看的是例外时，把例外放在句首或句末的显眼位置。长句中若同时塞进测量条件、结果、解释和限制，沿着证据与解释的分界断句。英文从句修饰对象不清时，把限制放到它所属的名词或动词旁。中文连续出现多个“对……的……进行”时，先找出真实动作，再决定是否保留名词化的术语。
+After describing an operation, consider opening the next sentence with the item affected. Give a consequential exception a prominent first or last position. When a sentence carries conditions, findings, explanations and limitations, split at the boundary between evidence and interpretation. In English, move an ambiguous modifier next to its noun or verb. In Chinese, find the action inside repeated “对……的……进行” constructions before deciding which technical nouns to retain.
 
-## 把中英文都写成目标语言中的自然句子
+## Write naturally in the target language
 
-### 中文转英文
+### Draft and revise original Chinese academic prose
 
-1. 还原省略的施事者。中文连续几个动词可能分别属于研究团队、仪器和样本。英文中改换主语时重新点名，避免让仪器承担作者的推断。
-2. 先写主语和限定动词，再把时间、条件、目的和例外放回各自修饰的动作旁。主语由多层“的”构成时，先找中心名词，再用介词、从句或独立句说明关系。判断关系不明时不要擅自补成因果。
-3. 选择读者需要跟随的对象。作者的决定会影响解释时可以用 “we” 说明。步骤的受体已经是话题时可用被动。结果段常以比较对象或估计量为主语。相邻句保持话题连续即可，无须统一语态。
-4. 已完成的具体操作或当时观察常用过去时，图表现有内容、定义或条件命题常用现在时。描述迄今的研究脉络时可用现在完成时。具体选择看时间指向与刊物习惯，不能把计划工作写成已完成。
-5. 检查冠词、单复数和比较双方。首次出现的单个可数对象要说明其身份，后续的定指要能找到唯一先行词。比较率与率、时长与时长。多个定语可有不同组合时重写消歧。
+1. Start with the question, figures, observations or derivation. State the point in Chinese as a colleague in the field would explain it. Build the paragraph directly from that account. An intermediate English draft is unnecessary.
+2. Establish the topic, then arrange the conditions, comparison and result in the order readers need them. A subject can remain implicit while it is clear and stable. Restore it when the actor changes or readers could lose track of which group is under discussion. Repeat the quantity if dropping it would leave readers comparing a method with a value.
+3. Look for the action behind strings of “的”, “进行” and “对……的……进行”. Keep established technical terms and replace empty framing with the actual action. For instance, “我们对两组的读数进行了比较” can become “我们比较了两组的读数。” The corresponding English is “We compared the readings in the two groups.” Check that the recorded comparison concerns the readings themselves.
+4. Check for crowded clauses and repeated openings such as “本文” (this paper) or “本研究” (this study). Use “我们” (we) when the authors' role in a decision matters. Let a result or exception lead when it carries the point. Use Chinese punctuation and the requested conventions for numbers, units and mixed Chinese and Latin text. Check character limits under the venue's rules.
+5. Check the Chinese draft against the source material. Preserve the scope of words such as “仅” (only), “均” (all), “可能” (may) and “尚未” (not yet). Confirm that a concise sentence still identifies the comparison, uncertainty and source of the judgment.
 
-### 英文转中文
+For example, suppose the notes say “首日两组读数接近，次日仅甲组复测” (“Similar readings on day one. Only group A measured again on day two.”). A Chinese results paragraph could read “首日，两组的读数接近。次日只复测了甲组，因此无法比较两组读数随时间的变化。” In English, the second sentence can lead with the comparison. “The two groups had similar readings on day one. We could not compare changes over time because only group A was measured again on day two.” Both versions leave the trend in group B unknown.
 
-先判断主句给出的结论，再读条件、让步和例外。长定语可拆为前句或移到中心词之后解释。英文的 “it”“this”“which” 有多个候选指代时，中文直接说出具体对象。去掉重复的形式主语和空泛动名词，保留作用主体、动作、证据来源与必要的被动关系。
+### Translate Chinese into English
 
-技术术语按作者定义和学科用法统一。首次出现需要展开时给出全称与缩写，缩写很少再用时可省去。检索关键词、图轴、表头、公式、正文和补充材料对同一量采用同一名称。两种量单位相同也不能据此合并名称。双语标题与摘要要分别满足格式和计数要求，无需逐句同序。
+Read the whole paragraph first. Reconstruct the claim and its evidence, then write the paragraph in natural English. Compare meanings after drafting, allowing the order and number of sentences to change.
 
-### 可比较的语句
+1. Recover omitted actors. Consecutive Chinese verbs may belong to the research team, instrument and sample in turn. Name the new subject at each change so an instrument never appears to draw the authors' inference.
+2. Draft a subject and finite verb. Put time, conditions, purpose and exceptions beside the actions they modify. For nested “的” phrases, find the head noun and express relationships with prepositions, clauses or separate sentences. Do not infer causation from an unspecified link.
+3. Choose a subject that helps readers follow the argument. Use “we” for consequential author choices, the passive when the item acted on is already the topic, and a comparison group or estimate as the subject of a result. Change voice when that helps maintain continuity.
+4. The past tense often fits completed procedures and observations. The present works for figure descriptions, definitions and conditional statements. Use the present perfect for a line of research that continues today. Follow the time reference and journal practice. Keep planned work distinct from completed work.
+5. Check articles, number and both sides of comparisons. Introduce singular countable items clearly and make later definite references unambiguous. Compare rates with rates and durations with durations. Rewrite stacked modifiers with more than one plausible reading.
 
-| 要保留的含义 | 中文示例 | 英文示例 |
+### Translate English into Chinese
+
+Identify the main claim, then recover conditions, concessions and exceptions. Move a long modifier into a preceding sentence or explain it after the head noun. Where “it”, “this” or “which” has several possible referents, use the specific noun once the meaning is clear. Remove empty subjects and unnecessary verbal nouns. Retain the actor, action, source of evidence and any passive relationship needed to identify who did what.
+
+### Check bilingual terminology and meaning
+
+Use the author's definitions and the field's terminology. Expand abbreviations where needed on first use and omit those rarely reused. Keep names aligned across keywords, axes, table headings, equations, text and supplements. Equal units alone do not make two quantities interchangeable. Check the format and length of each title and abstract independently. Compare the underlying claims, even where sentences appear in a different order.
+
+| Meaning to preserve | Chinese | English |
 |---|---|---|
-| 研究者的筛选决定 | 我们只分析了两次测量均有记录的样本。 | We analyzed only samples with both measurements recorded. |
-| 处理顺序及主体变化 | 样品冷却后，我们重新测定了其质量。 | After the samples cooled, we measured their mass again. |
-| 用受体连接前后步骤 | 剩余滤液在室温下保存。 | The remaining filtrate was stored at room temperature. |
-| 同一对象在不同条件下比较 | 湿润条件下的读数高于干燥条件下的读数。 | Readings were higher under wet conditions than under dry conditions. |
-| 局部否定 | 并非每批样品都出现了峰值。 | Not all batches showed a peak. |
-| 样本内的相关性 | 在所测范围内，温度越高，读数往往越低。 | Within the range tested, higher temperatures tended to coincide with lower readings. |
-| 观察与解释分开 | 第二次测量的读数较低。这一变化可能与仪器漂移有关。 | The second reading was lower. Instrument drift may explain the change. |
-| 计划与已完成工作分开 | 方案规定进行两次测量。 | The protocol specified two measurements. |
+| Authors' selection decision | 我们只分析了两次测量均有记录的样本。 | We analyzed only samples with both measurements recorded. |
+| Sequence and change of subject | 样品冷却后，我们重新测定了其质量。 | After the samples cooled, we measured their mass again. |
+| Keeping the filtrate as the topic | 剩余滤液在室温下保存。 | The remaining filtrate was stored at room temperature. |
+| Same quantity under two conditions | 湿润条件下的读数高于干燥条件下的读数。 | Readings were higher under wet conditions than under dry conditions. |
+| Partial negation | 并非每批样品都出现了峰值。 | Not all batches showed a peak. |
+| Association within the sample | 在所测范围内，温度越高，读数往往越低。 | Within the range tested, higher temperatures tended to coincide with lower readings. |
+| Observation and interpretation | 第二次测量的读数较低。这一变化可能与仪器漂移有关。 | The second reading was lower. Instrument drift may explain the change. |
+| What a protocol required | 方案规定进行两次测量。 | The protocol specified two measurements. |
 
-局部否定只排除了“每批都出现”。如果记录同时确认有些批次出现、有些批次没有出现，还可以写 “A peak appeared in some batches but not in others.” 若所有批次均未出现，才可写 “No batch showed a peak.”
+“并非每批” (“not all batches”) rules out only “每批都出现” (“every batch showed a peak”). If records confirm both outcomes, write “有些批次出现了峰值，有些则没有。” (“A peak appeared in some batches but not in others.”) Only if every batch lacked a peak can the text say “所有批次均未出现峰值。” (“No batch showed a peak.”)
 
-## 校改时哪些细节最容易改变原意
+## Watch for changes in scientific meaning
 
-- **范围和否定。** “仅在高温下检测到信号”描述观察，“只在高温下做了信号检测”描述设计。前者须核实其他条件确实测过，后者不能推出其他条件无信号。英文可分别写 “We detected a signal only at high temperatures.” 和 “We tested for a signal only at high temperatures.”
-- **不确定性。** 置信范围宽时，写清哪些方向或量级仍可能成立。“没有观察到差异”“检验未达到阈值”“满足等效标准”分别指向不同证据。保留必要的可能性限定，删除同一句中没有新含义的重复缓和。
-- **数值和口径。** “升至”对应 “increased to”，“增加了”对应 “increased by”。比例从 20% 到 25% 增加 5 个百分点，相对增幅为 25%。原文只给一种口径时不自动换成另一种。按 [真实性核验](integrity.md) 复核基准、舍入、误差定义和单位。
-- **因果和归属。** “A preceded B” 只说明先后。“A predicted B” 需要明确预测的含义和评价依据。“A caused B” 要有设计和推断支持。引文跟随它实际支持的判断。拆合句后若另一句是作者自己的推断，需明确界线。
-- **技术内容。** 保留索引上下标、希腊字母、正负号、区间端点、变量大小写、数学命令、代码、引文键与交叉引用。改写公式附近的句子后连同公式读一遍，查主谓一致和量的定义。原始引语、审稿原话、文献题名与模板固定文字不作润色。翻译引语时按任务要求保留原文与译文的对应。
+- **Scope and negation.** “仅在高温下检测到信号” (“We detected a signal only at high temperatures”) reports an observation. Verify that other temperatures were tested. “只在高温下做了信号检测” (“We tested for a signal only at high temperatures”) describes the design. It leaves the signal at other temperatures unknown.
+- **Uncertainty.** For a wide confidence interval, specify the directions or magnitudes still compatible with the evidence. Distinguish “没有观察到差异” (“We observed no difference”), “检验未达到阈值” (“The test did not meet the threshold”) and “满足等效标准” (“The equivalence criterion was met”). Keep necessary qualifications and trim duplicate hedges.
+- **Numbers and baselines.** “升至” means “increased to” and “增加了” means “increased by”. A change from 20% to 25% is an increase of 5 percentage points or a relative increase of 25%. Preserve the measure the author reported. Use the [evidence checks](integrity.md) to verify the baseline, rounding, error definition and units.
+- **Causation and attribution.** “A 先于 B 发生” (“A preceded B”) establishes sequence. “A 对 B 有预测作用” (“A predicted B”) requires a definition of prediction and evidence of performance. “A 导致了 B” (“A caused B”) requires a supporting design and inference. Keep citations with the claims they support. After splitting or merging sentences, distinguish the authors' own interpretation from sourced findings.
+- **Technical material.** Preserve indices, subscripts, superscripts, Greek letters, signs, interval endpoints, variable case, mathematical commands, code, citation keys and cross-references. Reread revised prose together with adjacent equations to check agreement and definitions. Leave direct quotations, reviewers' wording, reference titles and fixed template text intact. Keep translations of quotations traceable to the original as requested.
 
-## 整篇重读与收尾
+## Read the revision through
 
-完成整稿润色后，先关掉修改对照，从题目顺读到结论，按正文首引顺序穿插阅读图注和表注。记下第一次需要回翻找定义、突然换了叙述对象、读到重复结论或不知为何转入下一节的位置。只读单个段落时，可在用户允许的上下文内检查衔接，不能声称已通读整篇。
+After editing a whole manuscript, hide the comparison view. Read from title to conclusion, including figure captions and table notes at first mention. Mark the first point where you have to look back for a definition, lose track of the subject, encounter a repeated conclusion or cannot see why the next section follows. For a local edit, check transitions within the permitted context and report only what you read.
 
-再抽出标题、摘要末句、每组结果最有信息的句子和结论，检查它们是否仍回答同一问题。沿一条关键判断回到方法和补充材料，检查术语、对象、条件、数值、力度与引文位置。遇到口径冲突时先核实，禁止为了读起来一致而抹平实际差异。最后对照改动处，核实有无删去重要的反向发现或给作者增加新的承诺。分批修改留下的句式重复和语气突变，放在这一步统一处理。
+Read the title, last sentence of the abstract, most informative sentence from each group of results and conclusion together. Do they still answer the same question? Trace a key claim back through the methods and supplement, checking terms, subjects, conditions, values, strength and citation placement. Resolve discrepancies from the evidence. Preserve real differences, contrary results and the limits of the author's commitments. Check for new promises and smooth abrupt shifts in tone or repeated sentence patterns left by batch editing.
 
-只有在消除歧义、纠正错误、保留证据的同时减少读者负担，或符合已核实的体例要求时才保留改动。两种表达同样清楚时优先保留原句。改动若要求增加新事实、替作者作出研究选择或改变结论力度，回到相应证据核实。完整复读后只剩同义替换时停笔。
+Keep changes that resolve ambiguity, correct errors, ease reading without losing evidence or satisfy a verified style rule. If two versions are equally clear, keep the author's wording. Check the evidence again before adding a fact, making a research choice or changing the force of a conclusion. Ask the author about unresolved substantive decisions. After a full reread, stop if the remaining changes are just synonyms.

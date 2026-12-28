@@ -1,40 +1,52 @@
-# 把书目和被引句放在一起查
+# Check references against the claims they support
 
-以用户指定的稿件、文献表和补充文件为准。查投稿编号顺序、校正书目、确认论断、系统检索的完成条件不同。用户要“全部引用是否正确”时同时做下面三项，分别给出覆盖范围。需要先检索时按 [研究问题与文献](literature.md) 找原始出处。
+Use the manuscript, bibliography and supplementary files the user specifies. Checking citation order, correcting records, verifying claims and completing a systematic search each require different evidence. When the user asks whether all citations are correct (“全部引用是否正确？”), perform all three checks below and report coverage separately. If you need to locate primary sources first, follow the [literature search guide](literature.md).
 
-## 按成稿还原引用
+## 1. Reconstruct the citations in the finished manuscript
 
-- 提取文中引文、图注、表注、附录、补充、文后表以及各自主文件和编译产物。核实正文与补充是否共用编号、期刊是否要求补充文献同时进入正文文后表。先读官方体例，再对照最终页面与实际编译结果。
-- 数字制依次记录首次出现的文献和引文组，检查跳号、重号、漏号、区间和图表浮动造成的错序。按作者年份排列时核同年字母后缀、首次或后续缩写、机构作者、同姓消歧、转引与译名。保留样式所需的本地语言和罗马化字段。
-- Word 优先在字段仍可编辑的副本中更新文献库和域。LaTeX 优先改源键和库，不在 PDF 或生成的参考文献表中手工改号。核对删段、移图、改投或补充新文献后所有受影响的引文。
-- [首引工具](../scripts/citation_order.py) 默认只查主文件及可识别的本地书目声明。在技能目录调用 `python scripts/citation_order.py main.tex --follow-inputs --numeric --bbl main.bbl`。仅当要求数字首引排序时用 `--numeric`。多库可重复指定 `--bib refs.bib`。附加文件按主文件目录解析。手写文献表可不用 `--bbl`。
-- 源文件仅有 BibTeX 库时无法据此断定排印顺序。宏、条件编译、分区书目、自动排序、脚注和多次编译等情况需回看最终文稿。共用库中未直接引用的项目不可批量删除。
+- Collect citations from the text, figure captions, table notes, appendices and supplements, along with reference lists, main source files and compiled outputs. Determine whether the main text and supplement share numbering and whether the journal requires supplementary references in the main list. Read the official style rules, then compare them with the final pages and actual build.
+- For numerical styles, record each work's first appearance and its citation group. Check for gaps, duplicate or missing numbers, incorrect ranges and changes in order caused by floating figures and tables. For author–year styles, check same-year letter suffixes, abbreviations at first and later mentions, institutional authors, shared surnames, secondary citations and translated names. Preserve required original-language and romanized fields.
+- In Word, update the library and citation fields in a copy with editable fields. In LaTeX, correct the source keys and bibliography database. Avoid manual renumbering in the PDF or generated bibliography. Recheck all affected citations after deleting a passage, moving a figure, changing journals or adding a reference.
 
-## 查清是不是同一份材料
+The [first-citation checker](../scripts/citation_order.py) reads the main file and recognizable local bibliography declarations by default. Run it from the skill root, replacing `main.tex` with the project file path. This example follows included files and checks a numerical style against the bibliography from the current build.
 
-1. 用作者提供的书目、可访问的本地文献库或正式导出建立底表。按 DOI 或其他稳定标识定位，缺少标识时组合题名、作者、年份和载体查找。候选并列时以出版页、会议录、数据库版本或原文首页裁决，不把高相似度当成命中。
-2. 逐字段检查题名、作者顺序及变音符、刊名全称或规范缩写、卷期、页码或文章号、出版年、标识及版本。在线与印刷年份可能不同。数据集核发布者、数据作者、版本、时段和真实访问时间。会议核正式会议名、年份、实际举办方式及地点。程序或模型核实际使用版本。
-3. 同一记录从几个索引查到可能共享元数据。优先回到原始出版者和更正通知，区分错误、期刊格式差异、数据库缺字段与未决冲突。追查撤稿、更正、表达关注、预印本替换、调整后的许可或数据版本。记录通知究竟影响哪个论断。查不到不等于伪造，题名相近也不能自动替换。
-4. 请用户提供正式库时，只读所需条目。已获授权且确有连接能力时可在 Zotero 等库中按原条目的键更新已核字段，保留附件、笔记、标签和集合，先保存原值，读回验证。缺写权限时准备变更清单，避免另建重复条目或声称已同步。需要导入时先核编码、条目种类、机构作者和关键字段往返转换是否丢失。
+```sh
+python scripts/citation_order.py main.tex --follow-inputs --numeric --bbl main.bbl
+```
 
-### 批量比对
+Use `--numeric` only when numbering must follow first appearance. Use `--follow-inputs` to expand local subfiles in source order. Additional file paths resolve from the main file's directory. To override automatic library discovery, repeat `--bib refs.bib` with each required database. Omit `--bbl` for a handwritten bibliography.
 
-[元数据工具](../scripts/check_sources.py) 接受 UTF-8 CSV 或 CSL-JSON 条目数组。CSV 可用 `id,doi,title,authors,year,journal,volume,issue,pages,article`。每条要有题名或 DOI，建议保留稳定 id。作者用名在前、姓在后的完整姓名，多作者按署名顺序以英文分号分隔。CSV 值有逗号时按规范引号转义。不要把审稿原话或私人笔记列入底表。
+A BibTeX database alone cannot establish typeset order. Inspect the rendered document for macros, conditional compilation, separate bibliographies, automatic sorting, footnotes and changes across build passes. Avoid bulk deletion of records that the checker finds uncited in a shared library.
 
-~~~text
+## 2. Verify the identity and version of each source
+
+1. Build a baseline from the authors' bibliography, an accessible local library or an official export. Locate each source by DOI or another stable identifier. If none is available, search by title, authors, year and venue together. Resolve competing matches using the publication page, proceedings, database version or first page of the work. A close title match alone is insufficient.
+2. Verify the title, author order and diacritics, full or standard abbreviated journal name, volume, issue, pages or article number, publication year, identifiers and version. Online and print years can differ. For data, check the publisher, creators, version, time coverage and actual access date. For conference work, verify the official event name, year, format and location. For software and models, check the version actually used.
+3. Several indexes may reuse the same metadata. Consult the original publisher and correction notices to distinguish errors, style differences, missing fields and unresolved conflicts. Check for retractions, corrections, expressions of concern, superseded preprints and changes to licenses or data versions. Record which claim each notice affects. A failed lookup cannot establish fabrication. Never replace a record automatically on the basis of a similar title.
+4. If the user provides a reference library, read only the entries needed. With authorization and a working connection to a library such as Zotero, save the original values, update verified fields by the existing item key and read back the result. Preserve attachments, notes, tags and collections. Without write access, prepare a list of changes. Avoid creating duplicates or claiming synchronization. Before importing, test whether encoding, item types, institutional authors and key fields survive a round trip.
+
+### Compare metadata in bulk
+
+The [metadata checker](../scripts/check_sources.py) accepts UTF-8 CSV files or arrays of CSL-JSON records. A CSV can use the header `id,doi,title,authors,year,journal,volume,issue,pages,article`. Each row needs a title or DOI. Use a stable, unique `id` where possible. Enter full personal names with given names first and family names last. Separate authors with ASCII semicolons in byline order. Quote CSV fields containing commas. Exclude reviewer quotations and private notes.
+
+Run commands from the skill root with the appropriate project paths. The first example is offline. The other two send DOIs to the named services and require permission for public queries.
+
+```sh
 python scripts/check_sources.py references.csv --against catalog.json --report local.json
 python scripts/check_sources.py papers.csv --online crossref openalex --report papers-report.json
 python scripts/check_sources.py datasets.csv --online datacite --report data-report.json
-~~~
+```
 
-- 默认离线，可重复传 `--against`。仅在允许查询公开来源时选用 `--online`，所指定服务会收到相应 DOI。地址与规则见 [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)、[DataCite](https://support.datacite.org/docs/api-get-doi) 和 [OpenAlex](https://help.openalex.org/api/)。限定本地、涉及保密评审或标识本身敏感时不得外发。离线测试也不请求服务。
-- 空缺或不常见的标识留给人工核实。分开查询不同登记机构负责的条目，避免把某服务无记录理解为另一家也不存在。服务受限、无法连接、年份分歧、作者次序差异、撤稿标记均保留待核。报告在项目内部保存，用新文件名，不覆盖旧结论。
-- `core-match` 仅表示 DOI、题名、年份及作者在可比较字段中一致且无已检出的冲突。`unpaired` 是只有一侧有的字段。其余状态逐项检查，尤其是单个作者姓名的缩写或顺序、文章号被记作页码等。命令返回 0 表示书目比对中没有已知待核项，1 表示需查，2 表示输入或执行错误。未查全文时不能据此宣称内容正确。
+- **Offline comparison.** The default is offline. Repeat `--against` to compare against multiple independent local files. Keep tests offline. Do not transmit identifiers when the user limits the work to local sources, the review is confidential or the identifiers themselves are sensitive.
+- **Online comparison.** With `--online`, each selected service receives the relevant DOIs. Consult the service documentation for [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/), [DataCite](https://support.datacite.org/docs/api-get-doi) and [OpenAlex](https://help.openalex.org/api/). Query records from different registration agencies separately. A missing record in one service does not rule out a match in another.
+- **Unresolved records.** Check missing or unusual identifiers manually. Keep service limits, connection failures, conflicting years, author-order differences and retraction flags open for review. Save reports internally under fresh filenames to preserve previous findings.
+- **Report fields.** `core-match` means DOI, title, year and authors match after normalization, with no detected differences or notices for that comparison. A field present on only one side appears under `unpaired` and still needs attention. Inspect other statuses individually. Look for initials or reversed name order within individual names and article numbers recorded as page numbers.
+- **Exit codes.** `0` means the metadata comparison found no outstanding items, `1` means review is needed and `2` indicates an input or execution error. No exit code can establish that the full text supports a claim.
 
-## 再判定引文在这里能证明什么
+## 3. Assess the evidence at each citation
 
-按每次出现的位置列出被引的最小命题和对应材料。读原始上下文，核研究对象、定义、条件、比较方向、数量级和因果力度。复合句用同组文献时，分别指出各文献承担哪个分句。原始研究支持方法存在，未必支持当前对象上的效果。一般论述不能替代特定数值的直接来源。
+Identify the smallest proposition at each citation and the source attached to it. Read the original context. Check the population, definitions, conditions, direction of comparison, magnitude and strength of causal language. When several references follow a compound sentence, map each source to the clause it supports. Evidence that a method exists may leave its effectiveness in this population unresolved. Specific numbers require a direct source.
 
-支持不足时优先更正措辞、缩小范围或移动引文。需要新来源时找最直接且能核读的证据，同时查相反结果。作者要求某一刊群或年份范围时标明该限制和可能漏掉的奠基性研究。查不到可靠来源时删除无依据的断言、改为明确假说或询问作者。保留每条判断的文章版本、原文位置和真实链接。
+For weak support, first consider correcting the wording, narrowing the claim or moving the citation. When new evidence is necessary, seek the most direct source you can read and check for contrary results as well. If the authors restrict the search to a journal family or time range, report the restriction and any foundational work it may exclude. When no reliable source is available, remove the unsupported assertion, frame it explicitly as a hypothesis or ask the authors for evidence. Retain the source version, exact location and verified link for each judgment.
 
-最后分别统计文献条目和引用位置。报告哪几处仅核元数据、哪几处读了全文、哪几处仅能看到摘要。修改后复核可见的成稿和相关补充，按需用 [阅读与核实记录](literature.md) 保留可复查的决定。
+Count distinct bibliography entries and citation occurrences separately. State which checks covered metadata alone, which included the full text and which reached only an abstract. After changes, inspect the rendered manuscript and relevant supplements again. Use the [reading and verification records](literature.md) when a decision needs to remain traceable.

@@ -1,4 +1,4 @@
 interface:
-  display_name: "科研论文写作与投稿"
-  short_description: "从选题和证据写到投稿，逐段润色，做同行评审，核对修回、回复和校样"
-  default_prompt: "请用 $paper-workflow 根据现有材料推进论文。先确认我想解决的问题，按需查目标期刊和模板，核实关键证据，有影响结论或格式的疑问时向我确认。"
+  display_name: "Paper Workflow"
+  short_description: "Write, translate and review papers in English and Chinese"
+  default_prompt: "Use $paper-workflow to help with my manuscript. Reply in my language, follow the requested language for the draft, verify key claims and ask about decisions that affect the paper."

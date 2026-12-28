@@ -1,123 +1,125 @@
-# 从材料写成论文
+# Writing a paper from the evidence
 
-先判断读者需要相信哪一句话，怎样才能自行核实这句话。按用户要求选择下列步骤。起草全文时从证据和结构开始，已有稿件先做反向提纲，只改措辞时直接用 [中英文表达与校改](language.md)。工作表仅供内部推敲，沿用已有记录即可。
+What claim should readers be able to evaluate, and how can they check it? For a new paper, start with the evidence and plan the argument. For a draft, start with a reverse outline of the existing paragraphs. For wording alone, go straight to [writing and editing in English and Chinese](language.md). Reuse existing notes and keep working tables out of the manuscript.
 
-## 先判断能写到哪一步
+## Start with the material at hand
 
-| 手头材料 | 有用的下一步 |
+| Available material | Next step |
 |---|---|
-| 只有方向 | 找到读者面临的具体问题，提出可区分的候选研究问题，问清可用材料和作者真正要回答的问题。给结构与所需证据，不预写已得到的发现 |
-| 只有图表、实验记录或理论笔记 | 先读图轴、图注、数据表、定义和假设。找出最有解释力的比较或推导，复述有证据的核心发现。若有两条会导向不同文章的主线，向作者说明取舍 |
-| 已有初稿 | 先反向列出每节在回答什么，标出最弱的一步。对照证据后再重排与改写，保留已经清楚且准确的段落 |
-| 只改指定段落 | 阅读必要的相邻语境与被引图表，集中改指定部分。发现外部冲突时告知位置，遵守限定范围 |
-| 改投或新一轮修回 | 区分新证据、表达修订与期刊格式变化，沿用已解决的科学问题，核对本轮改动会影响的其他位置 |
+| A broad topic | Identify a concrete problem for readers. Offer distinct research questions and ask what material is available and which question the author wants to answer. Sketch the structure and evidence needed. Leave findings open. |
+| Figures, tables, study records or theoretical notes | Read axes, captions, data tables, definitions and assumptions. Identify the most informative comparison or derivation and state the finding it supports. If two lines of argument lead to different papers, explain what each would establish. |
+| A draft | Identify the question each section answers and the weakest step in the argument. Check the evidence before moving or rewriting passages. Keep accurate, clear paragraphs intact. |
+| A specific passage | Read enough adjacent text and cited figures or tables to understand the passage. Edit within scope and report the location of any conflict outside it. |
+| A change of journal or another revision round | Separate new evidence, changes in wording and changes in journal requirements. Carry forward resolved scientific decisions and check which other passages the revisions affect. |
 
-## 根据交付物把握深度
+Draft directly in the requested manuscript language, including when the author supplies notes in another language. For a Chinese paper, develop the argument in Chinese directly from the notes, figures and derivations. For parallel versions, share the evidence and definitions while allowing each language its own sentence order and paragraph openings.
 
-- **构思或写作计划。** 区分研究方案与已完成研究的写作安排。用 [问题与文献](literature.md) 看最接近的工作，用 [研究设计与复核](study.md) 确定能回答到哪一步。写清目标读者、核心问题、候选主张、需要的证据、尚缺的关键材料及先后顺序。不要用将来计划填充结果。
-- **只给提纲。** 每节说明要回答的问题、拟采用的证据、对应图表和下一节为何必要。必要时按刊物的字数上限分配篇幅。若两种结构表达不同主张，指出取舍，不扩成整篇初稿。
-- **只写摘要、双语摘要或亮点。** 从最终正文提取对象、方法、最有区分度的结果与结论，确定计词规则。中英文逐项比对样本口径、数值、语气与范围，按目标语言自然表达。摘要有正文找不到的内容，先查来源或问作者。
-- **相关工作与综述段落。** 先写需要归纳的认识，再按证据分组。每组说明研究问题和条件、现有结论与分歧、为什么影响本文。区分引用原始发现和引用后来的概括，给每个实质命题配上刚好能支持它的出处。
-- **完整文章。** 用最能说明贡献的证据决定篇章次序。先写事实可靠的部分，遇到关键缺口去查或询问，不把内部假设写成结果。完整稿形成后按 [同行评审](peer-review.md) 复核主要主张。若用户只要起草，交付正文和必要待核项，省去另附长评审报告。
-- **格式转换与改投。** 先核 [期刊规范](journal.md)，列出原稿组件到新模板位置的对应关系。保留可编辑公式、交叉引用、文献键、图表原件、脚注、作者映射和补充链接。转换后按 [交付检查](deliver.md) 对照文本、关键数字、图表和渲染结果。删减字数不能悄悄改变证据范围。
+## Match the work to the requested output
 
-## 从证据表画出论证图
+- **Concept or writing plan.** Distinguish a proposed study from a plan to report completed work. Identify the closest studies in the [literature](literature.md) and [check the design](study.md) to see which questions the evidence can answer. Specify the readers, question, candidate claims, evidence needed, critical gaps and order of work. Keep planned work out of reported results.
+- **Outline only.** Give each section a question, supporting evidence, relevant figures or tables and a reason for the next section. Allocate space to fit the journal's limits when useful. Explain the tradeoff if two structures imply different claims. Stop at the outline.
+- **Abstracts or highlights only.** Extract the study population or material, method, most informative result and conclusion from the final text. Check how the journal counts words or characters. For paired abstracts, compare eligibility, denominators, values, strength of claims and scope across languages. Trace any detail missing from the body to its source or ask the author.
+- **Related work or a review passage.** State the point to synthesize, then group studies by evidence. For each group, give the question and conditions, findings, disagreements and implications for this paper. Distinguish original findings from later summaries. Match each substantive claim to a source that supports that level of detail.
+- **Full paper.** Order the argument around the evidence that best establishes the contribution. Draft verifiable sections first. Investigate material gaps or ask the author, keeping working assumptions out of the findings. Check the main claims using [peer review](peer-review.md). For a drafting request, supply the manuscript and essential open questions without appending a long review.
+- **Conversion or transfer.** Check the [journal requirements](journal.md) and map each component to its place in the new template. Preserve editable equations, cross-references, citation keys, original figures and tables, footnotes, author–affiliation mappings and links to supplements. Follow the [delivery checks](deliver.md) to compare text, key numbers, figures, tables and rendered pages. Preserve the scope of the evidence when cutting length.
 
-先试着用一句自然的话回答“谁关心什么问题，已有认识缺哪一步，本研究凭什么把答案推进到哪里”。这句话是组织材料的工具，无需照抄进摘要。若找不到支持主要发现的结果，向用户询问证据或收窄问题。
+## Build the argument from the evidence
 
-### 每条主张能写到哪里
+In one plain sentence, say who needs an answer, what prior work leaves unresolved and what this study's evidence establishes. Use that sentence to organize the paper. The abstract can take a different form. If the central result is missing, ask for the evidence or narrow the question.
 
-把一句话里能分别为真或为假的判断拆开。发现差异、解释机制和推荐应用往往需要三种证据。每条关键主张在证据表占一行，已有编号沿用。必要时按 [真实性核验](integrity.md) 查明证据是否真的支持该句。
+### Decide how far each claim can go
 
-| 待写主张 | 证据位置 | 比较和推理 | 边界与反例 | 写作决定 |
+Separate propositions that could be true or false independently. Detecting a difference, identifying a mechanism and recommending an application usually require distinct evidence. Keep one row per key claim and reuse existing identifiers. Apply [evidence checks](integrity.md) where support is uncertain.
+
+| Proposed claim | Evidence location | Comparison and inference | Limits and counterevidence | Drafting decision |
 |---|---|---|---|---|
-| 对象、条件、方向、范围 | 记录版本与行列、图表面板、定义、原文页段或推导步骤 | 基准、单位、分母、时间窗，以及从观察走到主张所需的前提 | 最有力的其他解释、相反结果、未覆盖的对象 | 能直接写出的句子、应保留的限定、仍待核实的部分及受影响章节 |
+| Subject, conditions, direction and scope | Record version and cells, figure panel, definition, source page and passage, or derivation step | Baseline, units, denominator, time window and assumptions linking observation to claim | Strongest alternative explanation, contrary findings and untested populations or settings | Wording the evidence permits, essential qualifications, unresolved details and affected sections |
 
-同一来源可以支持多个判断，同一判断也可有多条相反的证据。区分直接测得、由已知量算出、前人报告和作者解释。材料只有一张图时可描述图上可靠可辨的关系，精确数字、统计检验和选择过程另找记录。作者提出新解释时先查已有材料是否能把它与其他解释区分开。
+One source may support several claims. Several sources may disagree about a single claim. Distinguish direct measurements, calculations, published findings and the authors' interpretation. A figure alone may show a clear relationship. Look up exact values, tests and selection procedures in the underlying records. For a new explanation, ask whether the available material distinguishes it from competing explanations.
 
-### 证据怎样连成答案
+### Trace the reasoning in both directions
 
-先倒推“要让读者相信结论，必须先接受哪些判断”，再顺读“每条证据凭什么推出下一个判断”。把论证画成简短的关系图或写成缩进列表即可。一个箭头表示一项推断，旁边说明所需条件。遇到停在半路的推断，确定是缺定义、缺对照、缺数据，还是结论写宽了。
+Work backward from the conclusion to the claims readers must accept. Then read forward and ask how the evidence justifies each step. A short diagram or indented list is enough. Let each arrow stand for one inference and record its assumptions. At a gap, check for a missing definition, comparator or observation, or a conclusion that reaches too far.
 
-> 对同一批对象作配对测量 → 估计两种读数在规定条件下相差多少。要继续推出哪种更准确，还得知道参照值及其不确定性。
+> Paired measurements on the same subjects → an estimate of how much the two readings differ under specified conditions. To decide which reading is more accurate, readers also need a reference value and its uncertainty.
 
-上例只说明推断关系。实际写作时从记录核实配对、误差和差异大小。缺少参照时，可以保留有依据的比较，删去准确性排序。若该排序正是文章的核心贡献，先向作者核实参照和数据，不能靠降低语气保住没有依据的方向。
+This example illustrates the logic only. Verify pairing, errors and the size of the difference in the records. Without a reference, keep the supported comparison and omit the ranking. If the ranking is the main contribution, ask the author for the reference and underlying data. Even a tentative ranking needs evidence.
 
-将每个分支归到它回答的问题。两条证据只有合在一起才支持一个结论时，先分别交代，再用一句话说明它们怎样互补。检查同一批数据是否重复充当多次验证。删去某个分支后主论证仍完整时，判断它有无独立价值，可否放进补充材料。影响主要解释的反例和适用条件留在正文。
+Group each branch by the question it answers. When two lines of evidence support a conclusion only together, present each first and explain how they complement each other. Check whether several apparent validations reuse the same data. If a branch can be removed without weakening the argument, consider its independent value and whether it belongs in the supplement. Keep counterexamples and conditions that affect the main interpretation in the body.
 
-### 约定每节能说什么
+### Set limits for each section
 
-对难写的章节，起草前简记本节要回答的问题、读者已知的前提、可使用的证据、允许写出的判断、现阶段禁止推出的结论以及下一节需要接手的问题。按此检查每段，发现越界时先改相应判断。以下边界需结合实际稿型调整。
+For a difficult section, note its question, what readers already know, the available evidence, the judgments it permits, the inferences still out of reach and the question that follows. Check each paragraph against these notes. Revise the claim itself when it exceeds the evidence. Adapt these boundaries to the article type.
 
-| 章节 | 可以写 | 需要额外依据或应移位 |
+| Section | What belongs here | What needs stronger support or a different location |
 |---|---|---|
-| 引言 | 已有认识、证据冲突、研究目标和有正文支持的贡献概述 | 只凭检索未果就声称从无研究，或把待检验假设说成已知事实 |
-| 方法 | 实际设计、选取依据、拟估计的量与关键假设 | 把事后发现的规律写成事前筛选条件，或将理论动机写成机制已被证明 |
-| 结果 | 同一比较条件下的观察、差异、估计精度及例外 | 用组内变化代替组间差异，或把未观察的结果归给某个原因 |
-| 讨论和结论 | 从结果能推出的解释、最接近的其他解释、适用范围与未决问题 | 用未经检验的应用场景扩大结论，或在结论中首次给出关键结果 |
+| Introduction | Established findings, conflicting evidence, aims and a preview of contributions supported in the body | Claiming that no studies exist because a search came up empty, or treating a hypothesis as fact |
+| Methods | Actual design, rationale for selection, quantities to estimate and key assumptions | Presenting a pattern noticed later as a prespecified filter, or treating a theoretical rationale as proof of mechanism |
+| Results | Observations under comparable conditions, differences, precision and exceptions | Substituting within-group changes for a between-group difference, or assigning a cause to an unobserved outcome |
+| Discussion and conclusion | Supported interpretations, plausible alternatives, limits and open questions | Extending findings to untested applications, or introducing a key result for the first time in the conclusion |
 
-贯穿全文维护术语、缩写、变量及定义的一致性。两个词指不同对象时先消歧。核心证据有变，沿论证图检查受影响的句子、摘要、亮点、图注和结论。作者未授权修改的部分只指出冲突。
+Keep terms, abbreviations, variables and definitions consistent. Disambiguate similar terms that refer to different things. When central evidence changes, trace the affected claims through the body, abstract, highlights, captions and conclusion. Flag conflicts outside the authorized editing scope.
 
-## 按文章真正的贡献组织材料
+## Organize the paper around its contribution
 
-先判断读者读完后改变了什么认识，再选择结构。组合型文章以支撑主张所需的证据决定主次。遵守期刊规定的外层栏目，栏目内仍可按下列方式组织。
+Decide what readers should understand differently after reading the paper. In a paper with several contributions, prioritize the evidence essential to the main claim. Keep required journal headings and organize the material within them.
 
-- **实证研究** 按问题组织结果，先交代采样、独立单位、主要对照和分析范围，再给主要估计与不确定性。分开主要分析、探索性结果和稳健性检查。若两种设计得到不同结论，解释各自估计的是什么。
-- **方法与测量研究** 从现有做法在什么条件下失效切入，写清新做法改变了哪一步。说明参照标准、误差来源、重复性、适用条件和实施代价。把准确性、重复性和可用性当成不同问题验证。
-- **算法与系统研究** 先定义任务、输入何时可得、输出和评价对象，再解释设计取舍。完整系统比较、组件对照、诊断和外部检验各自回答一个问题。把资源与对照公平性放在读者判断差异所需的位置。
-- **理论、机制与假说文章** 从待解释的现象或逻辑缺口出发。标明定义、前提、推导、预测与可能反例。若关键步骤仍是假设，写出什么观察能在竞争解释之间作出区分。推导的结论只在前提成立的范围内使用。
-- **定性、案例与混合研究** 说明为何选择材料、如何形成解释、怎样处理反例与研究者立场。主题贴近引语或原始语境，保护参与者身份。混合研究交代两种材料何处互证、何处分歧，以及分歧怎样影响答案。
-- **综述与证据综合** 先划定问题和纳入边界，按共识、分歧、分歧原因与证据质量组织。涉及系统综述时，只把实际完成的检索、去重、筛选与综合写入方法。按 [文献核读](literature.md) 追溯计数、重叠研究和偏倚。
-- **方案或尚待检验的设计** 从已有可行性依据推到研究问题、比较方案、判断标准与失败时仍能获得的认识。区分前期观察、预测和计划，不在结果位置提前宣布预期方向已经成立。
+- **Empirical study.** Group results by question. Establish sampling, independent units, primary comparison and analysis population before giving estimates and uncertainty. Distinguish primary analyses, exploratory findings and robustness checks. When designs disagree, explain what each estimates.
+- **Methods or measurement study.** Show where existing practice fails and which step changes. Explain the reference standard, sources of error, repeatability, applicable conditions and implementation costs. Evaluate accuracy, repeatability and usability separately.
+- **Algorithms or systems.** Define the task, when inputs become available, the outputs and what is evaluated. Explain design choices. Explain what each comparison of complete systems, component test, diagnostic check and external validation can establish. Report resource use and comparison conditions where readers need them to judge fairness.
+- **Theory, mechanism or hypothesis.** Begin with the phenomenon or gap in reasoning. Distinguish definitions, premises, derivations, predictions and possible counterexamples. For any critical assumption, identify observations that could distinguish competing explanations. Limit derived conclusions to the conditions under which the premises hold.
+- **Qualitative research, case studies and mixed methods.** Explain how researchers selected cases or materials, developed interpretations, handled counterexamples and accounted for their own perspectives. Keep themes close to quotations or source context while protecting identities. For mixed methods, show where evidence converges or diverges and how disagreements affect the answer.
+- **Review or evidence synthesis.** Set the question and eligibility boundaries. Organize around consensus, disagreement, reasons for differences and evidence quality. For systematic reviews, report only searches, deduplication, screening and synthesis actually performed. Use the [literature review guidance](literature.md) to check counts, overlapping studies and bias.
+- **Protocol or proposed design.** Link feasibility evidence to the question, comparisons, decision criteria and what a failed test could still teach. Distinguish preliminary observations, predictions and plans. Keep expected directions out of reported findings.
 
-## 从证据向外写
+## Draft from the strongest evidence
 
-先确定读者必须看到的图、表、观察、文献证据或推导。通常先写能核实的结果与方法，再写引言和讨论，最后定摘要、题目和亮点。按用户指定章节直接进入。
+Identify the figures, tables, observations, source passages or derivations readers need. Usually draft verifiable results and methods first, then the introduction and discussion, and finally the abstract, title and highlights. Start with the requested section when the assignment is narrower.
 
-| 部分 | 读者读完应能回答 | 写法 |
+| Section | Reader's question | Drafting approach |
 |---|---|---|
-| 引言与相关工作 | 为什么这个问题仍值得解决 | 从具体观察、矛盾或技术瓶颈开篇。综合最接近的已有工作及其适用条件，指出仍缺的证据，把问题自然引到本研究 |
-| 方法 | 结果如何产生，怎样复核 | 按影响解释的顺序说明选择理由与实际步骤。定义输入、条件、排除、比较、分析及关键参数。实现细节可放补充，决定结论的设计保留在正文 |
-| 结果 | 证据具体显示了什么 | 按研究问题排序。先说观察，再点出足以判断方向、大小和精度的依据，靠近相应图表。明确基线和聚合口径。保留不一致的结果及代价，避免逐格念表 |
-| 讨论 | 为什么会这样，哪种解释仍成立 | 回答引言的问题，与相近工作在可比条件下对话。区分直接观察和可能解释。将重要限制写成“什么条件限制哪一个推论”，放在它影响判断的位置 |
-| 结论 | 哪个认识发生了变化 | 给出证据支持的最具体答案和适用范围。避免加入新数据、新机制或没有验证的应用承诺。期刊允许合并时无需另写重复小结 |
-| 摘要 | 只读这段能否复述发现 | 按问题、关键做法、验证、结论组织，遵循期刊结构和字数。挑能证明主张的结果，清楚说明与谁比较、适用于谁。避免背景空泛和连续堆数 |
-| 标题、关键词与亮点 | 读者能否准确检索并判断贡献 | 标题中保留对象与实质发现或方法。关键词用领域可检索术语。每条亮点传达一个独立发现或有依据的意义，逐项反查正文 |
+| Introduction and related work | Why does this question still matter? | Open with an observation, contradiction or practical obstacle. Synthesize the closest work and its conditions. Show which evidence is still missing and how this study addresses the gap. |
+| Methods | How were the results obtained and how can I check them? | Describe key decisions and procedures in the order readers need to interpret the findings. Define inputs, conditions, exclusions, comparisons, analyses and key parameters. Keep decisive design choices in the body. |
+| Results | What does the evidence show? | Follow the research questions. State the observation near the relevant figure or table and give enough evidence to judge direction, size and precision. Identify the baseline and how values were aggregated. Report inconsistencies and costs without reciting each cell. |
+| Discussion | What could explain the findings? | Answer the opening question and compare findings with earlier studies conducted under similar conditions. Distinguish observation from interpretation. Place each limitation beside the inference it affects. |
+| Conclusion | What has changed in our understanding? | Give the most specific supported answer and its scope. Keep new data, mechanisms and untested promises out. If the journal allows a combined discussion and conclusion, avoid a redundant summary. |
+| Abstract | Can I describe the finding from this passage alone? | Connect question, approach, test and conclusion within the journal's format and length. Choose results that establish the claim, identify the comparator and say to whom the result applies. Cut generic background and strings of numbers. |
+| Title, keywords and highlights | Can I find this paper and recognize its contribution? | Name the subject and finding or method. Use searchable field terms. Give each highlight one distinct finding or supported implication and check it against the body. |
 
-### 段落写完后怎样判断这一节够不够
+### Test whether each section does its job
 
-**引言与相关工作。** 从引言末句倒读。读者能否说明已有研究解决了什么，为什么它的证据尚不能回答眼前的问题，本研究提供哪项可判别的比较。两个自然段都只说问题重要时，保留具体困难，把另一段留给最近的已有工作。引用按相同问题归组，同一组内保留条件差异和少数相反的发现。若期刊另设相关工作，引言只保留提出问题必需的比较。
+**Introduction and related work.** Read backward from the final sentence. Can readers explain what prior work established, why its evidence falls short here and which comparison could settle the remaining issue? When two paragraphs only assert importance, keep the concrete difficulty and use the other paragraph for the closest studies. Group citations by question, preserving differences in conditions and findings that diverge from the majority. With a separate related work section, keep only comparisons essential to posing the question in the introduction.
 
-**方法与推导。** 从一项主要结果开始，尝试复述对象怎样进入样本、比较怎样构造、结果怎样得到。首次使用符号时给出含义和单位，公式前说明它要求什么量，公式后解释哪个选择会左右结果。把会改变纳入对象、基线或估计量的决定留在正文。长参数表、重复推导和附加实现说明可按期刊要求移至补充材料并给出准确指引。
+**Methods and derivations.** Pick a major result and reconstruct how observations entered the sample, how the comparison was built and how the estimate was obtained. Define symbols and units on first use. Before an equation, name the quantity it computes. Afterward, explain which choices affect the result. Keep decisions that change eligibility, the baseline or the quantity estimated in the main text. Where permitted, move long parameter lists, repeated derivations and implementation details to the supplement with precise pointers.
 
-**结果与图表。** 让每组图表回答一个问题。先指出看哪项比较，再报有解释力的量与精度，最后指出重要例外或下一步要排除的解释。图中有多条曲线或多组估计时写明比较在何处变化，避免用平均值掩盖方向相反的组。遮住图后，文字仍应说明主要发现。遮住正文后，图注、单位和图例应足以识别比较条件。
+**Results, figures and tables.** Give each group of figures or tables one question. Direct readers to the comparison, report the key estimate and its precision, then identify an exception or the next explanation to test. For several curves or estimates, specify where the relationship changes. Check for opposing subgroup trends hidden by a mean. Cover the figure and see if the text still conveys the main finding. Cover the text and see if the caption, units and legend identify the comparison conditions.
 
-**讨论与结论。** 第一个判断应回应引言末尾的问题。若与既有工作相符，说明新证据增加了什么条件或排除了哪种解释。若不符，先对齐定义、样本和时间，再判断分歧是否真实。重要限制紧接它限制的推论，解释可能影响的方向或为何无法判断方向。需要独立结论时，写清哪条认识发生变化、在哪些条件下成立。将未检验的应用写成待验证问题，删去无对应证据的宏观承诺。
+**Discussion and conclusion.** Open with an answer to the question at the end of the introduction. When studies agree, say which condition the new evidence adds or which explanation it rules out. When they disagree, align definitions, samples and time windows before deciding whether the disagreement is real. Put each material limitation beside the inference it affects. Explain the likely direction of its effect or why that direction is unknown. A separate conclusion should state what changed and under what conditions. Frame untested applications as questions and remove broad promises without evidence.
 
-## 标题、摘要和亮点分别做什么
+## Prepare the title, abstract and highlights
 
-**标题。** 找出读者会用来检索的对象和区别本研究的关键词。已有明确结果且设计支持所用动词时可用发现式标题。机制尚不确定、结果因条件而异或期刊要求描述性标题时，点明对象与关键关系或方法。题目中的比较词必须能在正文找到明确基准。删去贡献自评、陌生缩写和非必要修饰，保留改变推论的时空、对象或设计限定。需要短标题时优先保留研究对象与区分词。
+**Title.** Identify the subject readers will search for and the terms that distinguish the study. A title can state a clear finding when the design supports its verb. If the mechanism is uncertain, findings vary by condition or the journal requires a descriptive title, name the subject and the key relationship or method. Verify the baseline for every comparative term. Remove self-praise, unfamiliar abbreviations and expendable modifiers. Retain qualifications about time, place, population or design that change the inference. For a running title, prioritize the subject and distinguishing term.
 
-**摘要。** 先读正文定稿和刊物要求，核对字词上限、固定小标题、引文与缩写规则。抽取最能回答问题的一项证据，再补读者解释它所需的分母、比较、单位和范围。按任务选一种组织方式，同一稿件的不同版本用同一组事实。
+**Abstract.** Read the final manuscript and check the journal's rules for word or character limits, headings, citations and abbreviations. Choose the evidence that most directly answers the question. Supply the denominator, comparison, units and scope readers need to interpret it. Use the same facts for every version.
 
-| 交付形式 | 怎样组织和取舍 |
+| Format | What to include |
 |---|---|
-| 常规单段摘要 | 从具体未解问题引出做法，紧接验证条件和主结果，末句说明它改变了什么认识。背景不挤占结果的位置 |
-| 结构式摘要 | 严格使用刊物要求的栏目和顺序。目标能在结果中找到对应项，方法交代该比较如何得到，结论与主要结果口径一致 |
-| 面向跨学科读者的短摘要 | 先用相邻领域读者理解的现象讲清困难，再给一项关键证据和解释。首次遇到术语时说明它解决什么问题，压缩不影响结论的技术名词 |
-| 方法或资源摘要 | 写清原有限制、适用对象、实质改动、验证依据、代价或约束。可用性声明必须与实际获取条件吻合 |
-| 综述摘要 | 报告范围、检索或选材依据、主要共识、重要分歧和证据可信度。涉及汇总估计时核对研究数、效应方向和区间 |
-| 理论、假说或方案摘要 | 指出前提、逻辑后果、可判别预测或计划如何检验。用时态和动词区分已得到的推导与待实施的检验 |
-| 大众摘要或双语摘要 | 大众稿把核心量放回读者熟悉的场景，保留不确定性。双语稿分别按目标语言组织，按 [表达校核](language.md) 逐项比对含义和各自长度 |
+| Single paragraph | Move from the specific unresolved question to the approach, test conditions and main result. End with what readers can now conclude. Protect space for the result. |
+| Structured | Use the prescribed headings in order. Match each objective to a result, explain its comparison in the methods and keep the conclusion within the scope of the primary result. |
+| Short, interdisciplinary | Introduce the difficulty through a phenomenon familiar to neighboring fields. Give one decisive piece of evidence and its interpretation. Explain essential terms by their function and trim technical labels that do not affect the conclusion. |
+| Method or resource | Identify the previous limitation, intended users or materials, substantive change, validation, costs and constraints. Match availability claims to actual access conditions. |
+| Review | Report scope, search or selection criteria, consensus, major disagreements and confidence in the evidence. Check study counts, effect direction and intervals for pooled estimates. |
+| Theory, hypothesis or protocol | Specify assumptions, logical consequences, distinguishing predictions or planned tests. Use verbs and tense to separate completed derivations from future tests. |
+| Plain language or bilingual | Put key quantities in a familiar context for general readers and retain uncertainty. Compose each language version naturally. Use the [language checks](language.md) to compare meaning and count each version under its own rules. |
 
-**亮点与关键词。** 亮点单独读也要知道对象和发现。按模板将发现与含义分开，避免把一个结果拆成多条或只列数字。图形摘要需要显示哪项关系由什么证据支持，箭头不能把相关画成因果。关键词补充题名之外常用且准确的检索词，核实是否要求受控词表。
+**Highlights and keywords.** Each highlight should identify the subject and finding on its own. Follow the template when separating findings from implications. Avoid splitting one result across bullets or listing bare numbers. A graphical abstract should connect each relationship with its evidence. Check that arrows do not imply causation from association. Add accurate, common search terms beyond the title and check whether a controlled vocabulary is required.
 
-**超出篇幅时**先删背景套话、重复贡献、次要参数和同义数字，再合并共享主语的句子。删改后重新按目标规则计数并查明是否包含小标题。若仍超限，保留主要比较、适用范围和会改变结论的反向结果，向作者指出必须取舍的实质内容。
+**Length limits.** Cut generic background, repeated claims of contribution, secondary parameters and redundant numerical expressions first. Combine sentences that share a subject where helpful. Recount using the journal's rules, including headings if required. If still over the limit, protect the main comparison, scope and any contrary result that changes the conclusion. Identify for the author which substantive details compete for the remaining space.
 
-## 用反向提纲检查整稿
+## Check the draft with a reverse outline
 
-1. 先不看原提纲，给现有每段写一条短句，记录“读前的问题、读后新增的判断、使它成立的依据”。按实际段序连读。若只能读出操作清单，按问题如何推进重排。若一句说不清一段的工作，检查段内有无两个需要不同证据的判断。
-2. 对照前后两段。删去重复结论，合并没有独立作用的过渡段。若下一段使用尚未定义的量，前移定义。若论证从观察直接跳到应用，先找中间的验证或收窄应用范围。移动段落后检查代词、图表首引、引文归属和术语首次出现位置。
-3. 比较提纲和证据表。追查在引言提出却在结果中消失的问题、结论中突然出现的机制、重要反例的去向和正文承诺提供的补充内容。按 [中英文表达与校改](language.md) 逐段处理确实妨碍理解的文字，连读整稿，复核每项限定是否仍指向正确的判断。
-4. 模拟首次读稿，单读题目、摘要、图表与结论，再用方法和补充材料检查读出的主张是否过宽。用户要求正式评阅时按 [同行评审](peer-review.md) 区分影响结论、影响理解和纯属偏好的意见。
-5. 改后与原文比较。若关键推断可追溯、读者更容易理解、必要限定与作者风格都保留，采用新稿。若只是换词、缩短却制造歧义，恢复原句。用户要看改了什么时，按位置列出原义、具体新增或替换文字和理由。涉及数据或结论范围时重做对应的 [真实性核验](integrity.md)。没有新证据或明确可修的问题时结束。
+1. Set the original outline aside. For each existing paragraph, write a short line capturing the reader's question, the new point and its basis. Read these lines in order. If they read like a list of procedures, reorganize the text around the questions each step answers. If one line cannot capture a paragraph, check for separate claims that need different evidence.
+2. Read adjacent paragraphs together. Remove repeated conclusions and merge transitions with no independent role. Move definitions before first use. For a jump from observation to application, find the intervening validation or narrow the application. After moving text, check pronouns, first mentions of figures and tables, citation placement and term definitions.
+3. Compare the outline with the evidence table. Trace questions raised but never answered, mechanisms first appearing in the conclusion, missing counterexamples and promised supplements. Apply the [editing guidance](language.md) paragraph by paragraph to wording that impedes understanding. Read through and check that each qualification still applies to the right claim.
+4. Read the title, abstract, figures, tables and conclusion in isolation, as a new reader might. Check against the methods and supplement for overreach. For a formal [peer review](peer-review.md), distinguish concerns that affect conclusions, obstacles to understanding and matters of preference.
+5. Compare the revision with the original. Keep changes that improve comprehension while preserving traceable reasoning, necessary qualifications and the author's voice. Restore wording where a shorter version creates ambiguity or merely swaps synonyms. If requested, list the location, original meaning, exact addition or replacement and reason. Repeat the relevant [evidence checks](integrity.md) for changes to data or the scope of conclusions. Stop when no new evidence or specific problem warrants further editing.

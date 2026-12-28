@@ -1,54 +1,62 @@
-# 科研制图、排版与成品复查
+# Scientific figures, typesetting and visual checks
 
-用户只问图是否有问题时，先看实际成品，再报告问题位置和影响。用户要求重画时，确定需要保持不变的科学信息、允许改变的视觉元素和指定的可编辑原件。只处理指定范围，遵从期刊和本轮编辑的明确要求。
+When the user asks “Is there a problem with this figure?” or “这张图有问题吗？”, inspect the actual output first. Report where each issue occurs and how it affects interpretation. For a redraw, establish which scientific details must stay fixed, which visual changes are allowed and which editable source the author wants to use. Work within the requested scope and follow the journal's and editor's instructions for this round.
 
-## 先确定每张图要支持哪句话
+## Identify the claim each figure supports
 
-1. 找出正文引用图的原句，用一个问题描述读者需要从图中做的判断。按面板记录原始数据或资产、分析版本、纳排条件、单位、变换、样本量、比较对象和图注。遇到缺原始数据、同名不同版或图文矛盾时，说明影响并向作者核实。
-2. 按读者要完成的比较决定图形。草图先标清信息顺序、轴与图例。需要先给视觉方案时只给方案，获得认可后再做实图。参考图可用于学习布局，保留实际研究内容、出处和许可边界。
-3. 按拟投稿栏宽设计。允许的宽度、字号、输出格式、色彩模式、像素密度和独立图件要求查 [期刊说明](journal.md)。尚未定刊时说明试排尺寸，勿把个人选择写成期刊规定。
+1. Locate the sentence that cites the figure. Frame the judgment the reader must make as a single question. For each panel, record the original data or asset, analysis version, inclusion and exclusion criteria, units, transformations, sample size, comparator and caption. If sources are missing, identically named versions differ or the text contradicts the figure, explain the consequence and ask the author to resolve it.
+2. Choose the display for the comparison readers need to make. Sketch the reading order, axes and legend first. If the user requests a design proposal before production, provide the proposal and wait for approval before drawing the figure. Reference figures can inform the layout. Preserve the study's actual content, attribution and licensing boundaries.
+3. Design at the intended column width. Check the [journal's instructions](journal.md) for permitted widths, type sizes, output formats, color mode, pixel density and separate figure files. If the target is undecided, identify any trial dimensions as provisional.
 
-| 需要回答的问题 | 图形和组织方式 | 核对的证据 |
+| Reader's question | Display and arrangement | Evidence to verify |
 |---|---|---|
-| 哪些条件有差异，差多少 | 排序点图或差值与区间图。配对数据保留对应关系，有层次时分组或分面 | 明确参照、差值方向、独立单位及区间类型。差值的无差异线为 0，比值为 1。判断组间差异要查直接比较，不能只看误差线是否相交 |
-| 随时间、剂量或条件如何变化 | 保留真实横轴间距，观测点和拟合线分开标。长时间缺测处断线 | 区分实测、插值和预测。检查不同横坐标的分母、删失处理、平滑窗口和不确定性来源 |
-| 分布是否相似，是否有例外 | 小样本显示独立点，重叠时轻微错位。箱线或密度图写清定义并保留异常值信息 | 分组样本数、箱须含义、核密度带宽及取值边界。多次测量不能冒充更多对象 |
-| 两个量是否一致 | 关系看散点和不确定性，互换性另看配对差异及适用的符合性分析 | 同量纲才画等值线。核查横纵轴映射和量程，不能用高相关直接证明一致 |
-| 空间或图像证据在哪里 | 同一对象、裁切与比例对齐，定量图显示单位、色条和无数据编码 | 顺序量选亮度有序色阶，正负偏差围绕有意义的中心。类别分色。需要绝对比较时统一取值范围并说明截断 |
-| 方法如何工作 | 输入、关键变换、约束与输出按依赖关系连接，训练和使用时的路径分开 | 逐箭头查输入可用时间、方向、尺寸和公式，检查约束适用于哪个中间量。不要把流程先后画成因果证明 |
+| Which conditions differ, and by how much? | Use a sorted dot plot or plot differences with intervals. Preserve pairings. Group or facet hierarchical data. | Identify the reference, direction of subtraction, independent units and interval type. The null line is 0 for differences and 1 for ratios. Use a direct comparison between groups. Overlap or separation of error bars alone is insufficient. |
+| How does the outcome change with time, dose or condition? | Preserve actual horizontal spacing. Distinguish observations from fitted lines and break lines across long gaps in observations. | Separate measured, interpolated and predicted values. Check denominators at each position, censoring, smoothing windows and sources of uncertainty. |
+| Are the distributions similar? Are there exceptions? | Show independent observations for small samples, with slight jitter for overlap. Define box or density plots and retain information about outliers. | Check group sizes, whisker definitions, kernel bandwidth and bounds. Repeated measurements do not increase the number of independent subjects. |
+| Do two measurements agree? | Show associations with a scatterplot and uncertainty. Assess interchangeability separately with paired differences and an appropriate agreement analysis. | Use an identity line only for commensurate quantities in matching units. Check axis assignments and ranges. High correlation alone cannot establish agreement. |
+| Where is the evidence in a map or image? | Align the subject, crop and scale. Include units, color bars and a distinct code for missing data on quantitative maps. | Use ordered lightness for sequential values, a meaningful center for signed deviations and distinct colors for categories. For absolute comparisons, use a common range and disclose clipping. |
+| How does the method work? | Connect inputs, key transformations, constraints and outputs by dependency. Separate training and inference paths. | For every arrow, verify input availability at that stage, direction, dimensions and equations. Identify which intermediate quantity each constraint governs. Process order alone cannot establish causation. |
 
-当精确查数比看趋势更重要时，优先表格。单位写入表头，误差形式和分母写入表注，小数位与精度一致。排序、加粗和颜色需要明确含义，不能把数值最优自动标成统计上显著。
+Choose a table when readers need exact values more than trends. Put units in headers and define error measures and denominators in table notes. Match decimal places to precision. Explain sorting, boldface and color. A numerically best value does not imply statistical significance.
 
-## 从证据绘制可编辑原件
+## Build an editable figure from the evidence
 
-- **统计图** 用可复算的数据表和生成步骤保存绘图来源。锁定方法顺序、单位、换算、随机抽样及坐标方向。条形图用零基线表达长度，若小差异难读可改用点图。使用对数轴时明确刻度及非正值处理。不要为视觉效果删除极端点。用表中极值、一个中间点和一个反例核读图形，重要结论涉及的比较全部核对。
-- **定性样例与测量图像** 保存未改原件、样本标识和处理记录。比较面板使用一致的坐标、时点与显示规则。裁切、旋转、拼接、去噪、曝光变化或注释可能影响解释时，先查许可和编辑要求，说明操作并保留边界。比例尺由空间标定和缩放推得。换用更明亮或清晰的样本时按可解释的选择标准同步替换关联面板、测量结果和图注。不能用合成或补绘内容代替实测像素。
-- **流程图与示意图** 按作者指定的 PowerPoint、矢量绘图、图示工具或代码原件编辑。照片可作为独立图像，文本、轴、标记、形状、箭头和公式尽量保留可选对象。连接线吸附正确端点，按含义分组，锁定照片比例。重新打开时试选文字、移动节点并检查连线。仅把平面图贴到幻灯片上不能交付为可编辑复刻。
-- **仅有导出图** 时，可按权限改善布局或整理标注，缺少依据的细节不能猜。确需从图上读数时标明数字化的近似性、坐标标定和误差，不能将估读值当作原始数据。源图含第三方素材时先核对授权、改编条件和署名。
+- **Statistical plots.** Retain the data table and reproducible plotting steps. Fix method order, units, conversions, random sampling and axis direction. Start bars at zero when length encodes value. A dot plot can show small differences more clearly. Label logarithmic ticks and explain the treatment of nonpositive values. Keep extreme points. Cross-check the plot against both extremes in the table, an intermediate value and a counterexample. Verify every comparison that supports a major conclusion.
+- **Qualitative examples and measurement images.** Preserve unchanged originals, sample IDs and processing records. Use consistent coordinates, time points and display rules across comparison panels. If cropping, rotation, splicing, denoising, exposure adjustments or annotations could affect interpretation, first check permissions and editorial rules. Disclose the operations and keep boundaries visible. Derive scale bars from spatial calibration and resizing. When selecting a brighter or clearer example, apply defensible selection criteria and update all linked panels, measurements and captions. Never replace measured pixels with synthetic or painted content.
+- **Diagrams and schematics.** Work in the author's chosen PowerPoint, vector drawing, diagramming or code source. Photographs can remain individual images. Keep text, axes, markers, shapes, arrows and equations individually selectable wherever possible. Snap connectors to the correct endpoints, group related elements and lock photo aspect ratios. Reopen the file, select text and move a node to test its connectors. A flat image pasted into a slide does not qualify as an editable reconstruction.
+- **When only an export is available.** Improve the layout or organize labels within the granted permissions. Leave unsupported details unresolved. If values must be read from the image, document the axis calibration, approximation and digitization error. Distinguish estimated readings from raw data. Check third-party licenses, adaptation terms and attribution before reusing assets.
 
-## 最终尺寸与视觉复核
+## Check the figure at publication size
 
-- 统一同一变量的符号、颜色和线型。同一物理量跨面板比较时优先共享刻度与图例，量程有别时醒目标出。主次可同时靠线宽、标记、位置区分。缩到论文刊出尺寸及转成灰度再看，勿仅靠颜色编码结论。逐一检查面板标识、上下标、负号、比例尺、误差线、箭头和图例是否被裁切或遮盖。
-- 版面缩小时实际字号约等于原字号乘以最终宽度与原宽度之比，等比缩放才适用。位图横向有效像素密度等于裁切后保留的实际像素宽度除以版面宽度的英寸数。纵向另算。需要的最低像素数按 `ceil(目标密度 × 宽度毫米 / 25.4)` 估算。矢量容器中的照片要逐一计算。修改元数据、放大截图和矢量封装都不能增加原图信息。
-- 依期刊要求导出。线条与文字优先保留矢量并核对字体嵌入、替换和透明层。保留可编辑母版。检查实际插入的图件与导出稿是否同版，特别是同名文件、重复扩展名、缓存和多目录搜索。换图后重排图注、页码与回复位置。
+Use consistent symbols, colors and line styles for each variable. Prefer shared scales and legends for the same quantity across panels. Flag differing ranges prominently. Use line weight, markers and position to distinguish visual priorities. Reduce the figure to publication size and check it in grayscale so that color alone never carries the conclusion. Check panel labels, superscripts, subscripts, minus signs, scale bars, error bars, arrows and legends for clipping or overlap.
 
-## 先定位留白的原因
+| Quantity | Calculation |
+|---|---|
+| Approximate final type size under uniform scaling | `original type size × final width / original width`, with both widths in the same unit |
+| Effective horizontal raster resolution in pixels per inch | `retained native pixel width after cropping / displayed width in inches`. Calculate the vertical resolution separately using heights. |
+| Minimum pixel width for the target density | `ceil(target pixels per inch × width in mm / 25.4)` |
 
-同时看问题页和前后页，检查空白是图件白边、浮动位置、文字分页规则还是模板预留。找到第一个被迫移走的对象，一次只改一个约束，再检查后续浮动顺序。尊重出版方指定的标题区、分栏、节起始页和校样标记。避免先缩正文、堆负间距或全篇强制分页。
+Calculate resolution separately for each photograph inside a vector file. Metadata edits, enlarged screenshots and wrapping a raster in a vector file cannot add original detail.
 
-| 成品现象 | 优先检查 | 有针对性的修复 |
+Export as the journal specifies. Keep lines and text as vectors where possible, check font embedding and substitution, inspect transparency and retain the editable master. Verify that the figure in the manuscript matches the intended export. Check for duplicate names, repeated extensions, cached copies and search paths spanning multiple directories. After replacement, reflow captions and pagination, then update locations in the response letter.
+
+## Diagnose whitespace before changing the layout
+
+Inspect the affected page and its neighbors. Determine whether the gap comes from the image margins, float placement, paragraph pagination rules or space reserved by the template. Find the first object pushed out of place. Change one constraint at a time and recheck the order of later floats. Preserve required title areas, columns, section openings and proof marks. Avoid shrinking the body text, stacking negative spaces or forcing page breaks throughout the document as a first response.
+
+| Symptom | Inspect first | Targeted correction |
 |---|---|---|
-| 图内大量白边 | 原图画布、透明外框、PDF 页面边界或幻灯片外的隐形对象 | 先修原件画布，必要时对确认的空边使用 `trim=左 下 右 上,clip` 并填写带单位的实值。复查坐标标签、脚注和误差线 |
-| 页底大空白，下一页从图表开始 | `\newpage`、`\clearpage`、仅允许当前位置的 `[H]`、`\FloatBarrier`、整块不可拆的环境 | 确认命令是否有出版要求，去掉多余的人工限制。模板允许时把浮动声明移近首次引用并试 `[htbp]`，核查前方是否有超大对象堵住后续图表 |
-| 图表过高或 `Float too large` | 图与长图注合计高度、缩放和栏宽。双栏图的浮动位置受类文件影响 | 去空边、重新组合面板，按当前 `\linewidth` 排入。限定高度时给图注留空间并用 `keepaspectratio`。允许跨栏时按模板选 `figure*` 或 `table*`。文字缩至不可读时分图或拆表 |
-| 空白集中在段间，或标题落单 | 强制换行、撑满页高的弹性间距、不可拆表格、连续保持同页 | 清掉仅用于挤版的换行与空段。把超长不可拆块改成允许分页的结构。保持标题与首段连接，避免把多个段落绑成整页 |
-| 表格越界或断页无表头 | 过宽表头、固定列宽、长单元格、外层浮动体 | 缩短表头并移定义到表注，使用可换行列。单栏且模板允许时可用 `longtable` 重复表头，避免嵌入浮动体。双栏按模板拆表或另排 |
-| Word 突然空一页或图文分离 | 显示格式标记，查奇偶页分节符、段前分页、与下段同页、表格行跨页选项、图片锚点 | 仅改受影响段落样式和表格行。需要随正文移动的图可试嵌入式，绑定图和图注。保留必要的分节、页码、页眉和修订记录 |
+| Large margins inside a figure | Original canvas, transparent borders, PDF page boxes and invisible objects outside the slide | Fix the source canvas first. If necessary, crop verified blank margins with `trim=left bottom right top,clip`, replacing the four names with measured lengths including units. Recheck axis labels, footnotes and error bars. |
+| Large gap at the foot of a page followed by a figure or table | `\newpage`, `\clearpage`, restrictive `[H]` placement, `\FloatBarrier` and unbreakable blocks | Check whether the publisher requires these commands and remove redundant restrictions. Where the template allows, move the float declaration near its first citation and try `[htbp]`. Look upstream for an oversized float blocking later ones. |
+| A tall float or `Float too large` | Combined height of the figure and caption, scaling, column width and class rules for double-column floats | Remove blank margins, regroup panels and fit the current `\linewidth`. When limiting height, allow room for the caption and use `keepaspectratio`. Where spanning columns is permitted, use `figure*` or `table*` as specified. Split a figure or table before shrinking text below legibility. |
+| Gaps between paragraphs or a stranded heading | Forced line breaks, stretchable vertical space used to fill the page, indivisible tables and chains of paragraphs kept together | Remove layout-only breaks and empty paragraphs. Convert oversized blocks to structures that can break across pages. Keep a heading with its opening paragraph without tying several paragraphs into a page-sized block. |
+| Table outside the margins or continuing without headers | Wide headings, fixed column widths, long cells and enclosing floats | Shorten headings, move definitions to notes and allow wrapping. In a permitted single-column layout, `longtable` can repeat headers outside a float. In two columns, split or reposition the table as the template allows. |
+| Unexpected blank page or detached figure in Word | Show formatting marks. Check odd/even section breaks, Page break before, Keep with next, row splitting and picture anchors. | Adjust only affected paragraph styles and table rows. Try an inline image if it should move with the text and keep the caption with the figure. Preserve necessary sections, page numbering, headers and tracked changes. |
 
-## 排除构建错误并复核导出结果
+## Resolve build errors and verify the export
 
-1. 确认编辑器、主入口、模板要求的引擎和书目工具。先看日志中首个实际错误及其前几行。只修根因，重新构建后再处理连带报错。遇到编辑器规定的编译方式时优先遵守。
-2. 缺图或找不到文件时查相对路径、大小写、扩展名、打包层次和引擎支持的格式。`Undefined control sequence` 查第一个未定义的命令、拼写、包加载顺序与类文件版本。缺字时查编码、字体字形和实际引擎。不要为未核实的外部模板开启不受限制的系统命令执行。
-3. 引用未定义或显示问号时核对唯一键、图表的 `\label` 是否跟在 `\caption` 后、参考库与编译入口是否匹配。按文稿实际配置运行对应的 BibTeX 或 Biber，再编译至引用稳定。引擎环境失败和源文件语法错误分别定位。
-4. `Overfull \hbox` 常由网址、公式或过宽对象引起，先定位具体行再允许合理断行、重排公式或改列宽。`Underfull` 要看页面影响，不能只为清空警告而改变科学表述。复查换行处的单位、小数、正负号与上下标。
-5. 重新打开最终 PDF，按缩略图找分页异常，再看实际阅读尺寸与放大的关键面板。对照页序、印刷页码、书签、图表、引用和批注，核对是否漏页、图片被压缩或字体替换。Word 的域、图表编号和交叉引用更新后再导出，保留原修订稿。若仅完成源文件检查，明确标示尚未验证的输出。回到 [交付检查](deliver.md) 核对最终附件。
+1. Confirm the editor, main file, template-required engine and bibliography tool. Follow any prescribed build procedure. Read the first substantive log error and the lines just before it. Fix the root cause and rebuild before addressing secondary errors.
+2. For missing files or graphics, check relative paths, capitalization, extensions, archive structure and formats supported by the engine. For `Undefined control sequence`, inspect the first undefined command, spelling, package order and class version. For missing characters, check encoding, font coverage and the engine actually used, especially in mixed Chinese and English captions. Do not enable unrestricted shell execution for unverified external templates.
+3. For unresolved references or question marks, check key uniqueness, placement of `\label` after `\caption` for figures and tables, and whether the bibliography database matches the build entry point. Run BibTeX or Biber as configured and recompile until references stabilize. Diagnose engine or environment failures separately from source syntax errors.
+4. Trace `Overfull \hbox` to the affected line. Long URLs, equations and wide objects are common causes. Allow appropriate breaks, reformat the equation or adjust column widths. Assess the visible effect of `Underfull` warnings before editing. Preserve the scientific wording. Recheck units, decimals, signs, superscripts and subscripts at line breaks.
+5. In Word, update fields, figure and table numbering and cross-references before exporting. Keep the original tracked copy. Reopen the final PDF, scan thumbnails for pagination problems, then inspect at reading size and enlarge critical panels. Check physical page order, printed page numbers, bookmarks, figures, tables, references and annotations. Look for missing pages, image compression and font substitutions. If you inspected only source files, identify the outputs that remain unverified. Return to the [submission checks](deliver.md) for the final attachments.
